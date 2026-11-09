@@ -1,0 +1,306 @@
+[20:50:43] job 3086 on lane f2-01 hosts=['192.168.0.193']
+[20:50:43] clearing stale uartlogs on run hosts
+Warning: Permanently added '192.168.0.193' (ED25519) to the list of known hosts.
+[20:50:44] === phase INFRASETUP ===
+[20:50:44] $ bash -c set -o pipefail; export PATH=/home/ubuntu/miniconda3/bin:/home/ubuntu/miniconda3/condabin:$PATH; unset CONDA_PREFIX CONDA_DEFAULT_ENV CONDA_PROMPT_MODIFIER CONDA_PYTHON_EXE CONDA_SHLVL CONDA_EXE _CE_M _CE_CONDA; source /home/ubuntu/chipyard-rose/env.sh; cd /home/ubuntu/chipyard-rose/sims/firesim; source /home/ubuntu/chipyard-rose/sims/firesim/sourceme-manager.sh --skip-ssh-setup; cd /home/ubuntu/chipyard-rose/sims/firesim/deploy; firesim -c /var/lib/fq/jobs/3086/config_runtime.yaml -a /var/lib/fq/jobs/3086/config_hwdb.yaml infrasetup
+./env.sh: line 4: /scratch/dima/rose-infra/RoSE/soc/sim/chipyard/sims/firesim/../../env.sh: No such file or directory
+FireSim Manager. Docs: https://docs.fires.im
+Running: infrasetup
+
+Please rename your 'deploy_triplet_override' key in your hwdb entry to 'deploy_quintuplet_override'. Support for 'deploy_triplet_override' will be removed in the future.
+firesim_rocket_30MHz_singlecore_no_nic is overriding a deploy quintuplet in your config_hwdb.yaml file. Make sure you understand why!
+Please rename your 'deploy_triplet_override' key in your hwdb entry to 'deploy_quintuplet_override'. Support for 'deploy_triplet_override' will be removed in the future.
+firesim-rocket-singlecore-fp32gemmini-with-airsim-fast-no-nic-l2-llc4mb-ddr3 is overriding a deploy quintuplet in your config_hwdb.yaml file. Make sure you understand why!
+Please rename your 'deploy_triplet_override' key in your hwdb entry to 'deploy_quintuplet_override'. Support for 'deploy_triplet_override' will be removed in the future.
+firesim-dual-large-boom-fp32gemmini-singlecore-with-airsim-no-nic-l2-llc4mb-ddr3 is overriding a deploy quintuplet in your config_hwdb.yaml file. Make sure you understand why!
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.RocketConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiLargeBoomConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiLargeDualBoomConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiRocketConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiRocketConfig-F45MHz_BaseVitisConfig
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketStereoAccRoccMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketStereoAccMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketDualDMAMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLBOOMDualDMAMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLBOOMDualDMAMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketStereoAccMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketEdgeDetAccMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketStereoAccNICConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RocketNICConfig-BaseF1Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLDualRocketSaturnGemminiMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLDualRocketSaturnGemminiQ31MMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLDualRocketSaturnGemminiQ31WsMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnTacitMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnDMAMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnDMAMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLBOOMMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLBOOMGemminiMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-FireSimRocketConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadHeteroTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadHeteroTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadHeteroTacitMMIOOnlyConfig-BaseF2PCIMConfig
+get_local_driver_dir f2-firesim-FireSim-SatGemDualSmallTacitMMIOOnlyConfig-BaseF2PCIMConfig
+run_farm_hosts_dict defaultdict(<class 'list'>, {'192.168.0.193': [(<runtools.run_farm.Inst object at 0x7caf3c2b4250>, None)]})
+set_server_hardware_config 0 None
+[192.168.0.193] Checking if host instance is up...
+[192.168.0.193] Copying FPGA simulation infrastructure for slot: 0.
+[192.168.0.193] Installing AWS FPGA SDK on remote nodes. Upstream hash: 5e4c3c2
+Warning: run() received nonzero return code 128 while executing 'git clone https://github.com/firesim/aws-fpga-firesim-f2.git aws-fpga'!
+[192.168.0.193] Unloading XRT-related Kernel Modules.
+Warning: run() received nonzero return code 5 while executing 'sudo systemctl stop mpd'!
+Warning: run() received nonzero return code 1 while executing 'sudo yum remove -y xrt xrt-aws'!
+[192.168.0.193] Clearing FPGA Slot 0.
+[192.168.0.193] Checking for Cleared FPGA Slot 0.
+[192.168.0.193] Flashing FPGA Slot: 0 with agfi: agfi-0662319f4b07483a7.
+[192.168.0.193] Checking for Flashed FPGA Slot: 0 with agfi: agfi-0662319f4b07483a7.
+[192.168.0.193] Starting Vivado hw_server.
+[192.168.0.193] Starting Vivado virtual JTAG.
+The full log of this run is:
+/home/ubuntu/chipyard-rose/sims/firesim/deploy/logs/2026-10-18--20-50-47-infrasetup-X7NQMH4EDY5R9E8C.log
+[20:52:00] === phase RUN ===
+[20:52:00] $ bash -c set -o pipefail; export PATH=/home/ubuntu/miniconda3/bin:/home/ubuntu/miniconda3/condabin:$PATH; unset CONDA_PREFIX CONDA_DEFAULT_ENV CONDA_PROMPT_MODIFIER CONDA_PYTHON_EXE CONDA_SHLVL CONDA_EXE _CE_M _CE_CONDA; source /home/ubuntu/chipyard-rose/env.sh; cd /home/ubuntu/chipyard-rose/sims/firesim; source /home/ubuntu/chipyard-rose/sims/firesim/sourceme-manager.sh --skip-ssh-setup; cd /home/ubuntu/chipyard-rose/sims/firesim/deploy; firesim -c /var/lib/fq/jobs/3086/config_runtime.yaml -a /var/lib/fq/jobs/3086/config_hwdb.yaml runworkload
+./env.sh: line 4: /scratch/dima/rose-infra/RoSE/soc/sim/chipyard/sims/firesim/../../env.sh: No such file or directory
+FireSim Manager. Docs: https://docs.fires.im
+Running: runworkload
+
+Please rename your 'deploy_triplet_override' key in your hwdb entry to 'deploy_quintuplet_override'. Support for 'deploy_triplet_override' will be removed in the future.
+firesim_rocket_30MHz_singlecore_no_nic is overriding a deploy quintuplet in your config_hwdb.yaml file. Make sure you understand why!
+Please rename your 'deploy_triplet_override' key in your hwdb entry to 'deploy_quintuplet_override'. Support for 'deploy_triplet_override' will be removed in the future.
+firesim-rocket-singlecore-fp32gemmini-with-airsim-fast-no-nic-l2-llc4mb-ddr3 is overriding a deploy quintuplet in your config_hwdb.yaml file. Make sure you understand why!
+Please rename your 'deploy_triplet_override' key in your hwdb entry to 'deploy_quintuplet_override'. Support for 'deploy_triplet_override' will be removed in the future.
+firesim-dual-large-boom-fp32gemmini-singlecore-with-airsim-no-nic-l2-llc4mb-ddr3 is overriding a deploy quintuplet in your config_hwdb.yaml file. Make sure you understand why!
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.RocketConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiLargeBoomConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiLargeDualBoomConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiRocketConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiRocketConfig-F45MHz_BaseVitisConfig
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketStereoAccRoccMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketStereoAccMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketDualDMAMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLBOOMDualDMAMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLBOOMDualDMAMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketStereoAccMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketEdgeDetAccMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketStereoAccNICConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RocketNICConfig-BaseF1Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLDualRocketSaturnGemminiMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLDualRocketSaturnGemminiQ31MMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLDualRocketSaturnGemminiQ31WsMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnTacitMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnDMAMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnDMAMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLBOOMMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLBOOMGemminiMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-FireSimRocketConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadHeteroTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadHeteroTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadHeteroTacitMMIOOnlyConfig-BaseF2PCIMConfig
+get_local_driver_dir f2-firesim-FireSim-SatGemDualSmallTacitMMIOOnlyConfig-BaseF2PCIMConfig
+run_farm_hosts_dict defaultdict(<class 'list'>, {'192.168.0.193': [(<runtools.run_farm.Inst object at 0x79626b9c4250>, None)]})
+set_server_hardware_config 0 None
+Creating the directory: /home/ubuntu/chipyard-rose/sims/firesim/deploy/results-workload/2026-10-18--20-52-03-fq-job-3086-fq3086x09782c38/
+[192.168.0.193] Checking if host instance is up...
+start_simulations_instance 1
+[192.168.0.193] Starting FPGA simulation for slot: 0.
+start_sim_slot slotno: 0 server_id 0 remote_sim_dir /home/ubuntu/sim_slot_0/ /home/ubuntu
+[2J
+FireSim Simulation Status @ 2026-10-18 20:52:10.783182
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/home/ubuntu/chipyard-rose/sims/firesim/deploy/results-workload/2026-10-18--20-52-03-fq-job-3086-fq3086x09782c38/
+This run's log is located in:
+/home/ubuntu/chipyard-rose/sims/firesim/deploy/logs/2026-10-18--20-52-03-runworkload-F1U6FVXCXCTRWWRE.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: 192.168.0.193 | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: 192.168.0.193 | Job: fq-job-30860 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-10-18 20:52:21.111816
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/home/ubuntu/chipyard-rose/sims/firesim/deploy/results-workload/2026-10-18--20-52-03-fq-job-3086-fq3086x09782c38/
+This run's log is located in:
+/home/ubuntu/chipyard-rose/sims/firesim/deploy/logs/2026-10-18--20-52-03-runworkload-F1U6FVXCXCTRWWRE.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: 192.168.0.193 | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: 192.168.0.193 | Job: fq-job-30860 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[192.168.0.193] Slot 0, Job fq-job-30860 completed!
+[2J
+FireSim Simulation Status @ 2026-10-18 20:52:31.752831
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/home/ubuntu/chipyard-rose/sims/firesim/deploy/results-workload/2026-10-18--20-52-03-fq-job-3086-fq3086x09782c38/
+This run's log is located in:
+/home/ubuntu/chipyard-rose/sims/firesim/deploy/logs/2026-10-18--20-52-03-runworkload-F1U6FVXCXCTRWWRE.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: 192.168.0.193 | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: 192.168.0.193 | Job: fq-job-30860 | Sim running: [32mFalse[0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+0/1 simulations are still running.
+--------------------------------------------------------------------------------
+FireSim Simulation Exited Successfully. See results in:
+/home/ubuntu/chipyard-rose/sims/firesim/deploy/results-workload/2026-10-18--20-52-03-fq-job-3086-fq3086x09782c38/
+The full log of this run is:
+/home/ubuntu/chipyard-rose/sims/firesim/deploy/logs/2026-10-18--20-52-03-runworkload-F1U6FVXCXCTRWWRE.log
+[20:52:32] === phase KILL ===
+[20:52:32] $ bash -c set -o pipefail; export PATH=/home/ubuntu/miniconda3/bin:/home/ubuntu/miniconda3/condabin:$PATH; unset CONDA_PREFIX CONDA_DEFAULT_ENV CONDA_PROMPT_MODIFIER CONDA_PYTHON_EXE CONDA_SHLVL CONDA_EXE _CE_M _CE_CONDA; source /home/ubuntu/chipyard-rose/env.sh; cd /home/ubuntu/chipyard-rose/sims/firesim; source /home/ubuntu/chipyard-rose/sims/firesim/sourceme-manager.sh --skip-ssh-setup; cd /home/ubuntu/chipyard-rose/sims/firesim/deploy; firesim -c /var/lib/fq/jobs/3086/config_runtime.yaml -a /var/lib/fq/jobs/3086/config_hwdb.yaml kill
+./env.sh: line 4: /scratch/dima/rose-infra/RoSE/soc/sim/chipyard/sims/firesim/../../env.sh: No such file or directory
+FireSim Manager. Docs: https://docs.fires.im
+Running: kill
+
+Please rename your 'deploy_triplet_override' key in your hwdb entry to 'deploy_quintuplet_override'. Support for 'deploy_triplet_override' will be removed in the future.
+firesim_rocket_30MHz_singlecore_no_nic is overriding a deploy quintuplet in your config_hwdb.yaml file. Make sure you understand why!
+Please rename your 'deploy_triplet_override' key in your hwdb entry to 'deploy_quintuplet_override'. Support for 'deploy_triplet_override' will be removed in the future.
+firesim-rocket-singlecore-fp32gemmini-with-airsim-fast-no-nic-l2-llc4mb-ddr3 is overriding a deploy quintuplet in your config_hwdb.yaml file. Make sure you understand why!
+Please rename your 'deploy_triplet_override' key in your hwdb entry to 'deploy_quintuplet_override'. Support for 'deploy_triplet_override' will be removed in the future.
+firesim-dual-large-boom-fp32gemmini-singlecore-with-airsim-no-nic-l2-llc4mb-ddr3 is overriding a deploy quintuplet in your config_hwdb.yaml file. Make sure you understand why!
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.RocketConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiLargeBoomConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiLargeDualBoomConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiRocketConfig-F30MHz_BaseVitisConfig
+get_local_driver_dir f2-firesim-FireSim-DDR3FRFCFSLLC4MB_WithDefaultFireSimBridges_WithFireSimConfigTweaks_chipyard.AirSimIOTLFPGemminiRocketConfig-F45MHz_BaseVitisConfig
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketStereoAccRoccMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketStereoAccMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketDualDMAMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLBOOMDualDMAMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLBOOMDualDMAMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketStereoAccMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketEdgeDetAccMMIOOnlyConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RoseTLRocketStereoAccNICConfig-BaseF1Config
+get_local_driver_dir f1-firesim-FireSim-RocketNICConfig-BaseF1Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLDualRocketSaturnGemminiMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLDualRocketSaturnGemminiQ31MMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLDualRocketSaturnGemminiQ31WsMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnTacitMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnDMAMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLRocketSaturnDMAMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLBOOMMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-RoseTLBOOMGemminiMMIOOnlyConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir xilinx_alveo_u250-firesim-FireSim-FireSimRocketConfig-BaseXilinxAlveoU250Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemDualLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadSmallTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadLargeTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadHeteroTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-RoseTLQuadHeteroTacitMMIOOnlyConfig-BaseF2Config
+get_local_driver_dir f2-firesim-FireSim-SatGemQuadHeteroTacitMMIOOnlyConfig-BaseF2PCIMConfig
+get_local_driver_dir f2-firesim-FireSim-SatGemDualSmallTacitMMIOOnlyConfig-BaseF2PCIMConfig
+run_farm_hosts_dict defaultdict(<class 'list'>, {'192.168.0.193': [(<runtools.run_farm.Inst object at 0x7de966a38250>, None)]})
+set_server_hardware_config 0 None
+[192.168.0.193] Killing FPGA simulation for slot: 0.
+Warning: run() received nonzero return code 1 while executing 'sudo pkill -SIGKILL FireSim-f2'!
+Confirming exit...
+screenoutput There are screens on:
+	12975.virtual_jtag	(10/18/26 20:51:56)	(Detached)
+	12811.hw_server	(10/18/26 20:51:55)	(Detached)
+2 Sockets in /run/screen/S-ubuntu.
+The full log of this run is:
+/home/ubuntu/chipyard-rose/sims/firesim/deploy/logs/2026-10-18--20-52-35-kill-HVUR20EGGO2T8J65.log
+[20:52:42] === phase COLLECT -> /home/ubuntu/frtres_fusedrate_200ms_urosA ===
+[20:52:42] $ bash -c mkdir -p /home/ubuntu/frtres_fusedrate_200ms_urosA; shopt -s nullglob; for r in /home/ubuntu/chipyard-rose/sims/firesim/deploy/results-workload/*-fq-job-3086-fq3086x09782c38; do cp -a "$r" /home/ubuntu/frtres_fusedrate_200ms_urosA/ || true; done

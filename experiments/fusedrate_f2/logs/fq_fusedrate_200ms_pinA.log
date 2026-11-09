@@ -1,0 +1,14 @@
+### submit fusedrate_200ms_pinA arm=xpurt hw=f2_quad_hetero_norose_tacit_q31_60mhz 2026-10-18T09:10:29Z
+#### gating against /scratch/dima/rose-infra/RoSE/experiments/fusedrate_f2/sched/sched_fusedrate_200ms_pinA.json
+#### expected_dispatches=327
+#### submit: submitted job 3071  (completion=exit, timeout=2400s)
+  logs:   fq logs 3071 -f
+  status: fq status 3071
+#### jid=3071
+#### uartlog=/scratch/dima/rose-infra/RoSE/experiments/fusedrate_f2/res/fusedrate_200ms_pinA/2026-10-18--09-11-51-fq-job-3071-fq3071x93862f45/fq-job-30710/uartlog
+#### identity OK (fusedrate_200ms_pinA)
+#### entries=327
+*** PASSED *** after 730730002 cycles
+#### GATES OK (trace_rows=329)
+#### cleaned staged elf + results for fusedrate_200ms_pinA
+############ FQDONE fusedrate_200ms_pinA ############

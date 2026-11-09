@@ -1,0 +1,9 @@
+{
+  "benchmark_name": "fq-job-3084",
+  "common_bootbinary": "fusedrate_50ms_urosB.elf",
+  "common_rootfs": null,
+  "common_simulation_outputs": [
+    "uartlog"
+  ],
+  "no_post_run_hook": true
+}

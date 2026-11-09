@@ -1,0 +1,4 @@
+decomposed_schedule: 49 jobs total (48 periodic, 1 non-periodic)
+
+Scheduled JSON saved to: /scratch/dima/rose-infra/RoSE/experiments/fusedrate_f2/sched/sched_fusedrate_50ms_cwb.json
+{"arm": "fusedrate", "workload": "networks_fusedrate_50ms", "solver": "cpsat:warmbest", "seed": 0, "ops": 563, "periodic_ops": 408, "combos": 2, "wall_s": 57.461, "objective": 59.410623, "all_ops": 390.531814, "misses": 0, "validation": {"prec_viol": 0, "prec_worst_ms": 0.0, "overlap_viol": 0, "overlap_worst_ms": 0.0, "inf_dur_assign": 0, "neg_start": 0, "before_min_start": 0}, "dispatches": 563, "json_makespan": 390.531814, "sched_hash": "d64b69045f881706e1404a3068887e19a126cd94bbc85056a90a6b1e87345e37", "picked": null, "schedule": "/scratch/dima/rose-infra/RoSE/experiments/fusedrate_f2/sched/sched_fusedrate_50ms_cwb.json"}

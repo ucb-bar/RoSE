@@ -1,0 +1,525 @@
+Script started on 2026-10-18 20:37:38+00:00 [COMMAND="stty intr ^] && sudo LD_LIBRARY_PATH=/scratch/vnikiforov/rose-fsim/lib ./FireSim-f2 +permissive   +macaddr0=00:12:6D:00:00:02 +niclog0=niclog0  +trace-select=1 +trace-start=0 +trace-end=-1 +trace-output-format=0 +dwarf-file-name=fq-job-30820-fusedrate_200ms_urosB.elf-dwarf +autocounter-readrate=0 +autocounter-filename-base=AUTOCOUNTERFILE  +print-start=0 +print-end=-1 +linklatency0=6405 +netbw0=200 +shmemportname0=default +partitioned=1 +fesvr-step-size=10000 +slotid=0 +permissive-off +prog0=fq-job-30820-fusedrate_200ms_urosB.elf   && stty intr ^c" TERM="screen" TTY="/dev/pts/6" COLUMNS="80" LINES="24"]
+AFI ID for Slot  0: agfi-0662319f4b07483a7
+AFI PCI  Vendor ID: 0x1d0f, Device ID 0xf002
+Attached to BAR0 (OCL)
+Attached to BAR4 (PCIS)
+widget_registry_t::add_widget(StreamEngine)
+cpu2fpga: 0, fpga2cpu: 4
+UART0 is here (stdin/stdout).
+command line for program 0. argc=20:
++permissive +macaddr0=00:12:6D:00:00:02 +niclog0=niclog0 +trace-select=1 +trace-start=0 +trace-end=-1 +trace-output-format=0 +dwarf-file-name=fq-job-30820-fusedrate_200ms_urosB.elf-dwarf +autocounter-readrate=0 +autocounter-filename-base=AUTOCOUNTERFILE +print-start=0 +print-end=-1 +linklatency0=6405 +netbw0=200 +shmemportname0=default +partitioned=1 +fesvr-step-size=10000 +slotid=0 +permissive-off fq-job-30820-fusedrate_200ms_urosB.elf 
+entered simulation flow execution
+finished waiting
+FireSim fingerprint: 0x46697265
+Commencing simulation.
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+*** Booting Zephyr OS build ceb2b9c3fcc2 ***
+*** microros_demo boot: yolov8_nano on hart 0 (gemmini_q31), fused_full on hart 2 (rvv_f16), mlp_control on hart 2 (rvv_f16) ***
+broker: thread alive on hart 3
+[fused_full] starting on hart 2, session_idx=1
+[yolov8_nano] starting on hart 0, session_idx=0
+[mlp_control] starting on hart 2, session_idx=2
+broker: session up s=1 id=0x81
+broker: session up s=0 id=0x81
+broker: session up s=2 id=0x81
+[mlp_control] periodic-iter cap 40 hit before net_b done — force-exiting
+[fused_full] periodic-iter cap 2 hit before net_b done — force-exiting
+[fused_full] done — total iters=2, last wall_cycles=5588
+[yolov8_nano] done — total iters=1, last wall_cycles=317542
+[mlp_control] done — total iters=40, last wall_cycles=431
+*** microros_demo exit ***
+=== TRACE_MAGIC_AUDIT: 0/459 slots missing ROS_TRACE_MAGIC ===
+=== MODELBLASTER_TRACE_CAPACITY: attempted=459 capacity=8192 slots_used=459 dropped=0 ===
+=== MODELBLASTER_ROS_TRACE_BEGIN ===
+entry_id,network,instance,dispatch_id,op,name,kind,hart,start_cycles,end_cycles
+0,yolov8_nano,0,0,,,gemmini_q31,0,1748,12454
+1,mlp_control,0,0,,,rvv_f16,2,12925,12978
+2,mlp_control,0,1,,,rvv_f16,2,12978,13004
+3,mlp_control,0,2,,,rvv_f16,2,13004,13355
+4,mlp_control,0,3,,,rvv_f16,2,13355,13371
+5,mlp_control,0,4,,,rvv_f16,2,13371,13460
+6,mlp_control,0,5,,,rvv_f16,2,13460,13467
+7,mlp_control,0,6,,,rvv_f16,2,13467,13471
+8,mlp_control,1,0,,,rvv_f16,2,22223,22267
+9,mlp_control,1,1,,,rvv_f16,2,22267,22293
+10,mlp_control,1,2,,,rvv_f16,2,22293,22574
+11,mlp_control,1,3,,,rvv_f16,2,22574,22589
+12,mlp_control,1,4,,,rvv_f16,2,22589,22660
+13,mlp_control,1,5,,,rvv_f16,2,22660,22667
+14,mlp_control,1,6,,,rvv_f16,2,22667,22669
+15,mlp_control,2,0,,,rvv_f16,2,32521,32562
+16,mlp_control,2,1,,,rvv_f16,2,32562,32587
+17,mlp_control,2,2,,,rvv_f16,2,32588,32861
+18,mlp_control,2,3,,,rvv_f16,2,32861,32877
+19,mlp_control,2,4,,,rvv_f16,2,32877,32947
+20,mlp_control,2,5,,,rvv_f16,2,32948,32954
+21,mlp_control,2,6,,,rvv_f16,2,32954,32957
+22,yolov8_nano,0,1,,,gemmini_q31,0,12455,40651
+23,mlp_control,3,0,,,rvv_f16,2,42822,42867
+24,mlp_control,3,1,,,rvv_f16,2,42867,42893
+25,mlp_control,3,2,,,rvv_f16,2,42893,43188
+26,mlp_control,3,3,,,rvv_f16,2,43188,43204
+27,mlp_control,3,4,,,rvv_f16,2,43204,43279
+28,mlp_control,3,5,,,rvv_f16,2,43279,43286
+29,mlp_control,3,6,,,rvv_f16,2,43286,43289
+30,yolov8_nano,0,2,,,gemmini_q31,0,40651,45088
+31,mlp_control,4,0,,,rvv_f16,2,52021,52065
+32,mlp_control,4,1,,,rvv_f16,2,52065,52090
+33,mlp_control,4,2,,,rvv_f16,2,52091,52372
+34,mlp_control,4,3,,,rvv_f16,2,52372,52388
+35,mlp_control,4,4,,,rvv_f16,2,52388,52458
+36,mlp_control,4,5,,,rvv_f16,2,52458,52465
+37,mlp_control,4,6,,,rvv_f16,2,52465,52468
+38,yolov8_nano,0,3,,,gemmini_q31,0,45088,58681
+39,yolov8_nano,0,4,,,gemmini_q31,0,58681,61720
+40,mlp_control,5,0,,,rvv_f16,2,62322,62364
+41,mlp_control,5,1,,,rvv_f16,2,62364,62390
+42,mlp_control,5,2,,,rvv_f16,2,62390,62674
+43,mlp_control,5,3,,,rvv_f16,2,62674,62690
+44,mlp_control,5,4,,,rvv_f16,2,62690,62764
+45,mlp_control,5,5,,,rvv_f16,2,62764,62771
+46,mlp_control,5,6,,,rvv_f16,2,62772,62775
+47,mlp_control,6,0,,,rvv_f16,2,72621,72664
+48,mlp_control,6,1,,,rvv_f16,2,72664,72689
+49,mlp_control,6,2,,,rvv_f16,2,72689,72963
+50,mlp_control,6,3,,,rvv_f16,2,72963,72978
+51,mlp_control,6,4,,,rvv_f16,2,72979,73048
+52,mlp_control,6,5,,,rvv_f16,2,73049,73055
+53,mlp_control,6,6,,,rvv_f16,2,73056,73058
+54,yolov8_nano,0,5,,,gemmini_q31,0,61720,75403
+55,yolov8_nano,0,6,,,gemmini_q31,0,75403,78206
+56,mlp_control,7,0,,,rvv_f16,2,82921,82963
+57,mlp_control,7,1,,,rvv_f16,2,82963,82988
+58,mlp_control,7,2,,,rvv_f16,2,82988,83265
+59,mlp_control,7,3,,,rvv_f16,2,83265,83281
+60,mlp_control,7,4,,,rvv_f16,2,83281,83351
+61,mlp_control,7,5,,,rvv_f16,2,83351,83358
+62,mlp_control,7,6,,,rvv_f16,2,83358,83361
+63,yolov8_nano,0,7,,,gemmini_q31,0,78207,85211
+64,yolov8_nano,0,8,,,gemmini_q31,0,85211,87995
+65,mlp_control,8,0,,,rvv_f16,2,92121,92163
+66,mlp_control,8,1,,,rvv_f16,2,92163,92188
+67,mlp_control,8,2,,,rvv_f16,2,92188,92464
+68,mlp_control,8,3,,,rvv_f16,2,92464,92479
+69,mlp_control,8,4,,,rvv_f16,2,92479,92549
+70,mlp_control,8,5,,,rvv_f16,2,92549,92556
+71,mlp_control,8,6,,,rvv_f16,2,92556,92559
+72,yolov8_nano,0,9,,,gemmini_q31,0,87995,95035
+73,yolov8_nano,0,10,,,gemmini_q31,0,95035,95865
+74,yolov8_nano,0,11,,,gemmini_q31,0,95865,96706
+75,yolov8_nano,0,12,,,gemmini_q31,0,96706,99954
+76,mlp_control,9,0,,,rvv_f16,2,102421,102469
+77,mlp_control,9,1,,,rvv_f16,2,102469,102495
+78,mlp_control,9,2,,,rvv_f16,2,102495,102802
+79,mlp_control,9,3,,,rvv_f16,2,102802,102818
+80,mlp_control,9,4,,,rvv_f16,2,102818,102896
+81,mlp_control,9,5,,,rvv_f16,2,102897,102904
+82,mlp_control,9,6,,,rvv_f16,2,102904,102907
+83,mlp_control,10,0,,,rvv_f16,2,112721,112764
+84,mlp_control,10,1,,,rvv_f16,2,112764,112789
+85,mlp_control,10,2,,,rvv_f16,2,112789,113071
+86,mlp_control,10,3,,,rvv_f16,2,113072,113088
+87,mlp_control,10,4,,,rvv_f16,2,113088,113157
+88,mlp_control,10,5,,,rvv_f16,2,113157,113164
+89,mlp_control,10,6,,,rvv_f16,2,113164,113167
+90,yolov8_nano,0,13,,,gemmini_q31,0,99954,113968
+91,yolov8_nano,0,14,,,gemmini_q31,0,113968,115863
+92,mlp_control,11,0,,,rvv_f16,2,121921,121964
+93,mlp_control,11,1,,,rvv_f16,2,121964,121989
+94,mlp_control,11,2,,,rvv_f16,2,121989,122273
+95,mlp_control,11,3,,,rvv_f16,2,122273,122289
+96,mlp_control,11,4,,,rvv_f16,2,122289,122362
+97,mlp_control,11,5,,,rvv_f16,2,122362,122369
+98,mlp_control,11,6,,,rvv_f16,2,122369,122372
+99,yolov8_nano,0,15,,,gemmini_q31,0,115864,122855
+100,yolov8_nano,0,16,,,gemmini_q31,0,122855,124193
+101,yolov8_nano,0,17,,,gemmini_q31,0,124193,131107
+102,yolov8_nano,0,18,,,gemmini_q31,0,131107,132166
+103,mlp_control,12,0,,,rvv_f16,2,132222,132264
+104,mlp_control,12,1,,,rvv_f16,2,132264,132290
+105,mlp_control,12,2,,,rvv_f16,2,132290,132575
+106,mlp_control,12,3,,,rvv_f16,2,132575,132591
+107,mlp_control,12,4,,,rvv_f16,2,132591,132664
+108,mlp_control,12,5,,,rvv_f16,2,132664,132671
+109,mlp_control,12,6,,,rvv_f16,2,132671,132674
+110,yolov8_nano,0,19,,,gemmini_q31,0,132166,135497
+111,yolov8_nano,0,20,,,gemmini_q31,0,135497,136554
+112,yolov8_nano,0,21,,,gemmini_q31,0,136554,139964
+113,yolov8_nano,0,22,,,gemmini_q31,0,139964,140386
+114,yolov8_nano,0,23,,,gemmini_q31,0,140386,141461
+115,mlp_control,13,0,,,rvv_f16,2,142521,142564
+116,mlp_control,13,1,,,rvv_f16,2,142565,142590
+117,mlp_control,13,2,,,rvv_f16,2,142590,142874
+118,mlp_control,13,3,,,rvv_f16,2,142874,142889
+119,mlp_control,13,4,,,rvv_f16,2,142889,142962
+120,mlp_control,13,5,,,rvv_f16,2,142962,142969
+121,mlp_control,13,6,,,rvv_f16,2,142969,142972
+122,yolov8_nano,0,24,,,gemmini_q31,0,141461,144811
+123,yolov8_nano,0,25,,,gemmini_q31,0,144811,145863
+124,yolov8_nano,0,26,,,gemmini_q31,0,145863,149375
+125,yolov8_nano,0,27,,,gemmini_q31,0,149375,149792
+126,yolov8_nano,0,28,,,gemmini_q31,0,149792,150367
+127,yolov8_nano,0,29,,,gemmini_q31,0,150367,151949
+128,mlp_control,14,0,,,rvv_f16,2,152822,152866
+129,mlp_control,14,1,,,rvv_f16,2,152866,152892
+130,mlp_control,14,2,,,rvv_f16,2,152892,153192
+131,mlp_control,14,3,,,rvv_f16,2,153192,153207
+132,mlp_control,14,4,,,rvv_f16,2,153208,153285
+133,mlp_control,14,5,,,rvv_f16,2,153285,153292
+134,mlp_control,14,6,,,rvv_f16,2,153292,153295
+135,yolov8_nano,0,30,,,gemmini_q31,0,151949,158741
+136,yolov8_nano,0,31,,,gemmini_q31,0,158741,159679
+137,mlp_control,15,0,,,rvv_f16,2,162021,162065
+138,mlp_control,15,1,,,rvv_f16,2,162066,162091
+139,mlp_control,15,2,,,rvv_f16,2,162091,162387
+140,mlp_control,15,3,,,rvv_f16,2,162387,162403
+141,mlp_control,15,4,,,rvv_f16,2,162404,162479
+142,mlp_control,15,5,,,rvv_f16,2,162479,162486
+143,mlp_control,15,6,,,rvv_f16,2,162486,162489
+144,yolov8_nano,0,32,,,gemmini_q31,0,159679,163105
+145,yolov8_nano,0,33,,,gemmini_q31,0,163105,163777
+146,yolov8_nano,0,34,,,gemmini_q31,0,163777,167191
+147,yolov8_nano,0,35,,,gemmini_q31,0,167191,167676
+148,yolov8_nano,0,36,,,gemmini_q31,0,167677,169362
+149,yolov8_nano,0,37,,,gemmini_q31,0,169362,169836
+150,yolov8_nano,0,38,,,gemmini_q31,0,169836,171492
+151,yolov8_nano,0,39,,,gemmini_q31,0,171492,171705
+152,yolov8_nano,0,40,,,gemmini_q31,0,171705,172191
+153,mlp_control,16,0,,,rvv_f16,2,172322,172367
+154,mlp_control,16,1,,,rvv_f16,2,172367,172392
+155,mlp_control,16,2,,,rvv_f16,2,172392,172691
+156,mlp_control,16,3,,,rvv_f16,2,172691,172707
+157,mlp_control,16,4,,,rvv_f16,2,172707,172785
+158,mlp_control,16,5,,,rvv_f16,2,172785,172792
+159,mlp_control,16,6,,,rvv_f16,2,172792,172795
+160,yolov8_nano,0,41,,,gemmini_q31,0,172191,173899
+161,yolov8_nano,0,42,,,gemmini_q31,0,173899,174373
+162,yolov8_nano,0,43,,,gemmini_q31,0,174373,176088
+163,yolov8_nano,0,44,,,gemmini_q31,0,176089,176301
+164,yolov8_nano,0,45,,,gemmini_q31,0,176301,176590
+165,yolov8_nano,0,46,,,gemmini_q31,0,176591,177571
+166,yolov8_nano,0,47,,,gemmini_q31,0,177571,180951
+167,yolov8_nano,0,48,,,gemmini_q31,0,180951,181443
+168,mlp_control,17,0,,,rvv_f16,2,182622,182671
+169,mlp_control,17,1,,,rvv_f16,2,182671,182697
+170,mlp_control,17,2,,,rvv_f16,2,182697,183027
+171,mlp_control,17,3,,,rvv_f16,2,183027,183043
+172,mlp_control,17,4,,,rvv_f16,2,183044,183128
+173,mlp_control,17,5,,,rvv_f16,2,183128,183135
+174,mlp_control,17,6,,,rvv_f16,2,183135,183138
+175,yolov8_nano,0,49,,,gemmini_q31,0,181443,183160
+176,yolov8_nano,0,50,,,gemmini_q31,0,183160,183495
+177,yolov8_nano,0,51,,,gemmini_q31,0,183495,185241
+178,yolov8_nano,0,52,,,gemmini_q31,0,185241,185487
+179,yolov8_nano,0,53,,,gemmini_q31,0,185487,186311
+180,yolov8_nano,0,54,,,gemmini_q31,0,186312,186543
+181,yolov8_nano,0,55,,,gemmini_q31,0,186543,187371
+182,yolov8_nano,0,56,,,gemmini_q31,0,187371,187481
+183,yolov8_nano,0,57,,,gemmini_q31,0,187482,187592
+184,yolov8_nano,0,58,,,gemmini_q31,0,187592,187960
+185,yolov8_nano,0,59,,,gemmini_q31,0,187960,189664
+186,yolov8_nano,0,60,,,gemmini_q31,0,189664,189848
+187,yolov8_nano,0,61,,,gemmini_q31,0,189848,190758
+188,mlp_control,18,0,,,rvv_f16,2,191922,191971
+189,mlp_control,18,1,,,rvv_f16,2,191972,191997
+190,yolov8_nano,0,62,,,gemmini_q31,0,190758,192051
+191,mlp_control,18,2,,,rvv_f16,2,191998,192329
+192,mlp_control,18,3,,,rvv_f16,2,192330,192345
+193,mlp_control,18,4,,,rvv_f16,2,192345,192429
+194,mlp_control,18,5,,,rvv_f16,2,192429,192436
+195,mlp_control,18,6,,,rvv_f16,2,192436,192439
+196,yolov8_nano,0,63,,,gemmini_q31,0,192051,193323
+197,yolov8_nano,0,64,,,gemmini_q31,0,193323,194556
+198,yolov8_nano,0,65,,,gemmini_q31,0,194556,194686
+199,yolov8_nano,0,66,,,gemmini_q31,0,194686,195104
+200,yolov8_nano,0,67,,,gemmini_q31,0,195104,196811
+201,yolov8_nano,0,68,,,gemmini_q31,0,196811,197584
+202,yolov8_nano,0,69,,,gemmini_q31,0,197584,197983
+203,yolov8_nano,0,70,,,gemmini_q31,0,197983,199270
+204,fused_full,0,0,,,rvv_f16,2,201232,201748
+205,mlp_control,19,0,,,rvv_f16,2,202477,202526
+206,mlp_control,19,1,,,rvv_f16,2,202526,202552
+207,yolov8_nano,0,71,,,gemmini_q31,0,199270,202656
+208,mlp_control,19,2,,,rvv_f16,2,202552,202883
+209,mlp_control,19,3,,,rvv_f16,2,202883,202899
+210,mlp_control,19,4,,,rvv_f16,2,202899,202982
+211,mlp_control,19,5,,,rvv_f16,2,202983,202990
+212,mlp_control,19,6,,,rvv_f16,2,202990,202993
+213,fused_full,0,1,,,rvv_f16,2,201748,202998
+214,yolov8_nano,0,72,,,gemmini_q31,0,202656,203149
+215,fused_full,0,2,,,rvv_f16,2,202998,203904
+216,fused_full,0,3,,,rvv_f16,2,203905,204438
+217,fused_full,0,4,,,rvv_f16,2,204438,204441
+218,yolov8_nano,0,73,,,gemmini_q31,0,203149,204840
+219,fused_full,0,5,,,rvv_f16,2,204441,205176
+220,fused_full,0,6,,,rvv_f16,2,205177,205231
+221,yolov8_nano,0,74,,,gemmini_q31,0,204840,205350
+222,fused_full,0,7,,,rvv_f16,2,205232,205418
+223,fused_full,0,8,,,rvv_f16,2,205418,205420
+224,fused_full,0,9,,,rvv_f16,2,205420,205481
+225,fused_full,0,10,,,rvv_f16,2,205481,205482
+226,fused_full,0,11,,,rvv_f16,2,205482,205483
+227,fused_full,0,12,,,rvv_f16,2,205483,206059
+228,fused_full,0,13,,,rvv_f16,2,206059,206395
+229,fused_full,0,14,,,rvv_f16,2,206396,206758
+230,fused_full,0,15,,,rvv_f16,2,206759,206760
+231,yolov8_nano,0,75,,,gemmini_q31,0,205351,207041
+232,yolov8_nano,0,76,,,gemmini_q31,0,207041,207252
+233,yolov8_nano,0,77,,,gemmini_q31,0,207252,208058
+234,yolov8_nano,0,78,,,gemmini_q31,0,208058,211352
+235,mlp_control,20,0,,,rvv_f16,2,212223,212275
+236,mlp_control,20,1,,,rvv_f16,2,212275,212301
+237,yolov8_nano,0,79,,,gemmini_q31,0,211353,212541
+238,mlp_control,20,2,,,rvv_f16,2,212301,212650
+239,mlp_control,20,3,,,rvv_f16,2,212650,212666
+240,mlp_control,20,4,,,rvv_f16,2,212667,212756
+241,mlp_control,20,5,,,rvv_f16,2,212756,212763
+242,mlp_control,20,6,,,rvv_f16,2,212763,212767
+243,yolov8_nano,0,80,,,gemmini_q31,0,212541,213383
+244,yolov8_nano,0,81,,,gemmini_q31,0,213383,215244
+245,yolov8_nano,0,82,,,gemmini_q31,0,215244,222068
+246,mlp_control,21,0,,,rvv_f16,2,222623,222671
+247,mlp_control,21,1,,,rvv_f16,2,222671,222697
+248,mlp_control,21,2,,,rvv_f16,2,222697,223013
+249,mlp_control,21,3,,,rvv_f16,2,223013,223028
+250,mlp_control,21,4,,,rvv_f16,2,223029,223108
+251,mlp_control,21,5,,,rvv_f16,2,223108,223115
+252,mlp_control,21,6,,,rvv_f16,2,223115,223119
+253,yolov8_nano,0,83,,,gemmini_q31,0,222068,223147
+254,yolov8_nano,0,84,,,gemmini_q31,0,223147,226515
+255,yolov8_nano,0,85,,,gemmini_q31,0,226515,227571
+256,yolov8_nano,0,86,,,gemmini_q31,0,227571,230960
+257,yolov8_nano,0,87,,,gemmini_q31,0,230960,231379
+258,mlp_control,22,0,,,rvv_f16,2,231924,231969
+259,mlp_control,22,1,,,rvv_f16,2,231969,231995
+260,mlp_control,22,2,,,rvv_f16,2,231995,232292
+261,mlp_control,22,3,,,rvv_f16,2,232292,232307
+262,mlp_control,22,4,,,rvv_f16,2,232307,232381
+263,mlp_control,22,5,,,rvv_f16,2,232382,232388
+264,mlp_control,22,6,,,rvv_f16,2,232389,232391
+265,yolov8_nano,0,88,,,gemmini_q31,0,231380,232826
+266,yolov8_nano,0,89,,,gemmini_q31,0,232826,239576
+267,yolov8_nano,0,90,,,gemmini_q31,0,239577,240213
+268,yolov8_nano,0,91,,,gemmini_q31,0,240213,241906
+269,yolov8_nano,0,92,,,gemmini_q31,0,241906,242120
+270,mlp_control,23,0,,,rvv_f16,2,242223,242268
+271,mlp_control,23,1,,,rvv_f16,2,242268,242293
+272,mlp_control,23,2,,,rvv_f16,2,242294,242594
+273,mlp_control,23,3,,,rvv_f16,2,242594,242610
+274,mlp_control,23,4,,,rvv_f16,2,242610,242685
+275,mlp_control,23,5,,,rvv_f16,2,242685,242692
+276,mlp_control,23,6,,,rvv_f16,2,242692,242695
+277,yolov8_nano,0,93,,,gemmini_q31,0,242120,242922
+278,yolov8_nano,0,94,,,gemmini_q31,0,242922,246241
+279,yolov8_nano,0,95,,,gemmini_q31,0,246241,246728
+280,yolov8_nano,0,96,,,gemmini_q31,0,246728,248395
+281,yolov8_nano,0,97,,,gemmini_q31,0,248395,248873
+282,yolov8_nano,0,98,,,gemmini_q31,0,248873,250582
+283,yolov8_nano,0,99,,,gemmini_q31,0,250582,250793
+284,yolov8_nano,0,100,,,gemmini_q31,0,250793,251593
+285,mlp_control,24,0,,,rvv_f16,2,252522,252568
+286,mlp_control,24,1,,,rvv_f16,2,252568,252593
+287,mlp_control,24,2,,,rvv_f16,2,252593,252898
+288,mlp_control,24,3,,,rvv_f16,2,252898,252914
+289,mlp_control,24,4,,,rvv_f16,2,252915,252991
+290,mlp_control,24,5,,,rvv_f16,2,252991,252998
+291,mlp_control,24,6,,,rvv_f16,2,252998,253001
+292,yolov8_nano,0,101,,,gemmini_q31,0,251593,254930
+293,yolov8_nano,0,102,,,gemmini_q31,0,254931,255258
+294,yolov8_nano,0,103,,,gemmini_q31,0,255258,256097
+295,yolov8_nano,0,104,,,gemmini_q31,0,256097,256205
+296,yolov8_nano,0,105,,,gemmini_q31,0,256206,256570
+297,yolov8_nano,0,106,,,gemmini_q31,0,256570,258271
+298,yolov8_nano,0,107,,,gemmini_q31,0,258272,258517
+299,yolov8_nano,0,108,,,gemmini_q31,0,258517,259383
+300,yolov8_nano,0,109,,,gemmini_q31,0,259383,259620
+301,yolov8_nano,0,110,,,gemmini_q31,0,259620,260487
+302,yolov8_nano,0,111,,,gemmini_q31,0,260487,260593
+303,yolov8_nano,0,112,,,gemmini_q31,0,260593,260960
+304,yolov8_nano,0,113,,,gemmini_q31,0,260960,262639
+305,mlp_control,25,0,,,rvv_f16,2,262822,262874
+306,mlp_control,25,1,,,rvv_f16,2,262874,262900
+307,mlp_control,25,2,,,rvv_f16,2,262901,263245
+308,mlp_control,25,3,,,rvv_f16,2,263246,263262
+309,mlp_control,25,4,,,rvv_f16,2,263262,263349
+310,mlp_control,25,5,,,rvv_f16,2,263349,263356
+311,mlp_control,25,6,,,rvv_f16,2,263356,263360
+312,yolov8_nano,0,114,,,gemmini_q31,0,262639,264565
+313,yolov8_nano,0,115,,,gemmini_q31,0,264565,271328
+314,mlp_control,26,0,,,rvv_f16,2,272124,272170
+315,mlp_control,26,1,,,rvv_f16,2,272170,272196
+316,mlp_control,26,2,,,rvv_f16,2,272196,272493
+317,mlp_control,26,3,,,rvv_f16,2,272493,272509
+318,mlp_control,26,4,,,rvv_f16,2,272509,272582
+319,mlp_control,26,5,,,rvv_f16,2,272582,272589
+320,mlp_control,26,6,,,rvv_f16,2,272589,272592
+321,yolov8_nano,0,116,,,gemmini_q31,0,271328,273197
+322,yolov8_nano,0,117,,,gemmini_q31,0,273197,280133
+323,yolov8_nano,0,118,,,gemmini_q31,0,280133,281462
+324,mlp_control,27,0,,,rvv_f16,2,282424,282470
+325,mlp_control,27,1,,,rvv_f16,2,282470,282495
+326,mlp_control,27,2,,,rvv_f16,2,282495,282795
+327,mlp_control,27,3,,,rvv_f16,2,282796,282812
+328,mlp_control,27,4,,,rvv_f16,2,282812,282889
+329,mlp_control,27,5,,,rvv_f16,2,282889,282896
+330,mlp_control,27,6,,,rvv_f16,2,282896,282899
+331,yolov8_nano,0,119,,,gemmini_q31,0,281462,283653
+332,yolov8_nano,0,120,,,gemmini_q31,0,283653,292064
+333,mlp_control,28,0,,,rvv_f16,2,292724,292769
+334,mlp_control,28,1,,,rvv_f16,2,292769,292795
+335,mlp_control,28,2,,,rvv_f16,2,292795,293094
+336,mlp_control,28,3,,,rvv_f16,2,293094,293110
+337,mlp_control,28,4,,,rvv_f16,2,293110,293185
+338,mlp_control,28,5,,,rvv_f16,2,293185,293192
+339,mlp_control,28,6,,,rvv_f16,2,293192,293196
+340,yolov8_nano,0,121,,,gemmini_q31,0,292064,294228
+341,mlp_control,29,0,,,rvv_f16,2,301922,301965
+342,mlp_control,29,1,,,rvv_f16,2,301965,301991
+343,mlp_control,29,2,,,rvv_f16,2,301991,302274
+344,mlp_control,29,3,,,rvv_f16,2,302274,302290
+345,mlp_control,29,4,,,rvv_f16,2,302290,302361
+346,mlp_control,29,5,,,rvv_f16,2,302361,302368
+347,mlp_control,29,6,,,rvv_f16,2,302368,302371
+348,yolov8_nano,0,122,,,gemmini_q31,0,294229,303033
+349,yolov8_nano,0,123,,,gemmini_q31,0,303033,304752
+350,yolov8_nano,0,124,,,gemmini_q31,0,304752,305352
+351,yolov8_nano,0,125,,,gemmini_q31,0,305352,305985
+352,yolov8_nano,0,126,,,gemmini_q31,0,305985,307705
+353,yolov8_nano,0,127,,,gemmini_q31,0,307705,308180
+354,yolov8_nano,0,128,,,gemmini_q31,0,308181,309950
+355,yolov8_nano,0,129,,,gemmini_q31,0,309951,310288
+356,yolov8_nano,0,130,,,gemmini_q31,0,310288,310986
+357,mlp_control,30,0,,,rvv_f16,2,312222,312269
+358,mlp_control,30,1,,,rvv_f16,2,312269,312295
+359,mlp_control,30,2,,,rvv_f16,2,312295,312614
+360,mlp_control,30,3,,,rvv_f16,2,312614,312630
+361,mlp_control,30,4,,,rvv_f16,2,312630,312711
+362,mlp_control,30,5,,,rvv_f16,2,312711,312718
+363,mlp_control,30,6,,,rvv_f16,2,312718,312721
+364,yolov8_nano,0,131,,,gemmini_q31,0,310986,313051
+365,yolov8_nano,0,132,,,gemmini_q31,0,313051,313604
+366,yolov8_nano,0,133,,,gemmini_q31,0,313604,315727
+367,yolov8_nano,0,134,,,gemmini_q31,0,315727,316159
+368,yolov8_nano,0,135,,,gemmini_q31,0,316159,316310
+369,yolov8_nano,0,136,,,gemmini_q31,0,316310,316565
+370,yolov8_nano,0,137,,,gemmini_q31,0,316565,317003
+371,yolov8_nano,0,138,,,gemmini_q31,0,317004,317125
+372,yolov8_nano,0,139,,,gemmini_q31,0,317125,317566
+373,yolov8_nano,0,140,,,gemmini_q31,0,317566,317651
+374,yolov8_nano,0,141,,,gemmini_q31,0,317651,317921
+375,yolov8_nano,0,142,,,gemmini_q31,0,317921,318449
+376,yolov8_nano,0,143,,,gemmini_q31,0,318449,318592
+377,yolov8_nano,0,144,,,gemmini_q31,0,318592,319135
+378,yolov8_nano,0,145,,,gemmini_q31,0,319135,319242
+379,yolov8_nano,0,146,,,gemmini_q31,0,319242,319283
+380,mlp_control,31,0,,,rvv_f16,2,322625,322675
+381,mlp_control,31,1,,,rvv_f16,2,322675,322701
+382,mlp_control,31,2,,,rvv_f16,2,322701,323033
+383,mlp_control,31,3,,,rvv_f16,2,323033,323049
+384,mlp_control,31,4,,,rvv_f16,2,323049,323134
+385,mlp_control,31,5,,,rvv_f16,2,323134,323142
+386,mlp_control,31,6,,,rvv_f16,2,323142,323145
+387,mlp_control,32,0,,,rvv_f16,2,331925,331966
+388,mlp_control,32,1,,,rvv_f16,2,331966,331992
+389,mlp_control,32,2,,,rvv_f16,2,331992,332265
+390,mlp_control,32,3,,,rvv_f16,2,332265,332281
+391,mlp_control,32,4,,,rvv_f16,2,332281,332348
+392,mlp_control,32,5,,,rvv_f16,2,332348,332355
+393,mlp_control,32,6,,,rvv_f16,2,332355,332358
+394,mlp_control,33,0,,,rvv_f16,2,342224,342264
+395,mlp_control,33,1,,,rvv_f16,2,342264,342289
+396,mlp_control,33,2,,,rvv_f16,2,342289,342551
+397,mlp_control,33,3,,,rvv_f16,2,342551,342566
+398,mlp_control,33,4,,,rvv_f16,2,342567,342633
+399,mlp_control,33,5,,,rvv_f16,2,342633,342640
+400,mlp_control,33,6,,,rvv_f16,2,342640,342643
+401,mlp_control,34,0,,,rvv_f16,2,352523,352563
+402,mlp_control,34,1,,,rvv_f16,2,352563,352588
+403,mlp_control,34,2,,,rvv_f16,2,352588,352849
+404,mlp_control,34,3,,,rvv_f16,2,352849,352865
+405,mlp_control,34,4,,,rvv_f16,2,352865,352931
+406,mlp_control,34,5,,,rvv_f16,2,352931,352938
+407,mlp_control,34,6,,,rvv_f16,2,352938,352941
+408,mlp_control,35,0,,,rvv_f16,2,362823,362863
+409,mlp_control,35,1,,,rvv_f16,2,362863,362888
+410,mlp_control,35,2,,,rvv_f16,2,362888,363149
+411,mlp_control,35,3,,,rvv_f16,2,363149,363164
+412,mlp_control,35,4,,,rvv_f16,2,363164,363231
+413,mlp_control,35,5,,,rvv_f16,2,363231,363238
+414,mlp_control,35,6,,,rvv_f16,2,363238,363240
+415,mlp_control,36,0,,,rvv_f16,2,372021,372061
+416,mlp_control,36,1,,,rvv_f16,2,372061,372086
+417,mlp_control,36,2,,,rvv_f16,2,372086,372346
+418,mlp_control,36,3,,,rvv_f16,2,372347,372362
+419,mlp_control,36,4,,,rvv_f16,2,372362,372428
+420,mlp_control,36,5,,,rvv_f16,2,372428,372435
+421,mlp_control,36,6,,,rvv_f16,2,372435,372438
+422,mlp_control,37,0,,,rvv_f16,2,382321,382361
+423,mlp_control,37,1,,,rvv_f16,2,382361,382386
+424,mlp_control,37,2,,,rvv_f16,2,382386,382646
+425,mlp_control,37,3,,,rvv_f16,2,382647,382662
+426,mlp_control,37,4,,,rvv_f16,2,382662,382728
+427,mlp_control,37,5,,,rvv_f16,2,382728,382735
+428,mlp_control,37,6,,,rvv_f16,2,382735,382738
+429,mlp_control,38,0,,,rvv_f16,2,392622,392661
+430,mlp_control,38,1,,,rvv_f16,2,392661,392686
+431,mlp_control,38,2,,,rvv_f16,2,392687,392947
+432,mlp_control,38,3,,,rvv_f16,2,392947,392962
+433,mlp_control,38,4,,,rvv_f16,2,392962,393029
+434,mlp_control,38,5,,,rvv_f16,2,393029,393036
+435,mlp_control,38,6,,,rvv_f16,2,393036,393038
+436,fused_full,1,0,,,rvv_f16,2,401832,402349
+437,mlp_control,39,0,,,rvv_f16,2,403079,403120
+438,mlp_control,39,1,,,rvv_f16,2,403120,403145
+439,mlp_control,39,2,,,rvv_f16,2,403146,403416
+440,mlp_control,39,3,,,rvv_f16,2,403416,403431
+441,mlp_control,39,4,,,rvv_f16,2,403431,403500
+442,mlp_control,39,5,,,rvv_f16,2,403500,403507
+443,mlp_control,39,6,,,rvv_f16,2,403507,403510
+444,fused_full,1,1,,,rvv_f16,2,402349,403514
+445,fused_full,1,2,,,rvv_f16,2,403514,404420
+446,fused_full,1,3,,,rvv_f16,2,404420,405132
+447,fused_full,1,4,,,rvv_f16,2,405133,405134
+448,fused_full,1,5,,,rvv_f16,2,405134,405847
+449,fused_full,1,6,,,rvv_f16,2,405848,405902
+450,fused_full,1,7,,,rvv_f16,2,405902,406084
+451,fused_full,1,8,,,rvv_f16,2,406084,406085
+452,fused_full,1,9,,,rvv_f16,2,406085,406150
+453,fused_full,1,10,,,rvv_f16,2,406150,406150
+454,fused_full,1,11,,,rvv_f16,2,406151,406152
+455,fused_full,1,12,,,rvv_f16,2,406152,406728
+456,fused_full,1,13,,,rvv_f16,2,406728,407067
+457,fused_full,1,14,,,rvv_f16,2,407068,407418
+458,fused_full,1,15,,,rvv_f16,2,407418,407420
+=== MODELBLASTER_ROS_TRACE_END (skipped=0 corrupted, dropped=0 overflow, emitted=459) ===
+=== MODELBLASTER_NET_AUDIT_BEGIN ===
+net_audit,network,hart,iters,target_iters,op_count,expected_rows
+net_audit,yolov8_nano,0,1,1,147,147
+net_audit,fused_full,2,2,2,16,32
+net_audit,mlp_control,2,40,40,7,280
+=== MODELBLASTER_NET_AUDIT_END ===
+=== MODELBLASTER_TRACE_VERDICT: OK expected_rows=459 attempted=459 emitted=459 dropped=0 init_failures=0 zero_iter_nets=0 short_nets=0 ===
+=== MODELBLASTER_WALL_CYCLES [yolov8_nano] === 317542
+=== MODELBLASTER_WALL_CYCLES [fused_full] === 5588
+=== MODELBLASTER_WALL_CYCLES [mlp_control] === 431
+
+Simulation complete.
+*** PASSED *** after 494920002 cycles
+
+Emulation Performance Summary
+------------------------------
+Wallclock Time Elapsed: 10.8 s
+Host Frequency: 60.000 MHz
+Target Cycles Emulated: 494920002
+Effective Target Frequency: 45.706 MHz
+FMR: 1.31
+Note: The latter three figures are based on the fastest target clock.
+
+Script done on 2026-10-18 20:37:50+00:00 [COMMAND_EXIT_CODE="0"]

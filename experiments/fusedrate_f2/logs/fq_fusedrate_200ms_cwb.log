@@ -1,0 +1,14 @@
+### submit fusedrate_200ms_cwb arm=xpurt hw=f2_quad_hetero_norose_tacit_q31_60mhz 2026-10-18T09:06:05Z
+#### gating against /scratch/dima/rose-infra/RoSE/experiments/fusedrate_f2/sched/sched_fusedrate_200ms_cwb.json
+#### expected_dispatches=467
+#### submit: submitted job 3070  (completion=exit, timeout=2400s)
+  logs:   fq logs 3070 -f
+  status: fq status 3070
+#### jid=3070
+#### uartlog=/scratch/dima/rose-infra/RoSE/experiments/fusedrate_f2/res/fusedrate_200ms_cwb/uartlog
+#### identity OK (fusedrate_200ms_cwb)
+#### entries=467
+*** PASSED *** after 530190002 cycles
+#### GATES OK (trace_rows=469)
+#### cleaned staged elf + results for fusedrate_200ms_cwb
+############ FQDONE fusedrate_200ms_cwb ############

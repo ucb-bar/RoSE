@@ -1,0 +1,19 @@
+### submit fusedrate_200ms_urosB arm=uros hw=f2_quad_hetero_norose_tacit_q31_60mhz 2026-10-18T20:35:09Z
+#### expected_dispatches=-1
+#### submit: submitted job 3082  (completion=exit, timeout=2400s)
+  logs:   fq logs 3082 -f
+  status: fq status 3082
+#### jid=3082
+#### uartlog=/scratch/dima/rose-infra/RoSE/experiments/fusedrate_f2/res/fusedrate_200ms_urosB/uartlog
+#### TRACE_MAGIC_AUDIT: 0/459 slots missing ROS_TRACE_MAGIC ===
+#### per-net done lines:
+[fused_full] done — total iters=2, last wall_cycles=5588
+[yolov8_nano] done — total iters=1, last wall_cycles=317542
+[mlp_control] done — total iters=40, last wall_cycles=431
+#### boot: *** microros_demo boot: yolov8_nano on hart 0 (gemmini_q31), fused_full on hart 2 (rvv_f16), mlp_control on hart 2 (rvv_f16) ***
+#### placement OK (fused_full on hart 2)
+#### fused instances OK (2 == declared 2)
+*** PASSED *** after 494920002 cycles
+#### GATES OK (trace_rows=459)
+#### cleaned staged elf + results for fusedrate_200ms_urosB
+############ FQDONE fusedrate_200ms_urosB ############

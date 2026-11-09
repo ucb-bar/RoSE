@@ -1,0 +1,4562 @@
+{
+ "dot_file": "",
+ "dispatches": {
+  "fused_full_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 0.0,
+   "duration": 0.314124,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_0_gemmini_q31_conv2d_s8_N1xIC1xIH60xIW90xOC16xOH30xOW45xKH5xKW5xSH2xSW2xPH2xPW2"
+  },
+  "fused_full_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 0.314124,
+   "duration": 0.320155,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_1_gemmini_q31_conv2d_s8_N1xIC16xIH30xIW45xOC32xOH15xOW23xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "fused_full_dispatch_0"
+  },
+  "fused_full_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 0.634279,
+   "duration": 0.173463,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_2_gemmini_q31_conv2d_s8_N1xIC32xIH15xIW23xOC64xOH8xOW12xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "fused_full_dispatch_1"
+  },
+  "fused_full_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 0.807742,
+   "duration": 0.08471,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_3_gemmini_q31_conv2d_s8_N1xIC64xIH8xIW12xOC64xOH4xOW6xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "fused_full_dispatch_2"
+  },
+  "fused_full_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 0.892452,
+   "duration": 0.101982,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_4_gemmini_q31_cast_i8_to_f16_n1536",
+   "time_dependency": "fused_full_dispatch_3"
+  },
+  "fused_full_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 0.994434,
+   "duration": 83.779735,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_5_gemmini_q31_linear_f16_M1xK1536xN512",
+   "time_dependency": "fused_full_dispatch_4"
+  },
+  "fused_full_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 84.774169,
+   "duration": 0.016934,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_6_gemmini_q31_conv2d_s8_N1xIC4xIH8xIW8xOC16xOH8xOW8xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "fused_full_dispatch_5"
+  },
+  "fused_full_dispatch_7": {
+   "id": 7,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_6"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 84.791103,
+   "duration": 0.023211,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_7_gemmini_q31_conv2d_s8_N1xIC16xIH8xIW8xOC16xOH8xOW8xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "fused_full_dispatch_6"
+  },
+  "fused_full_dispatch_8": {
+   "id": 8,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_7"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 84.814314,
+   "duration": 0.072322,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_8_gemmini_q31_cast_i8_to_f16_n1024",
+   "time_dependency": "fused_full_dispatch_7"
+  },
+  "fused_full_dispatch_9": {
+   "id": 9,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_8"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 84.886636,
+   "duration": 6.938273,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_9_gemmini_q31_linear_f16_M1xK1024xN64",
+   "time_dependency": "fused_full_dispatch_8"
+  },
+  "fused_full_dispatch_10": {
+   "id": 10,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 91.824909,
+   "duration": 0.00191,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_10_gemmini_q31_cast_i8_to_f16_n21",
+   "time_dependency": "fused_full_dispatch_9"
+  },
+  "fused_full_dispatch_11": {
+   "id": 11,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_5",
+    "fused_full_dispatch_9",
+    "fused_full_dispatch_10"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 91.826819,
+   "duration": 0.011861,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_11_gemmini_q31_cat3_c1_f16_N1xH1xW1xC_inputs512|64|21xC_total597",
+   "time_dependency": "fused_full_dispatch_10"
+  },
+  "fused_full_dispatch_12": {
+   "id": 12,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_11"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 91.83868,
+   "duration": 126.498574,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_12_gemmini_q31_lstm_f16_in_size597xH128",
+   "time_dependency": "fused_full_dispatch_11"
+  },
+  "fused_full_dispatch_13": {
+   "id": 13,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_12"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 218.337254,
+   "duration": 41.269505,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_13_gemmini_q31_lstm_f16_in_size128xH128",
+   "time_dependency": "fused_full_dispatch_12"
+  },
+  "fused_full_dispatch_14": {
+   "id": 14,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_13"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 259.606759,
+   "duration": 41.333828,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_14_gemmini_q31_lstm_f16_in_size128xH128",
+   "time_dependency": "fused_full_dispatch_13"
+  },
+  "fused_full_dispatch_15": {
+   "id": 15,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full_dispatch_14"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 300.940587,
+   "duration": 0.027518,
+   "job_name": "fused_full",
+   "module_name": "fused_full$dispatch_15_gemmini_q31_linear_f16_M1xK128xN2",
+   "time_dependency": "fused_full_dispatch_14"
+  },
+  "mlp_control_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 300.968105,
+   "duration": 0.05017,
+   "job_name": "mlp_control",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 301.018275,
+   "duration": 0.025003,
+   "job_name": "mlp_control",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control_dispatch_0"
+  },
+  "mlp_control_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 301.043278,
+   "duration": 0.341696,
+   "job_name": "mlp_control",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control_dispatch_1"
+  },
+  "mlp_control_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 301.384974,
+   "duration": 0.015066,
+   "job_name": "mlp_control",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control_dispatch_2"
+  },
+  "mlp_control_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 301.40004,
+   "duration": 0.08676,
+   "job_name": "mlp_control",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control_dispatch_3"
+  },
+  "mlp_control_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 301.4868,
+   "duration": 0.006353,
+   "job_name": "mlp_control",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control_dispatch_4"
+  },
+  "mlp_control_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 301.493153,
+   "duration": 0.002814,
+   "job_name": "mlp_control",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control_dispatch_5"
+  },
+  "mlp_control1_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 301.495967,
+   "duration": 0.05017,
+   "job_name": "mlp_control1",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control1_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control1_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 301.546137,
+   "duration": 0.025003,
+   "job_name": "mlp_control1",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control1_dispatch_0"
+  },
+  "mlp_control1_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control1_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 301.57114,
+   "duration": 0.341696,
+   "job_name": "mlp_control1",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control1_dispatch_1"
+  },
+  "mlp_control1_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control1_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 301.912836,
+   "duration": 0.015066,
+   "job_name": "mlp_control1",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control1_dispatch_2"
+  },
+  "mlp_control1_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control1_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 301.927902,
+   "duration": 0.08676,
+   "job_name": "mlp_control1",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control1_dispatch_3"
+  },
+  "mlp_control1_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control1_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.014662,
+   "duration": 0.006353,
+   "job_name": "mlp_control1",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control1_dispatch_4"
+  },
+  "mlp_control1_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control1_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.021015,
+   "duration": 0.002814,
+   "job_name": "mlp_control1",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control1_dispatch_5"
+  },
+  "mlp_control2_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.023829,
+   "duration": 0.05017,
+   "job_name": "mlp_control2",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control2_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control2_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.073999,
+   "duration": 0.025003,
+   "job_name": "mlp_control2",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control2_dispatch_0"
+  },
+  "mlp_control2_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control2_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.099002,
+   "duration": 0.341696,
+   "job_name": "mlp_control2",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control2_dispatch_1"
+  },
+  "mlp_control2_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control2_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.440698,
+   "duration": 0.015066,
+   "job_name": "mlp_control2",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control2_dispatch_2"
+  },
+  "mlp_control2_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control2_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.455764,
+   "duration": 0.08676,
+   "job_name": "mlp_control2",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control2_dispatch_3"
+  },
+  "mlp_control2_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control2_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.542524,
+   "duration": 0.006353,
+   "job_name": "mlp_control2",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control2_dispatch_4"
+  },
+  "mlp_control2_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control2_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.548877,
+   "duration": 0.002814,
+   "job_name": "mlp_control2",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control2_dispatch_5"
+  },
+  "mlp_control3_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.551691,
+   "duration": 0.05017,
+   "job_name": "mlp_control3",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control3_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control3_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.601861,
+   "duration": 0.025003,
+   "job_name": "mlp_control3",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control3_dispatch_0"
+  },
+  "mlp_control3_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control3_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.626864,
+   "duration": 0.341696,
+   "job_name": "mlp_control3",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control3_dispatch_1"
+  },
+  "mlp_control3_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control3_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.96856,
+   "duration": 0.015066,
+   "job_name": "mlp_control3",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control3_dispatch_2"
+  },
+  "mlp_control3_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control3_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 302.983626,
+   "duration": 0.08676,
+   "job_name": "mlp_control3",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control3_dispatch_3"
+  },
+  "mlp_control3_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control3_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.070386,
+   "duration": 0.006353,
+   "job_name": "mlp_control3",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control3_dispatch_4"
+  },
+  "mlp_control3_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control3_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.076739,
+   "duration": 0.002814,
+   "job_name": "mlp_control3",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control3_dispatch_5"
+  },
+  "mlp_control4_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.079553,
+   "duration": 0.05017,
+   "job_name": "mlp_control4",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control4_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control4_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.129723,
+   "duration": 0.025003,
+   "job_name": "mlp_control4",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control4_dispatch_0"
+  },
+  "mlp_control4_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control4_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.154726,
+   "duration": 0.341696,
+   "job_name": "mlp_control4",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control4_dispatch_1"
+  },
+  "mlp_control4_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control4_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.496422,
+   "duration": 0.015066,
+   "job_name": "mlp_control4",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control4_dispatch_2"
+  },
+  "mlp_control4_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control4_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.511488,
+   "duration": 0.08676,
+   "job_name": "mlp_control4",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control4_dispatch_3"
+  },
+  "mlp_control4_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control4_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.598248,
+   "duration": 0.006353,
+   "job_name": "mlp_control4",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control4_dispatch_4"
+  },
+  "mlp_control4_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control4_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.604601,
+   "duration": 0.002814,
+   "job_name": "mlp_control4",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control4_dispatch_5"
+  },
+  "mlp_control5_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.607415,
+   "duration": 0.05017,
+   "job_name": "mlp_control5",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control5_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control5_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.657585,
+   "duration": 0.025003,
+   "job_name": "mlp_control5",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control5_dispatch_0"
+  },
+  "mlp_control5_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control5_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 303.682588,
+   "duration": 0.341696,
+   "job_name": "mlp_control5",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control5_dispatch_1"
+  },
+  "mlp_control5_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control5_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.024284,
+   "duration": 0.015066,
+   "job_name": "mlp_control5",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control5_dispatch_2"
+  },
+  "mlp_control5_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control5_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.03935,
+   "duration": 0.08676,
+   "job_name": "mlp_control5",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control5_dispatch_3"
+  },
+  "mlp_control5_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control5_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.12611,
+   "duration": 0.006353,
+   "job_name": "mlp_control5",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control5_dispatch_4"
+  },
+  "mlp_control5_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control5_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.132463,
+   "duration": 0.002814,
+   "job_name": "mlp_control5",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control5_dispatch_5"
+  },
+  "mlp_control6_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.135277,
+   "duration": 0.05017,
+   "job_name": "mlp_control6",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control6_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control6_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.185447,
+   "duration": 0.025003,
+   "job_name": "mlp_control6",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control6_dispatch_0"
+  },
+  "mlp_control6_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control6_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.21045,
+   "duration": 0.341696,
+   "job_name": "mlp_control6",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control6_dispatch_1"
+  },
+  "mlp_control6_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control6_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.552146,
+   "duration": 0.015066,
+   "job_name": "mlp_control6",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control6_dispatch_2"
+  },
+  "mlp_control6_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control6_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.567212,
+   "duration": 0.08676,
+   "job_name": "mlp_control6",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control6_dispatch_3"
+  },
+  "mlp_control6_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control6_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.653972,
+   "duration": 0.006353,
+   "job_name": "mlp_control6",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control6_dispatch_4"
+  },
+  "mlp_control6_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control6_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.660325,
+   "duration": 0.002814,
+   "job_name": "mlp_control6",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control6_dispatch_5"
+  },
+  "mlp_control7_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.663139,
+   "duration": 0.05017,
+   "job_name": "mlp_control7",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control7_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control7_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.713309,
+   "duration": 0.025003,
+   "job_name": "mlp_control7",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control7_dispatch_0"
+  },
+  "mlp_control7_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control7_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 304.738312,
+   "duration": 0.341696,
+   "job_name": "mlp_control7",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control7_dispatch_1"
+  },
+  "mlp_control7_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control7_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.080008,
+   "duration": 0.015066,
+   "job_name": "mlp_control7",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control7_dispatch_2"
+  },
+  "mlp_control7_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control7_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.095074,
+   "duration": 0.08676,
+   "job_name": "mlp_control7",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control7_dispatch_3"
+  },
+  "mlp_control7_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control7_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.181834,
+   "duration": 0.006353,
+   "job_name": "mlp_control7",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control7_dispatch_4"
+  },
+  "mlp_control7_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control7_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.188187,
+   "duration": 0.002814,
+   "job_name": "mlp_control7",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control7_dispatch_5"
+  },
+  "mlp_control8_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.191001,
+   "duration": 0.05017,
+   "job_name": "mlp_control8",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control8_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control8_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.241171,
+   "duration": 0.025003,
+   "job_name": "mlp_control8",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control8_dispatch_0"
+  },
+  "mlp_control8_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control8_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.266174,
+   "duration": 0.341696,
+   "job_name": "mlp_control8",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control8_dispatch_1"
+  },
+  "mlp_control8_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control8_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.60787,
+   "duration": 0.015066,
+   "job_name": "mlp_control8",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control8_dispatch_2"
+  },
+  "mlp_control8_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control8_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.622936,
+   "duration": 0.08676,
+   "job_name": "mlp_control8",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control8_dispatch_3"
+  },
+  "mlp_control8_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control8_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.709696,
+   "duration": 0.006353,
+   "job_name": "mlp_control8",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control8_dispatch_4"
+  },
+  "mlp_control8_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control8_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.716049,
+   "duration": 0.002814,
+   "job_name": "mlp_control8",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control8_dispatch_5"
+  },
+  "mlp_control9_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.718863,
+   "duration": 0.05017,
+   "job_name": "mlp_control9",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control9_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control9_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.769033,
+   "duration": 0.025003,
+   "job_name": "mlp_control9",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control9_dispatch_0"
+  },
+  "mlp_control9_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control9_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 305.794036,
+   "duration": 0.341696,
+   "job_name": "mlp_control9",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control9_dispatch_1"
+  },
+  "mlp_control9_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control9_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.135732,
+   "duration": 0.015066,
+   "job_name": "mlp_control9",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control9_dispatch_2"
+  },
+  "mlp_control9_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control9_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.150798,
+   "duration": 0.08676,
+   "job_name": "mlp_control9",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control9_dispatch_3"
+  },
+  "mlp_control9_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control9_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.237558,
+   "duration": 0.006353,
+   "job_name": "mlp_control9",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control9_dispatch_4"
+  },
+  "mlp_control9_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control9_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.243911,
+   "duration": 0.002814,
+   "job_name": "mlp_control9",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control9_dispatch_5"
+  },
+  "mlp_control10_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.246725,
+   "duration": 0.05017,
+   "job_name": "mlp_control10",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control10_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control10_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.296895,
+   "duration": 0.025003,
+   "job_name": "mlp_control10",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control10_dispatch_0"
+  },
+  "mlp_control10_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control10_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.321898,
+   "duration": 0.341696,
+   "job_name": "mlp_control10",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control10_dispatch_1"
+  },
+  "mlp_control10_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control10_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.663594,
+   "duration": 0.015066,
+   "job_name": "mlp_control10",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control10_dispatch_2"
+  },
+  "mlp_control10_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control10_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.67866,
+   "duration": 0.08676,
+   "job_name": "mlp_control10",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control10_dispatch_3"
+  },
+  "mlp_control10_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control10_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.76542,
+   "duration": 0.006353,
+   "job_name": "mlp_control10",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control10_dispatch_4"
+  },
+  "mlp_control10_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control10_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.771773,
+   "duration": 0.002814,
+   "job_name": "mlp_control10",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control10_dispatch_5"
+  },
+  "mlp_control11_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.774587,
+   "duration": 0.05017,
+   "job_name": "mlp_control11",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control11_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control11_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.824757,
+   "duration": 0.025003,
+   "job_name": "mlp_control11",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control11_dispatch_0"
+  },
+  "mlp_control11_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control11_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 306.84976,
+   "duration": 0.341696,
+   "job_name": "mlp_control11",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control11_dispatch_1"
+  },
+  "mlp_control11_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control11_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.191456,
+   "duration": 0.015066,
+   "job_name": "mlp_control11",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control11_dispatch_2"
+  },
+  "mlp_control11_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control11_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.206522,
+   "duration": 0.08676,
+   "job_name": "mlp_control11",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control11_dispatch_3"
+  },
+  "mlp_control11_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control11_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.293282,
+   "duration": 0.006353,
+   "job_name": "mlp_control11",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control11_dispatch_4"
+  },
+  "mlp_control11_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control11_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.299635,
+   "duration": 0.002814,
+   "job_name": "mlp_control11",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control11_dispatch_5"
+  },
+  "mlp_control12_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.302449,
+   "duration": 0.05017,
+   "job_name": "mlp_control12",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control12_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control12_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.352619,
+   "duration": 0.025003,
+   "job_name": "mlp_control12",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control12_dispatch_0"
+  },
+  "mlp_control12_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control12_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.377622,
+   "duration": 0.341696,
+   "job_name": "mlp_control12",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control12_dispatch_1"
+  },
+  "mlp_control12_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control12_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.719318,
+   "duration": 0.015066,
+   "job_name": "mlp_control12",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control12_dispatch_2"
+  },
+  "mlp_control12_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control12_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.734384,
+   "duration": 0.08676,
+   "job_name": "mlp_control12",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control12_dispatch_3"
+  },
+  "mlp_control12_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control12_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.821144,
+   "duration": 0.006353,
+   "job_name": "mlp_control12",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control12_dispatch_4"
+  },
+  "mlp_control12_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control12_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.827497,
+   "duration": 0.002814,
+   "job_name": "mlp_control12",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control12_dispatch_5"
+  },
+  "mlp_control13_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.830311,
+   "duration": 0.05017,
+   "job_name": "mlp_control13",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control13_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control13_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.880481,
+   "duration": 0.025003,
+   "job_name": "mlp_control13",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control13_dispatch_0"
+  },
+  "mlp_control13_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control13_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 307.905484,
+   "duration": 0.341696,
+   "job_name": "mlp_control13",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control13_dispatch_1"
+  },
+  "mlp_control13_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control13_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.24718,
+   "duration": 0.015066,
+   "job_name": "mlp_control13",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control13_dispatch_2"
+  },
+  "mlp_control13_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control13_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.262246,
+   "duration": 0.08676,
+   "job_name": "mlp_control13",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control13_dispatch_3"
+  },
+  "mlp_control13_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control13_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.349006,
+   "duration": 0.006353,
+   "job_name": "mlp_control13",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control13_dispatch_4"
+  },
+  "mlp_control13_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control13_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.355359,
+   "duration": 0.002814,
+   "job_name": "mlp_control13",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control13_dispatch_5"
+  },
+  "mlp_control14_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.358173,
+   "duration": 0.05017,
+   "job_name": "mlp_control14",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control14_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control14_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.408343,
+   "duration": 0.025003,
+   "job_name": "mlp_control14",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control14_dispatch_0"
+  },
+  "mlp_control14_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control14_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.433346,
+   "duration": 0.341696,
+   "job_name": "mlp_control14",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control14_dispatch_1"
+  },
+  "mlp_control14_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control14_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.775042,
+   "duration": 0.015066,
+   "job_name": "mlp_control14",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control14_dispatch_2"
+  },
+  "mlp_control14_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control14_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.790108,
+   "duration": 0.08676,
+   "job_name": "mlp_control14",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control14_dispatch_3"
+  },
+  "mlp_control14_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control14_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.876868,
+   "duration": 0.006353,
+   "job_name": "mlp_control14",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control14_dispatch_4"
+  },
+  "mlp_control14_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control14_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.883221,
+   "duration": 0.002814,
+   "job_name": "mlp_control14",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control14_dispatch_5"
+  },
+  "mlp_control15_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.886035,
+   "duration": 0.05017,
+   "job_name": "mlp_control15",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control15_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control15_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.936205,
+   "duration": 0.025003,
+   "job_name": "mlp_control15",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control15_dispatch_0"
+  },
+  "mlp_control15_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control15_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 308.961208,
+   "duration": 0.341696,
+   "job_name": "mlp_control15",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control15_dispatch_1"
+  },
+  "mlp_control15_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control15_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.302904,
+   "duration": 0.015066,
+   "job_name": "mlp_control15",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control15_dispatch_2"
+  },
+  "mlp_control15_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control15_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.31797,
+   "duration": 0.08676,
+   "job_name": "mlp_control15",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control15_dispatch_3"
+  },
+  "mlp_control15_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control15_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.40473,
+   "duration": 0.006353,
+   "job_name": "mlp_control15",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control15_dispatch_4"
+  },
+  "mlp_control15_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control15_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.411083,
+   "duration": 0.002814,
+   "job_name": "mlp_control15",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control15_dispatch_5"
+  },
+  "mlp_control16_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.413897,
+   "duration": 0.05017,
+   "job_name": "mlp_control16",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control16_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control16_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.464067,
+   "duration": 0.025003,
+   "job_name": "mlp_control16",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control16_dispatch_0"
+  },
+  "mlp_control16_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control16_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.48907,
+   "duration": 0.341696,
+   "job_name": "mlp_control16",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control16_dispatch_1"
+  },
+  "mlp_control16_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control16_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.830766,
+   "duration": 0.015066,
+   "job_name": "mlp_control16",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control16_dispatch_2"
+  },
+  "mlp_control16_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control16_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.845832,
+   "duration": 0.08676,
+   "job_name": "mlp_control16",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control16_dispatch_3"
+  },
+  "mlp_control16_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control16_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.932592,
+   "duration": 0.006353,
+   "job_name": "mlp_control16",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control16_dispatch_4"
+  },
+  "mlp_control16_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control16_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.938945,
+   "duration": 0.002814,
+   "job_name": "mlp_control16",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control16_dispatch_5"
+  },
+  "mlp_control17_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.941759,
+   "duration": 0.05017,
+   "job_name": "mlp_control17",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control17_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control17_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 309.991929,
+   "duration": 0.025003,
+   "job_name": "mlp_control17",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control17_dispatch_0"
+  },
+  "mlp_control17_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control17_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.016932,
+   "duration": 0.341696,
+   "job_name": "mlp_control17",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control17_dispatch_1"
+  },
+  "mlp_control17_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control17_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.358628,
+   "duration": 0.015066,
+   "job_name": "mlp_control17",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control17_dispatch_2"
+  },
+  "mlp_control17_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control17_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.373694,
+   "duration": 0.08676,
+   "job_name": "mlp_control17",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control17_dispatch_3"
+  },
+  "mlp_control17_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control17_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.460454,
+   "duration": 0.006353,
+   "job_name": "mlp_control17",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control17_dispatch_4"
+  },
+  "mlp_control17_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control17_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.466807,
+   "duration": 0.002814,
+   "job_name": "mlp_control17",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control17_dispatch_5"
+  },
+  "mlp_control18_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.469621,
+   "duration": 0.05017,
+   "job_name": "mlp_control18",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control18_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control18_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.519791,
+   "duration": 0.025003,
+   "job_name": "mlp_control18",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control18_dispatch_0"
+  },
+  "mlp_control18_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control18_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.544794,
+   "duration": 0.341696,
+   "job_name": "mlp_control18",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control18_dispatch_1"
+  },
+  "mlp_control18_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control18_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.88649,
+   "duration": 0.015066,
+   "job_name": "mlp_control18",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control18_dispatch_2"
+  },
+  "mlp_control18_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control18_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.901556,
+   "duration": 0.08676,
+   "job_name": "mlp_control18",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control18_dispatch_3"
+  },
+  "mlp_control18_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control18_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.988316,
+   "duration": 0.006353,
+   "job_name": "mlp_control18",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control18_dispatch_4"
+  },
+  "mlp_control18_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control18_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.994669,
+   "duration": 0.002814,
+   "job_name": "mlp_control18",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control18_dispatch_5"
+  },
+  "mlp_control19_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 310.997483,
+   "duration": 0.05017,
+   "job_name": "mlp_control19",
+   "module_name": "mlp_control$dispatch_0_gemmini_q31_linear_M1xK16xN256"
+  },
+  "mlp_control19_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control19_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 311.047653,
+   "duration": 0.025003,
+   "job_name": "mlp_control19",
+   "module_name": "mlp_control$dispatch_1_gemmini_q31_elu_n256",
+   "time_dependency": "mlp_control19_dispatch_0"
+  },
+  "mlp_control19_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control19_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 311.072656,
+   "duration": 0.341696,
+   "job_name": "mlp_control19",
+   "module_name": "mlp_control$dispatch_2_gemmini_q31_linear_M1xK256xN128",
+   "time_dependency": "mlp_control19_dispatch_1"
+  },
+  "mlp_control19_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control19_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 311.414352,
+   "duration": 0.015066,
+   "job_name": "mlp_control19",
+   "module_name": "mlp_control$dispatch_3_gemmini_q31_elu_n128",
+   "time_dependency": "mlp_control19_dispatch_2"
+  },
+  "mlp_control19_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control19_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 311.429418,
+   "duration": 0.08676,
+   "job_name": "mlp_control19",
+   "module_name": "mlp_control$dispatch_4_gemmini_q31_linear_M1xK128xN64",
+   "time_dependency": "mlp_control19_dispatch_3"
+  },
+  "mlp_control19_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control19_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 311.516178,
+   "duration": 0.006353,
+   "job_name": "mlp_control19",
+   "module_name": "mlp_control$dispatch_5_gemmini_q31_elu_n64",
+   "time_dependency": "mlp_control19_dispatch_4"
+  },
+  "mlp_control19_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "mlp_control19_dispatch_5"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 311.522531,
+   "duration": 0.002814,
+   "job_name": "mlp_control19",
+   "module_name": "mlp_control$dispatch_6_gemmini_q31_linear_M1xK64xN4",
+   "time_dependency": "mlp_control19_dispatch_5"
+  },
+  "fused_full1_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 311.525345,
+   "duration": 0.314124,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_0_gemmini_q31_conv2d_s8_N1xIC1xIH60xIW90xOC16xOH30xOW45xKH5xKW5xSH2xSW2xPH2xPW2"
+  },
+  "fused_full1_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_0"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 311.839469,
+   "duration": 0.320155,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_1_gemmini_q31_conv2d_s8_N1xIC16xIH30xIW45xOC32xOH15xOW23xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "fused_full1_dispatch_0"
+  },
+  "fused_full1_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_1"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 312.159624,
+   "duration": 0.173463,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_2_gemmini_q31_conv2d_s8_N1xIC32xIH15xIW23xOC64xOH8xOW12xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "fused_full1_dispatch_1"
+  },
+  "fused_full1_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_2"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 312.333087,
+   "duration": 0.08471,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_3_gemmini_q31_conv2d_s8_N1xIC64xIH8xIW12xOC64xOH4xOW6xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "fused_full1_dispatch_2"
+  },
+  "fused_full1_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_3"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 312.417797,
+   "duration": 0.101982,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_4_gemmini_q31_cast_i8_to_f16_n1536",
+   "time_dependency": "fused_full1_dispatch_3"
+  },
+  "fused_full1_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_4"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 312.519779,
+   "duration": 83.779735,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_5_gemmini_q31_linear_f16_M1xK1536xN512",
+   "time_dependency": "fused_full1_dispatch_4"
+  },
+  "fused_full1_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 396.299514,
+   "duration": 0.016934,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_6_gemmini_q31_conv2d_s8_N1xIC4xIH8xIW8xOC16xOH8xOW8xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "fused_full1_dispatch_5"
+  },
+  "fused_full1_dispatch_7": {
+   "id": 7,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_6"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 396.316448,
+   "duration": 0.023211,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_7_gemmini_q31_conv2d_s8_N1xIC16xIH8xIW8xOC16xOH8xOW8xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "fused_full1_dispatch_6"
+  },
+  "fused_full1_dispatch_8": {
+   "id": 8,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_7"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 396.339659,
+   "duration": 0.072322,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_8_gemmini_q31_cast_i8_to_f16_n1024",
+   "time_dependency": "fused_full1_dispatch_7"
+  },
+  "fused_full1_dispatch_9": {
+   "id": 9,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_8"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 396.411981,
+   "duration": 6.938273,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_9_gemmini_q31_linear_f16_M1xK1024xN64",
+   "time_dependency": "fused_full1_dispatch_8"
+  },
+  "fused_full1_dispatch_10": {
+   "id": 10,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_P#0",
+   "start_time": 403.350254,
+   "duration": 0.00191,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_10_gemmini_q31_cast_i8_to_f16_n21",
+   "time_dependency": "fused_full1_dispatch_9"
+  },
+  "fused_full1_dispatch_11": {
+   "id": 11,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_5",
+    "fused_full1_dispatch_9",
+    "fused_full1_dispatch_10"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 403.352164,
+   "duration": 0.011861,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_11_gemmini_q31_cat3_c1_f16_N1xH1xW1xC_inputs512|64|21xC_total597",
+   "time_dependency": "fused_full1_dispatch_10"
+  },
+  "fused_full1_dispatch_12": {
+   "id": 12,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_11"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 403.364025,
+   "duration": 126.498574,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_12_gemmini_q31_lstm_f16_in_size597xH128",
+   "time_dependency": "fused_full1_dispatch_11"
+  },
+  "fused_full1_dispatch_13": {
+   "id": 13,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_12"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 529.862599,
+   "duration": 41.269505,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_13_gemmini_q31_lstm_f16_in_size128xH128",
+   "time_dependency": "fused_full1_dispatch_12"
+  },
+  "fused_full1_dispatch_14": {
+   "id": 14,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_13"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 571.132104,
+   "duration": 41.333828,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_14_gemmini_q31_lstm_f16_in_size128xH128",
+   "time_dependency": "fused_full1_dispatch_13"
+  },
+  "fused_full1_dispatch_15": {
+   "id": 15,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "fused_full1_dispatch_14"
+   ],
+   "hardware_target": "CPU_P#0",
+   "start_time": 612.465932,
+   "duration": 0.027518,
+   "job_name": "fused_full1",
+   "module_name": "fused_full$dispatch_15_gemmini_q31_linear_f16_M1xK128xN2",
+   "time_dependency": "fused_full1_dispatch_14"
+  },
+  "yolov8_nano_dispatch_0": {
+   "id": 0,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [],
+   "hardware_target": "CPU_E#0",
+   "start_time": 0.0,
+   "duration": 2.582709,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_0_V256D128_rvv_conv2d_s8_N1xIC3xIH160xIW160xOC16xOH80xOW80xKH3xKW3xSH2xSW2xPH1xPW1"
+  },
+  "yolov8_nano_dispatch_1": {
+   "id": 1,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_0"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 2.582709,
+   "duration": 0.162342,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_1_V256D128_rvv_silu_s8_n102400",
+   "time_dependency": "yolov8_nano_dispatch_0"
+  },
+  "yolov8_nano_dispatch_2": {
+   "id": 2,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_1"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 2.745051,
+   "duration": 2.737774,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_2_V256D128_rvv_conv2d_s8_N1xIC16xIH80xIW80xOC32xOH40xOW40xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_1"
+  },
+  "yolov8_nano_dispatch_3": {
+   "id": 3,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_2"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 5.482825,
+   "duration": 0.094797,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_3_V256D128_rvv_silu_s8_n51200",
+   "time_dependency": "yolov8_nano_dispatch_2"
+  },
+  "yolov8_nano_dispatch_4": {
+   "id": 4,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_3"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 5.577622,
+   "duration": 1.286908,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_4_V256D128_rvv_conv2d_s8_N1xIC32xIH40xIW40xOC32xOH40xOW40xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_3"
+  },
+  "yolov8_nano_dispatch_5": {
+   "id": 5,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_4"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 6.86453,
+   "duration": 0.099061,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_5_V256D128_rvv_silu_s8_n51200",
+   "time_dependency": "yolov8_nano_dispatch_4"
+  },
+  "yolov8_nano_dispatch_6": {
+   "id": 6,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_5"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 6.963591,
+   "duration": 0.0,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_6_V256D128_rvv_chunk2_c1_N1xC32xH40xW40xc_each16",
+   "time_dependency": "yolov8_nano_dispatch_5"
+  },
+  "yolov8_nano_dispatch_7": {
+   "id": 7,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_6"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 6.963591,
+   "duration": 2.831676,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_7_V256D128_rvv_conv2d_s8_N1xIC16xIH40xIW40xOC16xOH40xOW40xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_6"
+  },
+  "yolov8_nano_dispatch_8": {
+   "id": 8,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_7"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 9.795267,
+   "duration": 0.096212,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_8_V256D128_rvv_silu_s8_n25600",
+   "time_dependency": "yolov8_nano_dispatch_7"
+  },
+  "yolov8_nano_dispatch_9": {
+   "id": 9,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_8"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 9.891479,
+   "duration": 2.830005,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_9_V256D128_rvv_conv2d_s8_N1xIC16xIH40xIW40xOC16xOH40xOW40xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_8"
+  },
+  "yolov8_nano_dispatch_10": {
+   "id": 10,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_9"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 12.721484,
+   "duration": 0.096222,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_10_V256D128_rvv_silu_s8_n25600",
+   "time_dependency": "yolov8_nano_dispatch_9"
+  },
+  "yolov8_nano_dispatch_11": {
+   "id": 11,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_6",
+    "yolov8_nano_dispatch_10"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 12.817706,
+   "duration": 0.046891,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_11_V256D128_rvv_add_s8_n25600",
+   "time_dependency": "yolov8_nano_dispatch_10"
+  },
+  "yolov8_nano_dispatch_12": {
+   "id": 12,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_6",
+    "yolov8_nano_dispatch_11"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 12.864597,
+   "duration": 0.124282,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_12_V256D128_rvv_cat3_c1_s8_N1xH40xW40xC_inputs16|16|16xC_total48",
+   "time_dependency": "yolov8_nano_dispatch_11"
+  },
+  "yolov8_nano_dispatch_13": {
+   "id": 13,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_12"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 12.988879,
+   "duration": 1.764984,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_13_V256D128_rvv_conv2d_s8_N1xIC48xIH40xIW40xOC32xOH40xOW40xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_12"
+  },
+  "yolov8_nano_dispatch_14": {
+   "id": 14,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_13"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 14.753863,
+   "duration": 0.122103,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_14_V256D128_rvv_silu_s8_n51200",
+   "time_dependency": "yolov8_nano_dispatch_13"
+  },
+  "yolov8_nano_dispatch_15": {
+   "id": 15,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_14"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 14.875966,
+   "duration": 2.787949,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_15_V256D128_rvv_conv2d_s8_N1xIC32xIH40xIW40xOC64xOH20xOW20xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_14"
+  },
+  "yolov8_nano_dispatch_16": {
+   "id": 16,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_15"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 17.663915,
+   "duration": 0.096546,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_16_V256D128_rvv_silu_s8_n25600",
+   "time_dependency": "yolov8_nano_dispatch_15"
+  },
+  "yolov8_nano_dispatch_17": {
+   "id": 17,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_16"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 17.760461,
+   "duration": 1.120145,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_17_V256D128_rvv_conv2d_s8_N1xIC64xIH20xIW20xOC64xOH20xOW20xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_16"
+  },
+  "yolov8_nano_dispatch_18": {
+   "id": 18,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_17"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 18.880606,
+   "duration": 0.096232,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_18_V256D128_rvv_silu_s8_n25600",
+   "time_dependency": "yolov8_nano_dispatch_17"
+  },
+  "yolov8_nano_dispatch_19": {
+   "id": 19,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_18"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 18.976838,
+   "duration": 0.0,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_19_V256D128_rvv_chunk2_c1_N1xC64xH20xW20xc_each32",
+   "time_dependency": "yolov8_nano_dispatch_18"
+  },
+  "yolov8_nano_dispatch_20": {
+   "id": 20,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_19"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 18.976838,
+   "duration": 1.61958,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_20_V256D128_rvv_conv2d_s8_N1xIC32xIH20xIW20xOC32xOH20xOW20xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_19"
+  },
+  "yolov8_nano_dispatch_21": {
+   "id": 21,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_20"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 20.596418,
+   "duration": 0.08317,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_21_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_20"
+  },
+  "yolov8_nano_dispatch_22": {
+   "id": 22,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_21"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 20.679588,
+   "duration": 1.618747,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_22_V256D128_rvv_conv2d_s8_N1xIC32xIH20xIW20xOC32xOH20xOW20xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_21"
+  },
+  "yolov8_nano_dispatch_23": {
+   "id": 23,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_22"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 22.298335,
+   "duration": 0.082582,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_23_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_22"
+  },
+  "yolov8_nano_dispatch_24": {
+   "id": 24,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_19",
+    "yolov8_nano_dispatch_23"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 22.380917,
+   "duration": 0.023759,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_24_V256D128_rvv_add_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_23"
+  },
+  "yolov8_nano_dispatch_25": {
+   "id": 25,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_24"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 22.404676,
+   "duration": 1.618813,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_25_V256D128_rvv_conv2d_s8_N1xIC32xIH20xIW20xOC32xOH20xOW20xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_24"
+  },
+  "yolov8_nano_dispatch_26": {
+   "id": 26,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_25"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 24.023489,
+   "duration": 0.082838,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_26_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_25"
+  },
+  "yolov8_nano_dispatch_27": {
+   "id": 27,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_26"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 24.106327,
+   "duration": 1.619411,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_27_V256D128_rvv_conv2d_s8_N1xIC32xIH20xIW20xOC32xOH20xOW20xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_26"
+  },
+  "yolov8_nano_dispatch_28": {
+   "id": 28,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_27"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 25.725738,
+   "duration": 0.082898,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_28_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_27"
+  },
+  "yolov8_nano_dispatch_29": {
+   "id": 29,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_24",
+    "yolov8_nano_dispatch_28"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 25.808636,
+   "duration": 0.023693,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_29_V256D128_rvv_add_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_28"
+  },
+  "yolov8_nano_dispatch_30": {
+   "id": 30,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_19",
+    "yolov8_nano_dispatch_24",
+    "yolov8_nano_dispatch_29"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 25.832329,
+   "duration": 0.095172,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_30_V256D128_rvv_cat4_c1_s8_N1xH20xW20xC_inputs32|32|32|32xC_total128",
+   "time_dependency": "yolov8_nano_dispatch_29"
+  },
+  "yolov8_nano_dispatch_31": {
+   "id": 31,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_30"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 25.927501,
+   "duration": 2.084667,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_31_V256D128_rvv_conv2d_s8_N1xIC128xIH20xIW20xOC64xOH20xOW20xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_30"
+  },
+  "yolov8_nano_dispatch_32": {
+   "id": 32,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_31"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 28.012168,
+   "duration": 0.096164,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_32_V256D128_rvv_silu_s8_n25600",
+   "time_dependency": "yolov8_nano_dispatch_31"
+  },
+  "yolov8_nano_dispatch_33": {
+   "id": 33,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_32"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 28.108332,
+   "duration": 3.462321,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_33_V256D128_rvv_conv2d_s8_N1xIC64xIH20xIW20xOC128xOH10xOW10xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_32"
+  },
+  "yolov8_nano_dispatch_34": {
+   "id": 34,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_33"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 31.570653,
+   "duration": 0.083402,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_34_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_33"
+  },
+  "yolov8_nano_dispatch_35": {
+   "id": 35,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_34"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 31.654055,
+   "duration": 1.184777,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_35_V256D128_rvv_conv2d_s8_N1xIC128xIH10xIW10xOC128xOH10xOW10xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_34"
+  },
+  "yolov8_nano_dispatch_36": {
+   "id": 36,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_35"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 32.838832,
+   "duration": 0.083323,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_36_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_35"
+  },
+  "yolov8_nano_dispatch_37": {
+   "id": 37,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_36"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 32.922155,
+   "duration": 0.0,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_37_V256D128_rvv_chunk2_c1_N1xC128xH10xW10xc_each64",
+   "time_dependency": "yolov8_nano_dispatch_36"
+  },
+  "yolov8_nano_dispatch_38": {
+   "id": 38,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_37"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 32.922155,
+   "duration": 1.862236,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_38_V256D128_rvv_conv2d_s8_N1xIC64xIH10xIW10xOC64xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_37"
+  },
+  "yolov8_nano_dispatch_39": {
+   "id": 39,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_38"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 34.784391,
+   "duration": 0.076809,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_39_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_38"
+  },
+  "yolov8_nano_dispatch_40": {
+   "id": 40,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_39"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 34.8612,
+   "duration": 1.861301,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_40_V256D128_rvv_conv2d_s8_N1xIC64xIH10xIW10xOC64xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_39"
+  },
+  "yolov8_nano_dispatch_41": {
+   "id": 41,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_40"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 36.722501,
+   "duration": 0.075692,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_41_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_40"
+  },
+  "yolov8_nano_dispatch_42": {
+   "id": 42,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_37",
+    "yolov8_nano_dispatch_41"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 36.798193,
+   "duration": 0.011903,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_42_V256D128_rvv_add_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_41"
+  },
+  "yolov8_nano_dispatch_43": {
+   "id": 43,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_42"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 36.810096,
+   "duration": 1.862142,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_43_V256D128_rvv_conv2d_s8_N1xIC64xIH10xIW10xOC64xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_42"
+  },
+  "yolov8_nano_dispatch_44": {
+   "id": 44,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_43"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 38.672238,
+   "duration": 0.076198,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_44_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_43"
+  },
+  "yolov8_nano_dispatch_45": {
+   "id": 45,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_44"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 38.748436,
+   "duration": 1.862893,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_45_V256D128_rvv_conv2d_s8_N1xIC64xIH10xIW10xOC64xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_44"
+  },
+  "yolov8_nano_dispatch_46": {
+   "id": 46,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_45"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 40.611329,
+   "duration": 0.076203,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_46_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_45"
+  },
+  "yolov8_nano_dispatch_47": {
+   "id": 47,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_42",
+    "yolov8_nano_dispatch_46"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 40.687532,
+   "duration": 0.012084,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_47_V256D128_rvv_add_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_46"
+  },
+  "yolov8_nano_dispatch_48": {
+   "id": 48,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_37",
+    "yolov8_nano_dispatch_42",
+    "yolov8_nano_dispatch_47"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 40.699616,
+   "duration": 0.045407,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_48_V256D128_rvv_cat4_c1_s8_N1xH10xW10xC_inputs64|64|64|64xC_total256",
+   "time_dependency": "yolov8_nano_dispatch_47"
+  },
+  "yolov8_nano_dispatch_49": {
+   "id": 49,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_48"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 40.745023,
+   "duration": 2.505243,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_49_V256D128_rvv_conv2d_s8_N1xIC256xIH10xIW10xOC128xOH10xOW10xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_48"
+  },
+  "yolov8_nano_dispatch_50": {
+   "id": 50,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_49"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 43.250266,
+   "duration": 0.08302,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_50_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_49"
+  },
+  "yolov8_nano_dispatch_51": {
+   "id": 51,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_50"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 43.333286,
+   "duration": 4.912302,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_51_V256D128_rvv_conv2d_s8_N1xIC128xIH10xIW10xOC256xOH5xOW5xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_50"
+  },
+  "yolov8_nano_dispatch_52": {
+   "id": 52,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_51"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 48.245588,
+   "duration": 0.077286,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_52_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_51"
+  },
+  "yolov8_nano_dispatch_53": {
+   "id": 53,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_52"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 48.322874,
+   "duration": 1.388783,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_53_V256D128_rvv_conv2d_s8_N1xIC256xIH5xIW5xOC256xOH5xOW5xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_52"
+  },
+  "yolov8_nano_dispatch_54": {
+   "id": 54,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_53"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 49.711657,
+   "duration": 0.076722,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_54_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_53"
+  },
+  "yolov8_nano_dispatch_55": {
+   "id": 55,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_54"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 49.788379,
+   "duration": 0.0,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_55_V256D128_rvv_chunk2_c1_N1xC256xH5xW5xc_each128",
+   "time_dependency": "yolov8_nano_dispatch_54"
+  },
+  "yolov8_nano_dispatch_56": {
+   "id": 56,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_55"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 49.788379,
+   "duration": 2.343533,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_56_V256D128_rvv_conv2d_s8_N1xIC128xIH5xIW5xOC128xOH5xOW5xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_55"
+  },
+  "yolov8_nano_dispatch_57": {
+   "id": 57,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_56"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 52.131912,
+   "duration": 0.073455,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_57_V256D128_rvv_silu_s8_n3200",
+   "time_dependency": "yolov8_nano_dispatch_56"
+  },
+  "yolov8_nano_dispatch_58": {
+   "id": 58,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_57"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 52.205367,
+   "duration": 2.344109,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_58_V256D128_rvv_conv2d_s8_N1xIC128xIH5xIW5xOC128xOH5xOW5xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_57"
+  },
+  "yolov8_nano_dispatch_59": {
+   "id": 59,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_58"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 54.549476,
+   "duration": 0.07376,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_59_V256D128_rvv_silu_s8_n3200",
+   "time_dependency": "yolov8_nano_dispatch_58"
+  },
+  "yolov8_nano_dispatch_60": {
+   "id": 60,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_55",
+    "yolov8_nano_dispatch_59"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 54.623236,
+   "duration": 0.006074,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_60_V256D128_rvv_add_s8_n3200",
+   "time_dependency": "yolov8_nano_dispatch_59"
+  },
+  "yolov8_nano_dispatch_61": {
+   "id": 61,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_55",
+    "yolov8_nano_dispatch_60"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 54.62931,
+   "duration": 0.020439,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_61_V256D128_rvv_cat3_c1_s8_N1xH5xW5xC_inputs128|128|128xC_total384",
+   "time_dependency": "yolov8_nano_dispatch_60"
+  },
+  "yolov8_nano_dispatch_62": {
+   "id": 62,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_61"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 54.649749,
+   "duration": 2.061686,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_62_V256D128_rvv_conv2d_s8_N1xIC384xIH5xIW5xOC256xOH5xOW5xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_61"
+  },
+  "yolov8_nano_dispatch_63": {
+   "id": 63,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_62"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 56.711435,
+   "duration": 0.076646,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_63_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_62"
+  },
+  "yolov8_nano_dispatch_64": {
+   "id": 64,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_63"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 56.788081,
+   "duration": 0.69652,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_64_V256D128_rvv_conv2d_s8_N1xIC256xIH5xIW5xOC128xOH5xOW5xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_63"
+  },
+  "yolov8_nano_dispatch_65": {
+   "id": 65,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_64"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 57.484601,
+   "duration": 0.073345,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_65_V256D128_rvv_silu_s8_n3200",
+   "time_dependency": "yolov8_nano_dispatch_64"
+  },
+  "yolov8_nano_dispatch_66": {
+   "id": 66,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_65"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 57.557946,
+   "duration": 1.245771,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_66_V256D128_rvv_maxpool2d_s8_N1xC128xIH5xIW5xOH5xOW5xKH5xKW5xSH1xSW1xPH2xPW2xDH1xDW1",
+   "time_dependency": "yolov8_nano_dispatch_65"
+  },
+  "yolov8_nano_dispatch_67": {
+   "id": 67,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_66"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 58.803717,
+   "duration": 1.22134,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_67_V256D128_rvv_maxpool2d_s8_N1xC128xIH5xIW5xOH5xOW5xKH5xKW5xSH1xSW1xPH2xPW2xDH1xDW1",
+   "time_dependency": "yolov8_nano_dispatch_66"
+  },
+  "yolov8_nano_dispatch_68": {
+   "id": 68,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_67"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 60.025057,
+   "duration": 1.210792,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_68_V256D128_rvv_maxpool2d_s8_N1xC128xIH5xIW5xOH5xOW5xKH5xKW5xSH1xSW1xPH2xPW2xDH1xDW1",
+   "time_dependency": "yolov8_nano_dispatch_67"
+  },
+  "yolov8_nano_dispatch_69": {
+   "id": 69,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_65",
+    "yolov8_nano_dispatch_66",
+    "yolov8_nano_dispatch_67",
+    "yolov8_nano_dispatch_68"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 61.235849,
+   "duration": 0.022758,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_69_V256D128_rvv_cat4_c1_s8_N1xH5xW5xC_inputs128|128|128|128xC_total512",
+   "time_dependency": "yolov8_nano_dispatch_68"
+  },
+  "yolov8_nano_dispatch_70": {
+   "id": 70,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_69"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 61.258607,
+   "duration": 2.760605,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_70_V256D128_rvv_conv2d_s8_N1xIC512xIH5xIW5xOC256xOH5xOW5xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_69"
+  },
+  "yolov8_nano_dispatch_71": {
+   "id": 71,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_70"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 64.019212,
+   "duration": 0.07678,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_71_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_70"
+  },
+  "yolov8_nano_dispatch_72": {
+   "id": 72,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_71"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 64.095992,
+   "duration": 0.158105,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_72_V256D128_rvv_upsample_nearest_s8_N1xC256xIH5xIW5xscale2",
+   "time_dependency": "yolov8_nano_dispatch_71"
+  },
+  "yolov8_nano_dispatch_73": {
+   "id": 73,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_50",
+    "yolov8_nano_dispatch_72"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 64.254097,
+   "duration": 0.060791,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_73_V256D128_rvv_cat2_c1_s8_N1xH10xW10xC_inputs256|128xC_total384",
+   "time_dependency": "yolov8_nano_dispatch_72"
+  },
+  "yolov8_nano_dispatch_74": {
+   "id": 74,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_73"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 64.314888,
+   "duration": 3.83631,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_74_V256D128_rvv_conv2d_s8_N1xIC384xIH10xIW10xOC128xOH10xOW10xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_73"
+  },
+  "yolov8_nano_dispatch_75": {
+   "id": 75,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_74"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 68.151198,
+   "duration": 0.08299,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_75_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_74"
+  },
+  "yolov8_nano_dispatch_76": {
+   "id": 76,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_75"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 68.234188,
+   "duration": 0.0,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_76_V256D128_rvv_chunk2_c1_N1xC128xH10xW10xc_each64",
+   "time_dependency": "yolov8_nano_dispatch_75"
+  },
+  "yolov8_nano_dispatch_77": {
+   "id": 77,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_76"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 68.234188,
+   "duration": 1.861597,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_77_V256D128_rvv_conv2d_s8_N1xIC64xIH10xIW10xOC64xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_76"
+  },
+  "yolov8_nano_dispatch_78": {
+   "id": 78,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_77"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 70.095785,
+   "duration": 0.076793,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_78_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_77"
+  },
+  "yolov8_nano_dispatch_79": {
+   "id": 79,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_78"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 70.172578,
+   "duration": 1.861394,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_79_V256D128_rvv_conv2d_s8_N1xIC64xIH10xIW10xOC64xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_78"
+  },
+  "yolov8_nano_dispatch_80": {
+   "id": 80,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_79"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 72.033972,
+   "duration": 0.075615,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_80_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_79"
+  },
+  "yolov8_nano_dispatch_81": {
+   "id": 81,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_76",
+    "yolov8_nano_dispatch_80"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 72.109587,
+   "duration": 0.032673,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_81_V256D128_rvv_cat3_c1_s8_N1xH10xW10xC_inputs64|64|64xC_total192",
+   "time_dependency": "yolov8_nano_dispatch_80"
+  },
+  "yolov8_nano_dispatch_82": {
+   "id": 82,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_81"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 72.14226,
+   "duration": 1.809469,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_82_V256D128_rvv_conv2d_s8_N1xIC192xIH10xIW10xOC128xOH10xOW10xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_81"
+  },
+  "yolov8_nano_dispatch_83": {
+   "id": 83,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_82"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 73.951729,
+   "duration": 0.082716,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_83_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_82"
+  },
+  "yolov8_nano_dispatch_84": {
+   "id": 84,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_83"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 74.034445,
+   "duration": 0.273337,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_84_V256D128_rvv_upsample_nearest_s8_N1xC128xIH10xIW10xscale2",
+   "time_dependency": "yolov8_nano_dispatch_83"
+  },
+  "yolov8_nano_dispatch_85": {
+   "id": 85,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_32",
+    "yolov8_nano_dispatch_84"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 74.307782,
+   "duration": 0.118408,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_85_V256D128_rvv_cat2_c1_s8_N1xH20xW20xC_inputs128|64xC_total192",
+   "time_dependency": "yolov8_nano_dispatch_84"
+  },
+  "yolov8_nano_dispatch_86": {
+   "id": 86,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_85"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 74.42619,
+   "duration": 3.074255,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_86_V256D128_rvv_conv2d_s8_N1xIC192xIH20xIW20xOC64xOH20xOW20xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_85"
+  },
+  "yolov8_nano_dispatch_87": {
+   "id": 87,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_86"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 77.500445,
+   "duration": 0.096061,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_87_V256D128_rvv_silu_s8_n25600",
+   "time_dependency": "yolov8_nano_dispatch_86"
+  },
+  "yolov8_nano_dispatch_88": {
+   "id": 88,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_87"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 77.596506,
+   "duration": 0.0,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_88_V256D128_rvv_chunk2_c1_N1xC64xH20xW20xc_each32",
+   "time_dependency": "yolov8_nano_dispatch_87"
+  },
+  "yolov8_nano_dispatch_89": {
+   "id": 89,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_88"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 77.596506,
+   "duration": 1.619012,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_89_V256D128_rvv_conv2d_s8_N1xIC32xIH20xIW20xOC32xOH20xOW20xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_88"
+  },
+  "yolov8_nano_dispatch_90": {
+   "id": 90,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_89"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 79.215518,
+   "duration": 0.082742,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_90_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_89"
+  },
+  "yolov8_nano_dispatch_91": {
+   "id": 91,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_90"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 79.29826,
+   "duration": 1.618462,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_91_V256D128_rvv_conv2d_s8_N1xIC32xIH20xIW20xOC32xOH20xOW20xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_90"
+  },
+  "yolov8_nano_dispatch_92": {
+   "id": 92,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_91"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 80.916722,
+   "duration": 0.082611,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_92_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_91"
+  },
+  "yolov8_nano_dispatch_93": {
+   "id": 93,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_88",
+    "yolov8_nano_dispatch_92"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 80.999333,
+   "duration": 0.06358,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_93_V256D128_rvv_cat3_c1_s8_N1xH20xW20xC_inputs32|32|32xC_total96",
+   "time_dependency": "yolov8_nano_dispatch_92"
+  },
+  "yolov8_nano_dispatch_94": {
+   "id": 94,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_93"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 81.062913,
+   "duration": 1.599641,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_94_V256D128_rvv_conv2d_s8_N1xIC96xIH20xIW20xOC64xOH20xOW20xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_93"
+  },
+  "yolov8_nano_dispatch_95": {
+   "id": 95,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_94"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 82.662554,
+   "duration": 0.095936,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_95_V256D128_rvv_silu_s8_n25600",
+   "time_dependency": "yolov8_nano_dispatch_94"
+  },
+  "yolov8_nano_dispatch_96": {
+   "id": 96,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_95"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 82.75849,
+   "duration": 1.731887,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_96_V256D128_rvv_conv2d_s8_N1xIC64xIH20xIW20xOC64xOH10xOW10xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_95"
+  },
+  "yolov8_nano_dispatch_97": {
+   "id": 97,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_96"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 84.490377,
+   "duration": 0.076351,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_97_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_96"
+  },
+  "yolov8_nano_dispatch_98": {
+   "id": 98,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_83",
+    "yolov8_nano_dispatch_97"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 84.566728,
+   "duration": 0.031015,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_98_V256D128_rvv_cat2_c1_s8_N1xH10xW10xC_inputs64|128xC_total192",
+   "time_dependency": "yolov8_nano_dispatch_97"
+  },
+  "yolov8_nano_dispatch_99": {
+   "id": 99,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_98"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 84.597743,
+   "duration": 1.816641,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_99_V256D128_rvv_conv2d_s8_N1xIC192xIH10xIW10xOC128xOH10xOW10xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_98"
+  },
+  "yolov8_nano_dispatch_100": {
+   "id": 100,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_99"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 86.414384,
+   "duration": 0.082964,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_100_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_99"
+  },
+  "yolov8_nano_dispatch_101": {
+   "id": 101,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_100"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 86.497348,
+   "duration": 0.0,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_101_V256D128_rvv_chunk2_c1_N1xC128xH10xW10xc_each64",
+   "time_dependency": "yolov8_nano_dispatch_100"
+  },
+  "yolov8_nano_dispatch_102": {
+   "id": 102,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_101"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 86.497348,
+   "duration": 1.862133,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_102_V256D128_rvv_conv2d_s8_N1xIC64xIH10xIW10xOC64xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_101"
+  },
+  "yolov8_nano_dispatch_103": {
+   "id": 103,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_102"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 88.359481,
+   "duration": 0.07648,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_103_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_102"
+  },
+  "yolov8_nano_dispatch_104": {
+   "id": 104,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_103"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 88.435961,
+   "duration": 1.862697,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_104_V256D128_rvv_conv2d_s8_N1xIC64xIH10xIW10xOC64xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_103"
+  },
+  "yolov8_nano_dispatch_105": {
+   "id": 105,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_104"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 90.298658,
+   "duration": 0.076656,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_105_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_104"
+  },
+  "yolov8_nano_dispatch_106": {
+   "id": 106,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_101",
+    "yolov8_nano_dispatch_105"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 90.375314,
+   "duration": 0.032741,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_106_V256D128_rvv_cat3_c1_s8_N1xH10xW10xC_inputs64|64|64xC_total192",
+   "time_dependency": "yolov8_nano_dispatch_105"
+  },
+  "yolov8_nano_dispatch_107": {
+   "id": 107,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_106"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 90.408055,
+   "duration": 1.810079,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_107_V256D128_rvv_conv2d_s8_N1xIC192xIH10xIW10xOC128xOH10xOW10xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_106"
+  },
+  "yolov8_nano_dispatch_108": {
+   "id": 108,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_107"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 92.218134,
+   "duration": 0.083583,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_108_V256D128_rvv_silu_s8_n12800",
+   "time_dependency": "yolov8_nano_dispatch_107"
+  },
+  "yolov8_nano_dispatch_109": {
+   "id": 109,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_108"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 92.301717,
+   "duration": 2.45487,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_109_V256D128_rvv_conv2d_s8_N1xIC128xIH10xIW10xOC128xOH5xOW5xKH3xKW3xSH2xSW2xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_108"
+  },
+  "yolov8_nano_dispatch_110": {
+   "id": 110,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_109"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 94.756587,
+   "duration": 0.07408,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_110_V256D128_rvv_silu_s8_n3200",
+   "time_dependency": "yolov8_nano_dispatch_109"
+  },
+  "yolov8_nano_dispatch_111": {
+   "id": 111,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_71",
+    "yolov8_nano_dispatch_110"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 94.830667,
+   "duration": 0.020905,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_111_V256D128_rvv_cat2_c1_s8_N1xH5xW5xC_inputs128|256xC_total384",
+   "time_dependency": "yolov8_nano_dispatch_110"
+  },
+  "yolov8_nano_dispatch_112": {
+   "id": 112,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_111"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 94.851572,
+   "duration": 2.063194,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_112_V256D128_rvv_conv2d_s8_N1xIC384xIH5xIW5xOC256xOH5xOW5xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_111"
+  },
+  "yolov8_nano_dispatch_113": {
+   "id": 113,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_112"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 96.914766,
+   "duration": 0.07677,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_113_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_112"
+  },
+  "yolov8_nano_dispatch_114": {
+   "id": 114,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_113"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 96.991536,
+   "duration": 0.0,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_114_V256D128_rvv_chunk2_c1_N1xC256xH5xW5xc_each128",
+   "time_dependency": "yolov8_nano_dispatch_113"
+  },
+  "yolov8_nano_dispatch_115": {
+   "id": 115,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_114"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 96.991536,
+   "duration": 2.344078,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_115_V256D128_rvv_conv2d_s8_N1xIC128xIH5xIW5xOC128xOH5xOW5xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_114"
+  },
+  "yolov8_nano_dispatch_116": {
+   "id": 116,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_115"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 99.335614,
+   "duration": 0.073933,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_116_V256D128_rvv_silu_s8_n3200",
+   "time_dependency": "yolov8_nano_dispatch_115"
+  },
+  "yolov8_nano_dispatch_117": {
+   "id": 117,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_116"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 99.409547,
+   "duration": 2.344368,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_117_V256D128_rvv_conv2d_s8_N1xIC128xIH5xIW5xOC128xOH5xOW5xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_116"
+  },
+  "yolov8_nano_dispatch_118": {
+   "id": 118,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_117"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 101.753915,
+   "duration": 0.074016,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_118_V256D128_rvv_silu_s8_n3200",
+   "time_dependency": "yolov8_nano_dispatch_117"
+  },
+  "yolov8_nano_dispatch_119": {
+   "id": 119,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_114",
+    "yolov8_nano_dispatch_118"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 101.827931,
+   "duration": 0.02028,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_119_V256D128_rvv_cat3_c1_s8_N1xH5xW5xC_inputs128|128|128xC_total384",
+   "time_dependency": "yolov8_nano_dispatch_118"
+  },
+  "yolov8_nano_dispatch_120": {
+   "id": 120,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_119"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 101.848211,
+   "duration": 2.063619,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_120_V256D128_rvv_conv2d_s8_N1xIC384xIH5xIW5xOC256xOH5xOW5xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_119"
+  },
+  "yolov8_nano_dispatch_121": {
+   "id": 121,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_120"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 103.91183,
+   "duration": 0.076953,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_121_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_120"
+  },
+  "yolov8_nano_dispatch_122": {
+   "id": 122,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_95"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 103.988783,
+   "duration": 6.327894,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_122_V256D128_rvv_conv2d_s8_N1xIC64xIH20xIW20xOC64xOH20xOW20xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_121"
+  },
+  "yolov8_nano_dispatch_123": {
+   "id": 123,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_122"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 110.316677,
+   "duration": 0.096295,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_123_V256D128_rvv_silu_s8_n25600",
+   "time_dependency": "yolov8_nano_dispatch_122"
+  },
+  "yolov8_nano_dispatch_124": {
+   "id": 124,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_123"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 110.412972,
+   "duration": 6.307569,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_124_V256D128_rvv_conv2d_s8_N1xIC64xIH20xIW20xOC64xOH20xOW20xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_123"
+  },
+  "yolov8_nano_dispatch_125": {
+   "id": 125,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_124"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 116.720541,
+   "duration": 0.096094,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_125_V256D128_rvv_silu_s8_n25600",
+   "time_dependency": "yolov8_nano_dispatch_124"
+  },
+  "yolov8_nano_dispatch_126": {
+   "id": 126,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_125"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 116.816635,
+   "duration": 1.121203,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_126_V256D128_rvv_conv2d_s8_N1xIC64xIH20xIW20xOC64xOH20xOW20xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_125"
+  },
+  "yolov8_nano_dispatch_127": {
+   "id": 127,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_95"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 117.937838,
+   "duration": 9.434765,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_127_V256D128_rvv_conv2d_s8_N1xIC64xIH20xIW20xOC80xOH20xOW20xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_126"
+  },
+  "yolov8_nano_dispatch_128": {
+   "id": 128,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_127"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 127.372603,
+   "duration": 0.102303,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_128_V256D128_rvv_silu_s8_n32000",
+   "time_dependency": "yolov8_nano_dispatch_127"
+  },
+  "yolov8_nano_dispatch_129": {
+   "id": 129,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_128"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 127.474906,
+   "duration": 11.727721,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_129_V256D128_rvv_conv2d_s8_N1xIC80xIH20xIW20xOC80xOH20xOW20xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_128"
+  },
+  "yolov8_nano_dispatch_130": {
+   "id": 130,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_129"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 139.202627,
+   "duration": 0.102837,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_130_V256D128_rvv_silu_s8_n32000",
+   "time_dependency": "yolov8_nano_dispatch_129"
+  },
+  "yolov8_nano_dispatch_131": {
+   "id": 131,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_130"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 139.305464,
+   "duration": 1.999819,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_131_V256D128_rvv_conv2d_s8_N1xIC80xIH20xIW20xOC80xOH20xOW20xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_130"
+  },
+  "yolov8_nano_dispatch_132": {
+   "id": 132,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_126",
+    "yolov8_nano_dispatch_131"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 141.305283,
+   "duration": 0.088146,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_132_V256D128_rvv_cat2_c1_s8_N1xH20xW20xC_inputs64|80xC_total144",
+   "time_dependency": "yolov8_nano_dispatch_131"
+  },
+  "yolov8_nano_dispatch_133": {
+   "id": 133,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_108"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 141.393429,
+   "duration": 3.691549,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_133_V256D128_rvv_conv2d_s8_N1xIC128xIH10xIW10xOC64xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_132"
+  },
+  "yolov8_nano_dispatch_134": {
+   "id": 134,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_133"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 145.084978,
+   "duration": 0.076926,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_134_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_133"
+  },
+  "yolov8_nano_dispatch_135": {
+   "id": 135,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_134"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 145.161904,
+   "duration": 1.867237,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_135_V256D128_rvv_conv2d_s8_N1xIC64xIH10xIW10xOC64xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_134"
+  },
+  "yolov8_nano_dispatch_136": {
+   "id": 136,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_135"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 147.029141,
+   "duration": 0.076798,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_136_V256D128_rvv_silu_s8_n6400",
+   "time_dependency": "yolov8_nano_dispatch_135"
+  },
+  "yolov8_nano_dispatch_137": {
+   "id": 137,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_136"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 147.105939,
+   "duration": 0.316722,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_137_V256D128_rvv_conv2d_s8_N1xIC64xIH10xIW10xOC64xOH10xOW10xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_136"
+  },
+  "yolov8_nano_dispatch_138": {
+   "id": 138,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_108"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 147.422661,
+   "duration": 5.514671,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_138_V256D128_rvv_conv2d_s8_N1xIC128xIH10xIW10xOC80xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_137"
+  },
+  "yolov8_nano_dispatch_139": {
+   "id": 139,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_138"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 152.937332,
+   "duration": 0.078881,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_139_V256D128_rvv_silu_s8_n8000",
+   "time_dependency": "yolov8_nano_dispatch_138"
+  },
+  "yolov8_nano_dispatch_140": {
+   "id": 140,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_139"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 153.016213,
+   "duration": 3.464649,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_140_V256D128_rvv_conv2d_s8_N1xIC80xIH10xIW10xOC80xOH10xOW10xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_139"
+  },
+  "yolov8_nano_dispatch_141": {
+   "id": 141,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_140"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 156.480862,
+   "duration": 0.078006,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_141_V256D128_rvv_silu_s8_n8000",
+   "time_dependency": "yolov8_nano_dispatch_140"
+  },
+  "yolov8_nano_dispatch_142": {
+   "id": 142,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_141"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 156.558868,
+   "duration": 0.567732,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_142_V256D128_rvv_conv2d_s8_N1xIC80xIH10xIW10xOC80xOH10xOW10xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_141"
+  },
+  "yolov8_nano_dispatch_143": {
+   "id": 143,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_137",
+    "yolov8_nano_dispatch_142"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 157.1266,
+   "duration": 0.022623,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_143_V256D128_rvv_cat2_c1_s8_N1xH10xW10xC_inputs64|80xC_total144",
+   "time_dependency": "yolov8_nano_dispatch_142"
+  },
+  "yolov8_nano_dispatch_144": {
+   "id": 144,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_121"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 157.149223,
+   "duration": 2.340357,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_144_V256D128_rvv_conv2d_s8_N1xIC256xIH5xIW5xOC64xOH5xOW5xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_143"
+  },
+  "yolov8_nano_dispatch_145": {
+   "id": 145,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_144"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 159.48958,
+   "duration": 0.072145,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_145_V256D128_rvv_silu_s8_n1600",
+   "time_dependency": "yolov8_nano_dispatch_144"
+  },
+  "yolov8_nano_dispatch_146": {
+   "id": 146,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_145"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 159.561725,
+   "duration": 0.593822,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_146_V256D128_rvv_conv2d_s8_N1xIC64xIH5xIW5xOC64xOH5xOW5xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_145"
+  },
+  "yolov8_nano_dispatch_147": {
+   "id": 147,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_146"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 160.155547,
+   "duration": 0.072163,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_147_V256D128_rvv_silu_s8_n1600",
+   "time_dependency": "yolov8_nano_dispatch_146"
+  },
+  "yolov8_nano_dispatch_148": {
+   "id": 148,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_147"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 160.22771,
+   "duration": 0.096009,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_148_V256D128_rvv_conv2d_s8_N1xIC64xIH5xIW5xOC64xOH5xOW5xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_147"
+  },
+  "yolov8_nano_dispatch_149": {
+   "id": 149,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_121"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 160.323719,
+   "duration": 3.495586,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_149_V256D128_rvv_conv2d_s8_N1xIC256xIH5xIW5xOC80xOH5xOW5xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_148"
+  },
+  "yolov8_nano_dispatch_150": {
+   "id": 150,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_149"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 163.819305,
+   "duration": 0.072741,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_150_V256D128_rvv_silu_s8_n2000",
+   "time_dependency": "yolov8_nano_dispatch_149"
+  },
+  "yolov8_nano_dispatch_151": {
+   "id": 151,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_150"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 163.892046,
+   "duration": 1.1034,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_151_V256D128_rvv_conv2d_s8_N1xIC80xIH5xIW5xOC80xOH5xOW5xKH3xKW3xSH1xSW1xPH1xPW1",
+   "time_dependency": "yolov8_nano_dispatch_150"
+  },
+  "yolov8_nano_dispatch_152": {
+   "id": 152,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_151"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 164.995446,
+   "duration": 0.071735,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_152_V256D128_rvv_silu_s8_n2000",
+   "time_dependency": "yolov8_nano_dispatch_151"
+  },
+  "yolov8_nano_dispatch_153": {
+   "id": 153,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_152"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 165.067181,
+   "duration": 0.172586,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_153_V256D128_rvv_conv2d_s8_N1xIC80xIH5xIW5xOC80xOH5xOW5xKH1xKW1xSH1xSW1xPH0xPW0",
+   "time_dependency": "yolov8_nano_dispatch_152"
+  },
+  "yolov8_nano_dispatch_154": {
+   "id": 154,
+   "ordinal": 1,
+   "total": 1,
+   "dependencies": [
+    "yolov8_nano_dispatch_148",
+    "yolov8_nano_dispatch_153"
+   ],
+   "hardware_target": "CPU_E#0",
+   "start_time": 165.239767,
+   "duration": 0.00724,
+   "job_name": "yolov8_nano",
+   "module_name": "yolov8_nano$dispatch_154_V256D128_rvv_cat2_c1_s8_N1xH5xW5xC_inputs64|80xC_total144",
+   "time_dependency": "yolov8_nano_dispatch_153"
+  }
+ },
+ "metadata": {
+  "makespan": 612.49345,
+  "num_operations": 327,
+  "machines": [
+   "CPU_E#0",
+   "CPU_P#0"
+  ],
+  "machine_combinations": [
+   [
+    "CPU_E#0"
+   ],
+   [
+    "CPU_P#0"
+   ]
+  ],
+  "profile_hw": {
+   "CPU_E": "V256D128_rvv",
+   "CPU_P": "gemmini_q31"
+  },
+  "pinning": {
+   "yolov8_nano": "CPU_E#0",
+   "fused_full": "CPU_P#0",
+   "mlp_control": "CPU_P#0"
+  },
+  "note": "whole-model pinned baseline (pin_schedule.py)"
+ }
+}

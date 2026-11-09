@@ -1,0 +1,25 @@
+09:06:05 submit fusedrate_200ms_cwb
+09:10:29   #### GATES OK (trace_rows=469)
+09:10:29 submit fusedrate_200ms_pinA
+09:13:08   #### GATES OK (trace_rows=329)
+09:13:08 submit fusedrate_200ms_pinB
+09:16:08   #### GATES OK (trace_rows=469)
+09:16:08 submit fusedrate_100ms_cwb
+09:19:50   #### GATES OK (trace_rows=501)
+09:19:50 submit fusedrate_100ms_pinA
+09:23:12   #### GATES OK (trace_rows=259)
+09:23:12 submit fusedrate_100ms_pinB
+09:26:55   #### GATES OK (trace_rows=501)
+09:26:55 submit fusedrate_50ms_cwb
+09:30:38   #### GATES OK (trace_rows=565)
+09:30:38 submit fusedrate_50ms_pinA
+09:34:21   #### GATES OK (trace_rows=224)
+09:34:21 submit fusedrate_50ms_pinB
+09:38:03   #### GATES OK (trace_rows=565)
+09:38:03 submit fusedrate_20ms_cwb
+09:41:25   #### GATES OK (trace_rows=757)
+09:41:25 submit fusedrate_20ms_pinA
+09:45:07   #### GATES OK (trace_rows=203)
+09:45:07 submit fusedrate_20ms_pinB
+09:48:50   #### GATES OK (trace_rows=757)
+### FUSEDRATE SWEEP DONE 2026-10-18T09:48:50Z

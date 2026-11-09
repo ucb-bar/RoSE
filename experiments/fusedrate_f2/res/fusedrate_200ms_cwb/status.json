@@ -1,0 +1,1 @@
+{"job_id": 3070, "state": "RUNNING", "phase": "COLLECT", "pid": 3242294, "lane": "f2-01", "started_at": 1792314387.2833054, "updated_at": 1792314560.5247781, "exit_code": null, "message": "", "completion": {"mode": "exit", "sentinel_regex": null, "fail_regex": "(mcause:|ZEPHYR FATAL ERROR|Faulting instruction address)", "timeout_s": 2400}}

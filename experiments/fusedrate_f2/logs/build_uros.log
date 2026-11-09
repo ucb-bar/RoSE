@@ -1,0 +1,9 @@
+### 2026-10-18T18:58:01Z  fused-rate uROS builds, SERIAL  cells=[A:200 A:100 A:50 A:20 B:100 B:50 B:20]
+  fusedrate_200ms_urosA      OK    155s  overlay=1 run_graph=3 fused_in=3 inst=1,2,40 periods=0,200,10 harts=2,0,0 bs=rvv_f16,gemmini_q31,gemmini_q31
+  fusedrate_100ms_urosA      OK    177s  overlay=1 run_graph=3 fused_in=3 inst=1,4,40 periods=0,100,10 harts=2,0,0 bs=rvv_f16,gemmini_q31,gemmini_q31
+  fusedrate_50ms_urosA       OK    163s  overlay=1 run_graph=3 fused_in=3 inst=1,8,40 periods=0,50,10 harts=2,0,0 bs=rvv_f16,gemmini_q31,gemmini_q31
+  fusedrate_20ms_urosA       OK    155s  overlay=1 run_graph=3 fused_in=3 inst=1,20,40 periods=0,20,10 harts=2,0,0 bs=rvv_f16,gemmini_q31,gemmini_q31
+  fusedrate_100ms_urosB      OK    112s  overlay=1 run_graph=3 fused_in=3 inst=1,4,40 periods=0,100,10 harts=0,2,2 bs=gemmini_q31,rvv_f16,rvv_f16
+  fusedrate_50ms_urosB       OK    128s  overlay=1 run_graph=3 fused_in=3 inst=1,8,40 periods=0,50,10 harts=0,2,2 bs=gemmini_q31,rvv_f16,rvv_f16
+  fusedrate_20ms_urosB       OK    143s  overlay=1 run_graph=3 fused_in=3 inst=1,20,40 periods=0,20,10 harts=0,2,2 bs=gemmini_q31,rvv_f16,rvv_f16
+### FUSEDRATE UROS BUILD DONE 2026-10-18T19:15:14Z

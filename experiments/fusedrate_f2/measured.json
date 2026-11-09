@@ -1,0 +1,858 @@
+{
+ "fusedrate_200ms_cwb": {
+  "tag": "fusedrate_200ms_cwb",
+  "kind": "xpurt",
+  "period": 200.0,
+  "target": 2,
+  "rows": 459,
+  "yolo_ms": 61.192,
+  "span": 390.511,
+  "fused_inst": 2,
+  "delivered_hz": 4.928026177675056,
+  "fused_window": 202.921,
+  "exec_mean_ms": 6.022500000000001,
+  "exec_max_ms": 9.104000000000001,
+  "worst_late_ms": 9.105,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 100.14919662368811,
+  "flight_n": 10,
+  "flight_l": 0,
+  "flight": 66.7,
+  "flight_eps": 18,
+  "flight_bracket": null,
+  "flight_interp": 49.280261776750564,
+  "per_net": {
+   "fused_full": [
+    32,
+    6.157000000000002,
+    6.373191
+   ],
+   "yolov8_nano": [
+    147,
+    72.04800000000004,
+    70.43197699999999
+   ],
+   "mlp_control": [
+    280,
+    18.101000000000003,
+    21.419437000000062
+   ]
+  }
+ },
+ "fusedrate_200ms_urosA": {
+  "tag": "fusedrate_200ms_urosA",
+  "kind": "uros",
+  "period": 200.0,
+  "target": 2,
+  "rows": 459,
+  "yolo_ms": 165.37,
+  "span": 900.415,
+  "fused_inst": 2,
+  "delivered_hz": 1.6607488648781508,
+  "fused_window": 602.138,
+  "exec_mean_ms": 300.5215,
+  "exec_max_ms": 307.246,
+  "worst_late_ms": 402.13800000000003,
+  "fused_miss": 2,
+  "mlp_inst": 40,
+  "mlp_hz": 43.79980121628679,
+  "flight_n": 30,
+  "flight_l": 15,
+  "flight": 0.0,
+  "flight_eps": 6,
+  "flight_bracket": [
+   0.0,
+   0.0
+  ],
+  "flight_interp": 16.666666666666668,
+  "per_net": {
+   "yolov8_nano": [
+    147,
+    165.34599999999998,
+    0.0
+   ],
+   "mlp_control": [
+    280,
+    18.93699999999998,
+    0.0
+   ],
+   "fused_full": [
+    32,
+    601.036,
+    0.0
+   ]
+  }
+ },
+ "fusedrate_200ms_urosB": {
+  "tag": "fusedrate_200ms_urosB",
+  "kind": "uros",
+  "period": 200.0,
+  "target": 2,
+  "rows": 459,
+  "yolo_ms": 317.535,
+  "span": 405.672,
+  "fused_inst": 2,
+  "delivered_hz": 4.849942770675306,
+  "fused_window": 206.18800000000002,
+  "exec_mean_ms": 5.558,
+  "exec_max_ms": 5.588,
+  "worst_late_ms": 6.188000000000017,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 99.85022466300549,
+  "flight_n": 10,
+  "flight_l": 0,
+  "flight": 66.7,
+  "flight_eps": 18,
+  "flight_bracket": null,
+  "flight_interp": 48.49942770675306,
+  "per_net": {
+   "yolov8_nano": [
+    147,
+    317.51599999999985,
+    0.0
+   ],
+   "mlp_control": [
+    280,
+    18.57399999999999,
+    0.0
+   ],
+   "fused_full": [
+    32,
+    11.107,
+    0.0
+   ]
+  }
+ },
+ "fusedrate_200ms_pinA": {
+  "tag": "fusedrate_200ms_pinA",
+  "kind": "xpurt",
+  "period": 200.0,
+  "target": 2,
+  "rows": 319,
+  "yolo_ms": 166.038,
+  "span": 619.642,
+  "fused_inst": 2,
+  "delivered_hz": 1.6138455033422738,
+  "fused_window": 619.638,
+  "exec_mean_ms": 304.5385,
+  "exec_max_ms": 308.13800000000003,
+  "worst_late_ms": 419.64200000000005,
+  "fused_miss": 2,
+  "mlp_inst": 20,
+  "mlp_hz": 1799.9242137173171,
+  "flight_n": 31,
+  "flight_l": 15,
+  "flight": 0.0,
+  "flight_eps": 6,
+  "flight_bracket": [
+   0.0,
+   0.0
+  ],
+  "flight_interp": 16.666666666666668,
+  "per_net": {
+   "fused_full": [
+    32,
+    593.9330000000001,
+    601.936202
+   ],
+   "yolov8_nano": [
+    147,
+    165.6190000000001,
+    165.2470069999999
+   ],
+   "mlp_control": [
+    140,
+    8.459999999999996,
+    10.557239999999995
+   ]
+  }
+ },
+ "fusedrate_200ms_pinB": {
+  "tag": "fusedrate_200ms_pinB",
+  "kind": "xpurt",
+  "period": 200.0,
+  "target": 2,
+  "rows": 459,
+  "yolo_ms": 318.48900000000003,
+  "span": 390.558,
+  "fused_inst": 2,
+  "delivered_hz": 4.8731993528391255,
+  "fused_window": 205.204,
+  "exec_mean_ms": 5.2075,
+  "exec_max_ms": 5.224,
+  "worst_late_ms": 5.204000000000008,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 101.20301844489885,
+  "flight_n": 10,
+  "flight_l": 0,
+  "flight": 66.7,
+  "flight_eps": 18,
+  "flight_bracket": null,
+  "flight_interp": 48.73199352839126,
+  "per_net": {
+   "fused_full": [
+    32,
+    9.869999999999997,
+    10.300142
+   ],
+   "yolov8_nano": [
+    147,
+    317.7519999999999,
+    315.5215749999998
+   ],
+   "mlp_control": [
+    280,
+    20.370000000000005,
+    23.129560000000005
+   ]
+  }
+ },
+ "fusedrate_100ms_cwb": {
+  "tag": "fusedrate_100ms_cwb",
+  "kind": "xpurt",
+  "period": 100.0,
+  "target": 4,
+  "rows": 491,
+  "yolo_ms": 61.066,
+  "span": 390.511,
+  "fused_inst": 4,
+  "delivered_hz": 9.903441445902452,
+  "fused_window": 302.925,
+  "exec_mean_ms": 4.484,
+  "exec_max_ms": 9.108,
+  "worst_late_ms": 9.109,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 100.14945380028658,
+  "flight_n": 5,
+  "flight_l": 0,
+  "flight": 83.3,
+  "flight_eps": 6,
+  "flight_bracket": null,
+  "flight_interp": 82.68960963934967,
+  "per_net": {
+   "fused_full": [
+    64,
+    12.355000000000004,
+    12.743622999999994
+   ],
+   "yolov8_nano": [
+    147,
+    71.89500000000005,
+    70.43197699999999
+   ],
+   "mlp_control": [
+    280,
+    18.67799999999999,
+    21.48311300000006
+   ]
+  }
+ },
+ "fusedrate_100ms_urosA": {
+  "tag": "fusedrate_100ms_urosA",
+  "kind": "uros",
+  "period": 100.0,
+  "target": 4,
+  "rows": 491,
+  "yolo_ms": 165.421,
+  "span": 1420.815,
+  "fused_inst": 4,
+  "delivered_hz": 2.4622698188097716,
+  "fused_window": 1218.388,
+  "exec_mean_ms": 303.665,
+  "exec_max_ms": 307.224,
+  "worst_late_ms": 918.3879999999999,
+  "fused_miss": 4,
+  "mlp_inst": 40,
+  "mlp_hz": 27.643615671520127,
+  "flight_n": 20,
+  "flight_l": 15,
+  "flight": 33.300000000000004,
+  "flight_eps": 6,
+  "flight_bracket": null,
+  "flight_interp": 22.44503940178881,
+  "per_net": {
+   "yolov8_nano": [
+    147,
+    165.38800000000003,
+    0.0
+   ],
+   "mlp_control": [
+    280,
+    19.248999999999985,
+    0.0
+   ],
+   "fused_full": [
+    64,
+    1214.645,
+    0.0
+   ]
+  }
+ },
+ "fusedrate_100ms_urosB": {
+  "tag": "fusedrate_100ms_urosB",
+  "kind": "uros",
+  "period": 100.0,
+  "target": 4,
+  "rows": 491,
+  "yolo_ms": 317.69100000000003,
+  "span": 404.684,
+  "fused_inst": 4,
+  "delivered_hz": 9.832712779904558,
+  "fused_window": 305.104,
+  "exec_mean_ms": 5.51725,
+  "exec_max_ms": 5.543,
+  "worst_late_ms": 5.932999999999993,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 100.08134817274554,
+  "flight_n": 5,
+  "flight_l": 0,
+  "flight": 83.3,
+  "flight_eps": 6,
+  "flight_bracket": null,
+  "flight_interp": 82.21808519936371,
+  "per_net": {
+   "yolov8_nano": [
+    147,
+    317.6560000000001,
+    0.0
+   ],
+   "mlp_control": [
+    280,
+    18.75399999999998,
+    0.0
+   ],
+   "fused_full": [
+    64,
+    22.055000000000007,
+    0.0
+   ]
+  }
+ },
+ "fusedrate_100ms_pinA": {
+  "tag": "fusedrate_100ms_pinA",
+  "kind": "xpurt",
+  "period": 100.0,
+  "target": 4,
+  "rows": 249,
+  "yolo_ms": 165.978,
+  "span": 614.396,
+  "fused_inst": 2,
+  "delivered_hz": 1.6276227105452048,
+  "fused_window": 614.393,
+  "exec_mean_ms": 304.5555,
+  "exec_max_ms": 308.171,
+  "worst_late_ms": 514.396,
+  "fused_miss": 2,
+  "mlp_inst": 10,
+  "mlp_hz": 1705.8377558756633,
+  "flight_n": 31,
+  "flight_l": 15,
+  "flight": 0.0,
+  "flight_eps": 6,
+  "flight_bracket": [
+   0.0,
+   0.0
+  ],
+  "flight_interp": 16.666666666666668,
+  "per_net": {
+   "fused_full": [
+    32,
+    594.052,
+    601.936202
+   ],
+   "yolov8_nano": [
+    147,
+    165.5580000000002,
+    165.2470069999999
+   ],
+   "mlp_control": [
+    70,
+    4.298999999999998,
+    5.278619999999997
+   ]
+  }
+ },
+ "fusedrate_100ms_pinB": {
+  "tag": "fusedrate_100ms_pinB",
+  "kind": "xpurt",
+  "period": 100.0,
+  "target": 4,
+  "rows": 491,
+  "yolo_ms": 320.035,
+  "span": 390.558,
+  "fused_inst": 4,
+  "delivered_hz": 9.82958771432597,
+  "fused_window": 305.201,
+  "exec_mean_ms": 5.203,
+  "exec_max_ms": 5.221,
+  "worst_late_ms": 5.201000000000022,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 101.19802897377414,
+  "flight_n": 5,
+  "flight_l": 0,
+  "flight": 83.3,
+  "flight_eps": 6,
+  "flight_bracket": null,
+  "flight_interp": 82.19725142883979,
+  "per_net": {
+   "fused_full": [
+    64,
+    19.680999999999997,
+    20.600284000000002
+   ],
+   "yolov8_nano": [
+    147,
+    319.298,
+    315.5215749999998
+   ],
+   "mlp_control": [
+    280,
+    20.503999999999994,
+    23.129560000000005
+   ]
+  }
+ },
+ "fusedrate_50ms_cwb": {
+  "tag": "fusedrate_50ms_cwb",
+  "kind": "xpurt",
+  "period": 50.0,
+  "target": 8,
+  "rows": 555,
+  "yolo_ms": 61.279,
+  "span": 390.51,
+  "fused_inst": 8,
+  "delivered_hz": 19.834242402776795,
+  "fused_window": 352.925,
+  "exec_mean_ms": 5.437749999999999,
+  "exec_max_ms": 16.627,
+  "worst_late_ms": 18.111999999999995,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 100.14945380028658,
+  "flight_n": 3,
+  "flight_l": 0,
+  "flight": 83.3,
+  "flight_eps": 6,
+  "flight_bracket": [
+   83.3,
+   100.0
+  ],
+  "flight_interp": 94.26026933641866,
+  "per_net": {
+   "fused_full": [
+    128,
+    25.490000000000006,
+    26.380651000000025
+   ],
+   "yolov8_nano": [
+    147,
+    72.25400000000003,
+    70.83027799999998
+   ],
+   "mlp_control": [
+    280,
+    19.728,
+    21.642129000000054
+   ]
+  }
+ },
+ "fusedrate_50ms_urosA": {
+  "tag": "fusedrate_50ms_urosA",
+  "kind": "uros",
+  "period": 50.0,
+  "target": 8,
+  "rows": 555,
+  "yolo_ms": 165.442,
+  "span": 2496.933,
+  "fused_inst": 8,
+  "delivered_hz": 2.8587344137715855,
+  "fused_window": 2448.636,
+  "exec_mean_ms": 305.001375,
+  "exec_max_ms": 307.216,
+  "worst_late_ms": 2098.636,
+  "fused_miss": 8,
+  "mlp_inst": 40,
+  "mlp_hz": 17.87993486202192,
+  "flight_n": 17,
+  "flight_l": 15,
+  "flight": 33.300000000000004,
+  "flight_eps": 6,
+  "flight_bracket": null,
+  "flight_interp": 27.400846838811486,
+  "per_net": {
+   "yolov8_nano": [
+    147,
+    165.41899999999998,
+    0.0
+   ],
+   "mlp_control": [
+    280,
+    20.150999999999982,
+    0.0
+   ],
+   "fused_full": [
+    128,
+    2439.980999999999,
+    0.0
+   ]
+  }
+ },
+ "fusedrate_50ms_urosB": {
+  "tag": "fusedrate_50ms_urosB",
+  "kind": "uros",
+  "period": 50.0,
+  "target": 8,
+  "rows": 555,
+  "yolo_ms": 317.871,
+  "span": 405.276,
+  "fused_inst": 8,
+  "delivered_hz": 19.65762041696621,
+  "fused_window": 356.096,
+  "exec_mean_ms": 5.5040000000000004,
+  "exec_max_ms": 5.5600000000000005,
+  "worst_late_ms": 6.400000000000006,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 99.92825663626114,
+  "flight_n": 3,
+  "flight_l": 0,
+  "flight": 83.3,
+  "flight_eps": 6,
+  "flight_bracket": [
+   83.3,
+   100.0
+  ],
+  "flight_interp": 94.06402268551801,
+  "per_net": {
+   "yolov8_nano": [
+    147,
+    317.84199999999987,
+    0.0
+   ],
+   "mlp_control": [
+    280,
+    19.158999999999978,
+    0.0
+   ],
+   "fused_full": [
+    128,
+    44.00300000000001,
+    0.0
+   ]
+  }
+ },
+ "fusedrate_50ms_pinA": {
+  "tag": "fusedrate_50ms_pinA",
+  "kind": "xpurt",
+  "period": 50.0,
+  "target": 8,
+  "rows": 214,
+  "yolo_ms": 165.978,
+  "span": 611.765,
+  "fused_inst": 2,
+  "delivered_hz": 1.6346172707122355,
+  "fused_window": 611.764,
+  "exec_mean_ms": 304.56050000000005,
+  "exec_max_ms": 308.175,
+  "worst_late_ms": 561.765,
+  "fused_miss": 2,
+  "mlp_inst": 5,
+  "mlp_hz": 1516.3002274450341,
+  "flight_n": 31,
+  "flight_l": 15,
+  "flight": 0.0,
+  "flight_eps": 6,
+  "flight_bracket": [
+   0.0,
+   0.0
+  ],
+  "flight_interp": 16.666666666666668,
+  "per_net": {
+   "fused_full": [
+    32,
+    594.0090000000001,
+    601.936202
+   ],
+   "yolov8_nano": [
+    147,
+    165.57200000000017,
+    165.2470069999999
+   ],
+   "mlp_control": [
+    35,
+    2.222,
+    2.63931
+   ]
+  }
+ },
+ "fusedrate_50ms_pinB": {
+  "tag": "fusedrate_50ms_pinB",
+  "kind": "xpurt",
+  "period": 50.0,
+  "target": 8,
+  "rows": 555,
+  "yolo_ms": 320.231,
+  "span": 390.559,
+  "fused_inst": 8,
+  "delivered_hz": 19.70853886523864,
+  "fused_window": 355.176,
+  "exec_mean_ms": 5.200125,
+  "exec_max_ms": 5.222,
+  "worst_late_ms": 5.203000000000003,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 101.19724120751661,
+  "flight_n": 3,
+  "flight_l": 0,
+  "flight": 83.3,
+  "flight_eps": 6,
+  "flight_bracket": [
+   83.3,
+   100.0
+  ],
+  "flight_interp": 94.12059873915405,
+  "per_net": {
+   "fused_full": [
+    128,
+    39.297000000000004,
+    41.20056800000001
+   ],
+   "yolov8_nano": [
+    147,
+    319.49200000000025,
+    315.5215749999998
+   ],
+   "mlp_control": [
+    280,
+    20.881,
+    23.129560000000005
+   ]
+  }
+ },
+ "fusedrate_20ms_cwb": {
+  "tag": "fusedrate_20ms_cwb",
+  "kind": "xpurt",
+  "period": 20.0,
+  "target": 20,
+  "rows": 747,
+  "yolo_ms": 61.355000000000004,
+  "span": 390.527,
+  "fused_inst": 20,
+  "delivered_hz": 49.617164405168545,
+  "fused_window": 382.932,
+  "exec_mean_ms": 4.34415,
+  "exec_max_ms": 16.727,
+  "worst_late_ms": 16.704,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 100.14482482359104,
+  "flight_n": 1,
+  "flight_l": 0,
+  "flight": 100.0,
+  "flight_eps": 6,
+  "flight_bracket": [
+   100.0,
+   100.0
+  ],
+  "flight_interp": 100.0,
+  "per_net": {
+   "fused_full": [
+    320,
+    63.08999999999994,
+    65.09534500000002
+   ],
+   "yolov8_nano": [
+    147,
+    72.07100000000003,
+    70.431977
+   ],
+   "mlp_control": [
+    280,
+    22.633999999999993,
+    22.213008000000038
+   ]
+  }
+ },
+ "fusedrate_20ms_urosA": {
+  "tag": "fusedrate_20ms_urosA",
+  "kind": "uros",
+  "period": 20.0,
+  "target": 20,
+  "rows": 747,
+  "yolo_ms": 165.411,
+  "span": 6134.113,
+  "fused_inst": 20,
+  "delivered_hz": 3.106653880333328,
+  "fused_window": 6115.905,
+  "exec_mean_ms": 304.72249999999997,
+  "exec_max_ms": 307.216,
+  "worst_late_ms": 5735.905,
+  "fused_miss": 20,
+  "mlp_inst": 40,
+  "mlp_hz": 16.460273130798818,
+  "flight_n": 16,
+  "flight_l": 15,
+  "flight": 66.7,
+  "flight_eps": 6,
+  "flight_bracket": [
+   33.300000000000004,
+   66.7
+  ],
+  "flight_interp": 30.499840170833266,
+  "per_net": {
+   "yolov8_nano": [
+    147,
+    165.38200000000006,
+    0.0
+   ],
+   "mlp_control": [
+    280,
+    20.185999999999996,
+    0.0
+   ],
+   "fused_full": [
+    320,
+    6094.366000000002,
+    0.0
+   ]
+  }
+ },
+ "fusedrate_20ms_urosB": {
+  "tag": "fusedrate_20ms_urosB",
+  "kind": "uros",
+  "period": 20.0,
+  "target": 20,
+  "rows": 747,
+  "yolo_ms": 318.38100000000003,
+  "span": 405.153,
+  "fused_inst": 20,
+  "delivered_hz": 49.26951461748705,
+  "fused_window": 385.634,
+  "exec_mean_ms": 5.50965,
+  "exec_max_ms": 5.623,
+  "worst_late_ms": 6.158999999999992,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 100.00102565154515,
+  "flight_n": 1,
+  "flight_l": 0,
+  "flight": 100.0,
+  "flight_eps": 6,
+  "flight_bracket": [
+   100.0,
+   100.0
+  ],
+  "flight_interp": 100.0,
+  "per_net": {
+   "yolov8_nano": [
+    147,
+    318.33800000000014,
+    0.0
+   ],
+   "mlp_control": [
+    280,
+    20.494999999999983,
+    0.0
+   ],
+   "fused_full": [
+    320,
+    110.11700000000019,
+    0.0
+   ]
+  }
+ },
+ "fusedrate_20ms_pinA": {
+  "tag": "fusedrate_20ms_pinA",
+  "kind": "xpurt",
+  "period": 20.0,
+  "target": 20,
+  "rows": 193,
+  "yolo_ms": 166.005,
+  "span": 610.163,
+  "fused_inst": 2,
+  "delivered_hz": 1.6389063250311802,
+  "fused_window": 610.163,
+  "exec_mean_ms": 304.552,
+  "exec_max_ms": 308.158,
+  "worst_late_ms": 590.163,
+  "fused_miss": 2,
+  "mlp_inst": 2,
+  "mlp_hz": 949.6676163342831,
+  "flight_n": 31,
+  "flight_l": 15,
+  "flight": 0.0,
+  "flight_eps": 6,
+  "flight_bracket": [
+   0.0,
+   0.0
+  ],
+  "flight_interp": 16.666666666666668,
+  "per_net": {
+   "fused_full": [
+    32,
+    593.924,
+    601.936202
+   ],
+   "yolov8_nano": [
+    147,
+    165.5930000000001,
+    165.2470069999999
+   ],
+   "mlp_control": [
+    14,
+    0.9820000000000002,
+    1.0557240000000003
+   ]
+  }
+ },
+ "fusedrate_20ms_pinB": {
+  "tag": "fusedrate_20ms_pinB",
+  "kind": "xpurt",
+  "period": 20.0,
+  "target": 20,
+  "rows": 747,
+  "yolo_ms": 320.92900000000003,
+  "span": 390.557,
+  "fused_inst": 20,
+  "delivered_hz": 49.32771516619545,
+  "fused_window": 385.17900000000003,
+  "exec_mean_ms": 5.21375,
+  "exec_max_ms": 5.285,
+  "worst_late_ms": 5.263000000000034,
+  "fused_miss": 0,
+  "mlp_inst": 40,
+  "mlp_hz": 101.19776638365889,
+  "flight_n": 1,
+  "flight_l": 0,
+  "flight": 100.0,
+  "flight_eps": 6,
+  "flight_bracket": [
+   100.0,
+   100.0
+  ],
+  "flight_interp": 100.0,
+  "per_net": {
+   "fused_full": [
+    320,
+    98.47400000000013,
+    103.00142000000012
+   ],
+   "yolov8_nano": [
+    147,
+    320.18399999999997,
+    315.5215749999998
+   ],
+   "mlp_control": [
+    280,
+    21.710000000000015,
+    23.129560000000005
+   ]
+  }
+ }
+}
