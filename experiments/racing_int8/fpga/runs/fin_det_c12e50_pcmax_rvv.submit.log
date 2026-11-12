@@ -1,0 +1,12 @@
+[firesim-queue] job_id=4114 kind=runworkload-full user=dima priority=5 project=racing-int8 state=QUEUED
+[firesim-queue]   chipyard=/scratch2/dima/chipyard-fsim
+[firesim-queue]   workload=spike-timing-cal bootbinary=spike-timing-cal.elf
+[firesim-queue]   stage_from=/scratch/dima/rose-infra/RoSE/experiments/racing_int8/fpga/elfs/fin_det_c12e50_pcmax_rvv.elf
+[firesim-queue]   hwdb_config_artifact=/scratch/dima/modelblaster_rewrite/fpga/hwdb/alveo_u250_firesim-dual-rocket-saturn-gemmini-fixed3-no-nic-l2-llc4mb-ddr3 sha256=eec00651012250ec9fda816e9d8b9fa09f957100fad8f40c4390714330aae243
+[firesim-queue]   timeout=7200s
+[firesim-queue]   ETA unknown (no similar past jobs)
+[fpga_submit] 14:34:08 job 4114: QUEUED/PENDING
+[fpga_submit] 14:34:38 job 4114: RUNNING/INFRASETUP
+[fpga_submit] 14:36:08 job 4114: RUNNING/RUNNING
+[fpga_submit] 14:37:38 job 4114: DONE/DONE
+[fpga_submit] fin_det_c12e50_pcmax_rvv: job 4114 DONE rc=0; uartlog -> /scratch/dima/rose-infra/RoSE/experiments/racing_int8/fpga/runs/fin_det_c12e50_pcmax_rvv/uartlog

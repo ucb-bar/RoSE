@@ -1,0 +1,1106 @@
+{
+  "name": "pc",
+  "version": 1,
+  "quant": "int8",
+  "input": {
+    "tensor": "img",
+    "tensors": [
+      "img",
+      "state"
+    ],
+    "packed_inputs": [
+      {
+        "name": "img",
+        "offset": 0,
+        "size": 12288,
+        "dtype": "i8",
+        "byte_offset": 0
+      },
+      {
+        "name": "state",
+        "offset": 12288,
+        "size": 24,
+        "dtype": "i8",
+        "byte_offset": 12288
+      }
+    ],
+    "packed_dtype": "i8",
+    "packed_bytes": 12312
+  },
+  "output": {
+    "tensors": [
+      "net_cost_out",
+      "net_traj_out"
+    ],
+    "tensor": null
+  },
+  "tensors": {
+    "img": {
+      "shape": [
+        1,
+        1,
+        96,
+        128
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.007874015748031496,
+        "zero_point": 0
+      }
+    },
+    "state": {
+      "shape": [
+        1,
+        24
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.025419434224526714,
+        "zero_point": 0
+      }
+    },
+    "net_st_fc_0": {
+      "shape": [
+        1,
+        128
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.012058444849149448,
+        "zero_point": 0
+      }
+    },
+    "net_st_fc_1": {
+      "shape": [
+        1,
+        128
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.012058444849149448,
+        "zero_point": 0
+      }
+    },
+    "net_st_fc_2": {
+      "shape": [
+        1,
+        128
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.012742342911367341,
+        "zero_point": 0
+      }
+    },
+    "net_st_fc_3": {
+      "shape": [
+        1,
+        128
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.012742342911367341,
+        "zero_point": 0
+      }
+    },
+    "net_conv_0": {
+      "shape": [
+        1,
+        16,
+        48,
+        64
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.008765883333101047,
+        "zero_point": 0
+      }
+    },
+    "net_conv_1": {
+      "shape": [
+        1,
+        16,
+        48,
+        64
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.008765883333101047,
+        "zero_point": 0
+      }
+    },
+    "net_conv_2": {
+      "shape": [
+        1,
+        16,
+        48,
+        64
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.011795143442829763,
+        "zero_point": 0
+      }
+    },
+    "net_conv_3": {
+      "shape": [
+        1,
+        16,
+        48,
+        64
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.011795143442829763,
+        "zero_point": 0
+      }
+    },
+    "net_conv_4": {
+      "shape": [
+        1,
+        32,
+        24,
+        32
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.030735819358525315,
+        "zero_point": 0
+      }
+    },
+    "net_conv_5": {
+      "shape": [
+        1,
+        32,
+        24,
+        32
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.030735819358525315,
+        "zero_point": 0
+      }
+    },
+    "net_conv_6": {
+      "shape": [
+        1,
+        32,
+        24,
+        32
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.07974943025844304,
+        "zero_point": 0
+      }
+    },
+    "net_conv_7": {
+      "shape": [
+        1,
+        32,
+        24,
+        32
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.07974943025844304,
+        "zero_point": 0
+      }
+    },
+    "net_conv_8": {
+      "shape": [
+        1,
+        48,
+        12,
+        16
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.24830858726201094,
+        "zero_point": 0
+      }
+    },
+    "net_conv_9": {
+      "shape": [
+        1,
+        48,
+        12,
+        16
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.24830858726201094,
+        "zero_point": 0
+      }
+    },
+    "net_conv_10": {
+      "shape": [
+        1,
+        48,
+        12,
+        16
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.5710207721379799,
+        "zero_point": 0
+      }
+    },
+    "net_conv_11": {
+      "shape": [
+        1,
+        48,
+        12,
+        16
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.5710207721379799,
+        "zero_point": 0
+      }
+    },
+    "net_conv_12": {
+      "shape": [
+        1,
+        64,
+        6,
+        8
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.18256543377253015,
+        "zero_point": 0
+      }
+    },
+    "net_conv_13": {
+      "shape": [
+        1,
+        64,
+        6,
+        8
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.18256543377253015,
+        "zero_point": 0
+      }
+    },
+    "net_conv_14": {
+      "shape": [
+        1,
+        64,
+        6,
+        8
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.03758151512446366,
+        "zero_point": 0
+      }
+    },
+    "net_conv_15": {
+      "shape": [
+        1,
+        64,
+        6,
+        8
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.03758151512446366,
+        "zero_point": 0
+      }
+    },
+    "net_conv_16": {
+      "shape": [
+        1,
+        96,
+        3,
+        4
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.012769646531953586,
+        "zero_point": 0
+      }
+    },
+    "net_conv_17": {
+      "shape": [
+        1,
+        96,
+        3,
+        4
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.012769646531953586,
+        "zero_point": 0
+      }
+    },
+    "flatten": {
+      "shape": [
+        1,
+        1152
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.012769646531953586,
+        "zero_point": 0
+      }
+    },
+    "net_img_fc_0": {
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.0038693925057809186,
+        "zero_point": 0
+      }
+    },
+    "net_img_fc_1": {
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.0038693925057809186,
+        "zero_point": 0
+      }
+    },
+    "cat": {
+      "shape": [
+        1,
+        384
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.012742342911367341,
+        "zero_point": 0
+      }
+    },
+    "net_head_0": {
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.013586514578090878,
+        "zero_point": 0
+      }
+    },
+    "net_head_1": {
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.013586514578090878,
+        "zero_point": 0
+      }
+    },
+    "net_head_2": {
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.02519012248422217,
+        "zero_point": 0
+      }
+    },
+    "net_head_3": {
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.02519012248422217,
+        "zero_point": 0
+      }
+    },
+    "net_cost_out": {
+      "shape": [
+        1,
+        3
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.004795572889132763,
+        "zero_point": 0
+      }
+    },
+    "net_traj_out": {
+      "shape": [
+        1,
+        180
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.025077795419167347,
+        "zero_point": 0
+      }
+    }
+  },
+  "ops": [
+    {
+      "name": "net.st_fc.0",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "state"
+      ],
+      "outputs": [
+        "net_st_fc_1"
+      ],
+      "weight": "net.st_fc.0.weight_q",
+      "bias": "net.st_fc.0.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 24,
+        "N": 128
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.st_fc.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.st_fc.0.output_shift_per_oc"
+      },
+      "dispatch_id": 0,
+      "hardware_target": "any",
+      "depends_on": []
+    },
+    {
+      "name": "net.st_fc.2",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "net_st_fc_1"
+      ],
+      "outputs": [
+        "net_st_fc_3"
+      ],
+      "weight": "net.st_fc.2.weight_q",
+      "bias": "net.st_fc.2.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 128,
+        "N": 128
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.st_fc.2.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.st_fc.2.output_shift_per_oc"
+      },
+      "dispatch_id": 1,
+      "hardware_target": "any",
+      "depends_on": [
+        0
+      ]
+    },
+    {
+      "name": "net.conv.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "img"
+      ],
+      "outputs": [
+        "net_conv_1"
+      ],
+      "weight": "net.conv.0.weight_q",
+      "bias": "net.conv.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 1,
+        "IH": 96,
+        "IW": 128,
+        "OC": 16,
+        "OH": 48,
+        "OW": 64,
+        "KH": 5,
+        "KW": 5,
+        "SH": 2,
+        "SW": 2,
+        "PH": 2,
+        "PW": 2
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.conv.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.conv.0.output_shift_per_oc"
+      },
+      "dispatch_id": 2,
+      "hardware_target": "any",
+      "depends_on": []
+    },
+    {
+      "name": "net.conv.2",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "net_conv_1"
+      ],
+      "outputs": [
+        "net_conv_3"
+      ],
+      "weight": "net.conv.2.weight_q",
+      "bias": "net.conv.2.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 16,
+        "IH": 48,
+        "IW": 64,
+        "OC": 16,
+        "OH": 48,
+        "OW": 64,
+        "KH": 3,
+        "KW": 3,
+        "SH": 1,
+        "SW": 1,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.conv.2.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.conv.2.output_shift_per_oc"
+      },
+      "dispatch_id": 3,
+      "hardware_target": "any",
+      "depends_on": [
+        2
+      ]
+    },
+    {
+      "name": "net.conv.4",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "net_conv_3"
+      ],
+      "outputs": [
+        "net_conv_5"
+      ],
+      "weight": "net.conv.4.weight_q",
+      "bias": "net.conv.4.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 16,
+        "IH": 48,
+        "IW": 64,
+        "OC": 32,
+        "OH": 24,
+        "OW": 32,
+        "KH": 3,
+        "KW": 3,
+        "SH": 2,
+        "SW": 2,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.conv.4.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.conv.4.output_shift_per_oc"
+      },
+      "dispatch_id": 4,
+      "hardware_target": "any",
+      "depends_on": [
+        3
+      ]
+    },
+    {
+      "name": "net.conv.6",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "net_conv_5"
+      ],
+      "outputs": [
+        "net_conv_7"
+      ],
+      "weight": "net.conv.6.weight_q",
+      "bias": "net.conv.6.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 32,
+        "IH": 24,
+        "IW": 32,
+        "OC": 32,
+        "OH": 24,
+        "OW": 32,
+        "KH": 3,
+        "KW": 3,
+        "SH": 1,
+        "SW": 1,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.conv.6.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.conv.6.output_shift_per_oc"
+      },
+      "dispatch_id": 5,
+      "hardware_target": "any",
+      "depends_on": [
+        4
+      ]
+    },
+    {
+      "name": "net.conv.8",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "net_conv_7"
+      ],
+      "outputs": [
+        "net_conv_9"
+      ],
+      "weight": "net.conv.8.weight_q",
+      "bias": "net.conv.8.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 32,
+        "IH": 24,
+        "IW": 32,
+        "OC": 48,
+        "OH": 12,
+        "OW": 16,
+        "KH": 3,
+        "KW": 3,
+        "SH": 2,
+        "SW": 2,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.conv.8.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.conv.8.output_shift_per_oc"
+      },
+      "dispatch_id": 6,
+      "hardware_target": "any",
+      "depends_on": [
+        5
+      ]
+    },
+    {
+      "name": "net.conv.10",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "net_conv_9"
+      ],
+      "outputs": [
+        "net_conv_11"
+      ],
+      "weight": "net.conv.10.weight_q",
+      "bias": "net.conv.10.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 48,
+        "IH": 12,
+        "IW": 16,
+        "OC": 48,
+        "OH": 12,
+        "OW": 16,
+        "KH": 3,
+        "KW": 3,
+        "SH": 1,
+        "SW": 1,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.conv.10.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.conv.10.output_shift_per_oc"
+      },
+      "dispatch_id": 7,
+      "hardware_target": "any",
+      "depends_on": [
+        6
+      ]
+    },
+    {
+      "name": "net.conv.12",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "net_conv_11"
+      ],
+      "outputs": [
+        "net_conv_13"
+      ],
+      "weight": "net.conv.12.weight_q",
+      "bias": "net.conv.12.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 48,
+        "IH": 12,
+        "IW": 16,
+        "OC": 64,
+        "OH": 6,
+        "OW": 8,
+        "KH": 3,
+        "KW": 3,
+        "SH": 2,
+        "SW": 2,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.conv.12.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.conv.12.output_shift_per_oc"
+      },
+      "dispatch_id": 8,
+      "hardware_target": "any",
+      "depends_on": [
+        7
+      ]
+    },
+    {
+      "name": "net.conv.14",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "net_conv_13"
+      ],
+      "outputs": [
+        "net_conv_15"
+      ],
+      "weight": "net.conv.14.weight_q",
+      "bias": "net.conv.14.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 64,
+        "IH": 6,
+        "IW": 8,
+        "OC": 64,
+        "OH": 6,
+        "OW": 8,
+        "KH": 3,
+        "KW": 3,
+        "SH": 1,
+        "SW": 1,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.conv.14.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.conv.14.output_shift_per_oc"
+      },
+      "dispatch_id": 9,
+      "hardware_target": "any",
+      "depends_on": [
+        8
+      ]
+    },
+    {
+      "name": "net.conv.16",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "net_conv_15"
+      ],
+      "outputs": [
+        "net_conv_17"
+      ],
+      "weight": "net.conv.16.weight_q",
+      "bias": "net.conv.16.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 64,
+        "IH": 6,
+        "IW": 8,
+        "OC": 96,
+        "OH": 3,
+        "OW": 4,
+        "KH": 3,
+        "KW": 3,
+        "SH": 2,
+        "SW": 2,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.conv.16.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.conv.16.output_shift_per_oc"
+      },
+      "dispatch_id": 10,
+      "hardware_target": "any",
+      "depends_on": [
+        9
+      ]
+    },
+    {
+      "name": "flatten",
+      "op": "view",
+      "inputs": [
+        "net_conv_17"
+      ],
+      "outputs": [
+        "flatten"
+      ],
+      "shape": {
+        "n": 1152
+      },
+      "dispatch_id": null,
+      "hardware_target": "any",
+      "depends_on": []
+    },
+    {
+      "name": "net.img_fc.0",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "flatten"
+      ],
+      "outputs": [
+        "net_img_fc_1"
+      ],
+      "weight": "net.img_fc.0.weight_q",
+      "bias": "net.img_fc.0.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 1152,
+        "N": 256
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.img_fc.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.img_fc.0.output_shift_per_oc"
+      },
+      "dispatch_id": 11,
+      "hardware_target": "any",
+      "depends_on": [
+        10
+      ]
+    },
+    {
+      "name": "cat",
+      "op": "cat2_c1_s8",
+      "inputs": [
+        "net_img_fc_1",
+        "net_st_fc_3"
+      ],
+      "outputs": [
+        "cat"
+      ],
+      "shape": {
+        "N": 1,
+        "H": 1,
+        "W": 1,
+        "C_inputs": [
+          256,
+          128
+        ],
+        "C_total": 384
+      },
+      "quant": {
+        "scales_in": [
+          0.0038693925057809186,
+          0.012742342911367341
+        ],
+        "scale_out": 0.012742342911367341,
+        "activation_min": -128,
+        "activation_max": 127
+      },
+      "dispatch_id": 12,
+      "hardware_target": "any",
+      "depends_on": [
+        1,
+        11
+      ]
+    },
+    {
+      "name": "net.head.0",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "cat"
+      ],
+      "outputs": [
+        "net_head_1"
+      ],
+      "weight": "net.head.0.weight_q",
+      "bias": "net.head.0.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 384,
+        "N": 256
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.head.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.head.0.output_shift_per_oc"
+      },
+      "dispatch_id": 13,
+      "hardware_target": "any",
+      "depends_on": [
+        12
+      ]
+    },
+    {
+      "name": "net.head.2",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "net_head_1"
+      ],
+      "outputs": [
+        "net_head_3"
+      ],
+      "weight": "net.head.2.weight_q",
+      "bias": "net.head.2.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 256,
+        "N": 256
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.head.2.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.head.2.output_shift_per_oc"
+      },
+      "dispatch_id": 14,
+      "hardware_target": "any",
+      "depends_on": [
+        13
+      ]
+    },
+    {
+      "name": "net.cost_out",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "net_head_3"
+      ],
+      "outputs": [
+        "net_cost_out"
+      ],
+      "weight": "net.cost_out.weight_q",
+      "bias": "net.cost_out.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 256,
+        "N": 3
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": -128,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.cost_out.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.cost_out.output_shift_per_oc"
+      },
+      "dispatch_id": 15,
+      "hardware_target": "any",
+      "depends_on": [
+        14
+      ]
+    },
+    {
+      "name": "net.traj_out",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "net_head_3"
+      ],
+      "outputs": [
+        "net_traj_out"
+      ],
+      "weight": "net.traj_out.weight_q",
+      "bias": "net.traj_out.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 256,
+        "N": 180
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": -128,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.traj_out.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.traj_out.output_shift_per_oc"
+      },
+      "dispatch_id": 16,
+      "hardware_target": "any",
+      "depends_on": [
+        14
+      ]
+    }
+  ],
+  "dispatches": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ]
+}

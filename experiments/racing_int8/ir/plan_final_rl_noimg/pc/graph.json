@@ -1,0 +1,335 @@
+{
+  "name": "pc",
+  "version": 1,
+  "quant": "int8",
+  "input": {
+    "tensor": "state",
+    "tensors": [
+      "state"
+    ]
+  },
+  "output": {
+    "tensors": [
+      "net_cost_out",
+      "net_traj_out"
+    ],
+    "tensor": null
+  },
+  "tensors": {
+    "state": {
+      "shape": [
+        1,
+        24
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.025419434224526714,
+        "zero_point": 0
+      }
+    },
+    "net_st_fc_0": {
+      "shape": [
+        1,
+        128
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.013535031183498112,
+        "zero_point": 0
+      }
+    },
+    "net_st_fc_1": {
+      "shape": [
+        1,
+        128
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.013535031183498112,
+        "zero_point": 0
+      }
+    },
+    "net_st_fc_2": {
+      "shape": [
+        1,
+        128
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.01540523908269687,
+        "zero_point": 0
+      }
+    },
+    "net_st_fc_3": {
+      "shape": [
+        1,
+        128
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.01540523908269687,
+        "zero_point": 0
+      }
+    },
+    "net_head_0": {
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.01603280277702752,
+        "zero_point": 0
+      }
+    },
+    "net_head_1": {
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.01603280277702752,
+        "zero_point": 0
+      }
+    },
+    "net_head_2": {
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.021934282122634527,
+        "zero_point": 0
+      }
+    },
+    "net_head_3": {
+      "shape": [
+        1,
+        256
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.021934282122634527,
+        "zero_point": 0
+      }
+    },
+    "net_cost_out": {
+      "shape": [
+        1,
+        3
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.006841328200392836,
+        "zero_point": 0
+      }
+    },
+    "net_traj_out": {
+      "shape": [
+        1,
+        180
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.02917972699863704,
+        "zero_point": 0
+      }
+    }
+  },
+  "ops": [
+    {
+      "name": "net.st_fc.0",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "state"
+      ],
+      "outputs": [
+        "net_st_fc_1"
+      ],
+      "weight": "net.st_fc.0.weight_q",
+      "bias": "net.st_fc.0.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 24,
+        "N": 128
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.st_fc.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.st_fc.0.output_shift_per_oc"
+      },
+      "dispatch_id": 0,
+      "hardware_target": "any",
+      "depends_on": []
+    },
+    {
+      "name": "net.st_fc.2",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "net_st_fc_1"
+      ],
+      "outputs": [
+        "net_st_fc_3"
+      ],
+      "weight": "net.st_fc.2.weight_q",
+      "bias": "net.st_fc.2.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 128,
+        "N": 128
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.st_fc.2.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.st_fc.2.output_shift_per_oc"
+      },
+      "dispatch_id": 1,
+      "hardware_target": "any",
+      "depends_on": [
+        0
+      ]
+    },
+    {
+      "name": "net.head.0",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "net_st_fc_3"
+      ],
+      "outputs": [
+        "net_head_1"
+      ],
+      "weight": "net.head.0.weight_q",
+      "bias": "net.head.0.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 128,
+        "N": 256
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.head.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.head.0.output_shift_per_oc"
+      },
+      "dispatch_id": 2,
+      "hardware_target": "any",
+      "depends_on": [
+        1
+      ]
+    },
+    {
+      "name": "net.head.2",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "net_head_1"
+      ],
+      "outputs": [
+        "net_head_3"
+      ],
+      "weight": "net.head.2.weight_q",
+      "bias": "net.head.2.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 256,
+        "N": 256
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.head.2.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.head.2.output_shift_per_oc"
+      },
+      "dispatch_id": 3,
+      "hardware_target": "any",
+      "depends_on": [
+        2
+      ]
+    },
+    {
+      "name": "net.cost_out",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "net_head_3"
+      ],
+      "outputs": [
+        "net_cost_out"
+      ],
+      "weight": "net.cost_out.weight_q",
+      "bias": "net.cost_out.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 256,
+        "N": 3
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": -128,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.cost_out.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.cost_out.output_shift_per_oc"
+      },
+      "dispatch_id": 4,
+      "hardware_target": "any",
+      "depends_on": [
+        3
+      ]
+    },
+    {
+      "name": "net.traj_out",
+      "op": "linear_s8_pc",
+      "inputs": [
+        "net_head_3"
+      ],
+      "outputs": [
+        "net_traj_out"
+      ],
+      "weight": "net.traj_out.weight_q",
+      "bias": "net.traj_out.bias_q",
+      "shape": {
+        "M": 1,
+        "K": 256,
+        "N": 180
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": -128,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "net.traj_out.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "net.traj_out.output_shift_per_oc"
+      },
+      "dispatch_id": 5,
+      "hardware_target": "any",
+      "depends_on": [
+        3
+      ]
+    }
+  ],
+  "dispatches": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

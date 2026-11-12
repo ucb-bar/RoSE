@@ -1,0 +1,13 @@
+{
+ "tag": "fin_plan_img_pc_rvv",
+ "backend": "u250",
+ "job_id": 4111,
+ "state": "DONE",
+ "exit_code": 0,
+ "elf": "/scratch/dima/rose-infra/RoSE/experiments/racing_int8/fpga/elfs/fin_plan_img_pc_rvv.elf",
+ "elf_md5": "862c67bf278d2a2bfea9db720c8a1e2f",
+ "hw_config": "alveo_u250_firesim-dual-rocket-saturn-gemmini-fixed3-no-nic-l2-llc4mb-ddr3",
+ "submitted": "2026-11-12T14:04:42",
+ "wall_s": 540,
+ "uartlog_src": "/scratch/firesim_queue/jobs/4111/simulation/sim_slot_0/uartlog"
+}

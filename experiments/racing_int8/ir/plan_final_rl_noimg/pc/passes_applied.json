@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "extractor": "extract_graph",
+  "enable_fusion": false,
+  "fusion_target": null,
+  "extended_fusion_active": false,
+  "n_fx_nodes": 12,
+  "n_ir_ops": 6,
+  "bn_folding_enabled": true,
+  "passes": {
+    "linear_relu_fuse": {
+      "fired": 4,
+      "sites": [
+        "net_head_1",
+        "net_head_3",
+        "net_st_fc_1",
+        "net_st_fc_3"
+      ]
+    },
+    "conv2d_relu_fuse": {
+      "fired": 0,
+      "sites": []
+    },
+    "add_relu_fuse": {
+      "fired": 0,
+      "sites": []
+    },
+    "bn_relu_fuse": {
+      "fired": 0,
+      "sites": []
+    },
+    "bn_conv_fuse": {
+      "fired": 0,
+      "sites": []
+    },
+    "conv2d_silu_fuse": {
+      "fired": 0,
+      "sites": []
+    },
+    "conv2d_pool_fuse": {
+      "fired": 0,
+      "sites": []
+    }
+  }
+}

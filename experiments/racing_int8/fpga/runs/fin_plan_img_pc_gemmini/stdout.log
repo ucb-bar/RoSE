@@ -1,0 +1,1106 @@
+
+=== [firesim-queue] phase=STAGING job_id=4112 ===
+hwdb snapshot /scratch/dima/modelblaster_rewrite/fpga/hwdb/alveo_u250_firesim-dual-rocket-saturn-gemmini-fixed3-no-nic-l2-llc4mb-ddr3 sha256=eec00651012250ec9fda816e9d8b9fa09f957100fad8f40c4390714330aae243 -> /tmp/firesim-queue-hwdb-d4122e42eebcbab3/job-4112.yaml
+staged /scratch/dima/rose-infra/RoSE/experiments/racing_int8/fpga/elfs/fin_plan_img_pc_gemmini.elf -> /scratch2/dima/chipyard-fsim/sims/firesim/deploy/workloads/spike-timing-cal/spike-timing-cal.elf
+
+=== [firesim-queue] phase=INFRASETUP job_id=4112 ===
+hwdb verify phase=before_leading_kill sha256=eec00651012250ec9fda816e9d8b9fa09f957100fad8f40c4390714330aae243 path=/tmp/firesim-queue-hwdb-d4122e42eebcbab3/job-4112.yaml
+
+=== [firesim-queue] phase=LEADING_KILL job_id=4112 ===
+FireSim Manager. Docs: https://docs.fires.im
+Running: kill
+
+run_farm_hosts_dict defaultdict(<class 'list'>, {'localhost': [(<runtools.run_farm.Inst object at 0x7e1261fb40a0>, None)]})
+set_server_hardware_config 0 None
+xilinx_alveo_u250/
+xilinx_alveo_u250/metadata
+xilinx_alveo_u250/firesim.bit
+xilinx_alveo_u250/firesim.mcs
+[localhost] Killing FPGA simulation for slot: 0.
+Warning: run() received nonzero return code 1 while executing ' pkill -SIGKILL FireSim-xilinx_'!
+Confirming exit...
+Warning: run() received nonzero return code 1 while executing 'screen -ls'!
+screenoutput No Sockets found in /run/screen/S-jack.
+The full log of this run is:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-13-50-kill-3ZOBSR3H6RES8JLC.log
+hwdb verify phase=before_infrasetup sha256=eec00651012250ec9fda816e9d8b9fa09f957100fad8f40c4390714330aae243 path=/tmp/firesim-queue-hwdb-d4122e42eebcbab3/job-4112.yaml
+
+=== [firesim-queue] phase=INFRASETUP job_id=4112 ===
+FireSim Manager. Docs: https://docs.fires.im
+Running: infrasetup
+
+run_farm_hosts_dict defaultdict(<class 'list'>, {'localhost': [(<runtools.run_farm.Inst object at 0x75bab41ac040>, None)]})
+set_server_hardware_config 0 None
+[localhost] Checking if host instance is up...
+xilinx_alveo_u250/
+xilinx_alveo_u250/metadata
+xilinx_alveo_u250/firesim.bit
+xilinx_alveo_u250/firesim.mcs
+[localhost] Copying FPGA simulation infrastructure for slot: 0.
+[localhost] Unloading XDMA Driver Kernel Module.
+[localhost] Flash all FPGA Slots.
+[localhost] Copying FPGA flashing scripts for 0
+[localhost] Determine BDF for 0
+[localhost] Flashing FPGA Slot: 0 (42:00.0) with bitstream: /scratch/firesim_queue/jobs/4112/simulation/sim_slot_0/xilinx_alveo_u250/firesim.bit
+[localhost] XDMA Driver Kernel Module already loaded.
+[localhost] Change permissions on FPGA slot
+[localhost] Determine BDF for 0
+[localhost] Changing permissions on FPGA Slot: 0 (bdf:42:00.0)
+The full log of this run is:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-14-10-infrasetup-CLYWZRCP7358LFDB.log
+hwdb verify phase=before_runworkload sha256=eec00651012250ec9fda816e9d8b9fa09f957100fad8f40c4390714330aae243 path=/tmp/firesim-queue-hwdb-d4122e42eebcbab3/job-4112.yaml
+
+=== [firesim-queue] phase=RUNNING job_id=4112 ===
+FireSim Manager. Docs: https://docs.fires.im
+Running: runworkload
+
+run_farm_hosts_dict defaultdict(<class 'list'>, {'localhost': [(<runtools.run_farm.Inst object at 0x7a6ef5db0040>, None)]})
+set_server_hardware_config 0 None
+Creating the directory: /scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+xilinx_alveo_u250/
+xilinx_alveo_u250/metadata
+xilinx_alveo_u250/firesim.bit
+xilinx_alveo_u250/firesim.mcs
+xilinx_alveo_u250/
+xilinx_alveo_u250/metadata
+xilinx_alveo_u250/firesim.bit
+xilinx_alveo_u250/firesim.mcs
+[localhost] Checking if host instance is up...
+start_simulations_instance 1
+[localhost] Starting FPGA simulation for slot: 0.
+[localhost] Determine BDF for 0
+[2J
+FireSim Simulation Status @ 2026-11-12 22:16:11.991192
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:16:22.026259
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:16:32.072034
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:16:42.107474
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:16:52.141322
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:17:02.206645
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:17:12.271776
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:17:22.307802
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:17:32.352907
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:17:42.402100
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:17:52.437612
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:18:02.475772
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:18:12.531604
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:18:22.567168
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:18:32.602357
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:18:42.648093
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:18:52.683453
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:19:02.729923
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:19:12.784904
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:19:22.823708
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:19:32.860012
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:19:42.895448
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:19:52.930472
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:20:02.965077
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:20:13.019807
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:20:23.064106
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:20:33.099309
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:20:43.133853
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:20:53.168658
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:21:03.202465
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:21:13.256968
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:21:23.286588
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:21:33.320827
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:21:43.364846
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[2J
+FireSim Simulation Status @ 2026-11-12 22:21:53.399057
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [33mTrue [0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+1/1 simulations are still running.
+--------------------------------------------------------------------------------
+[localhost] Slot 0, Job spike-timing-cal0 completed!
+[2J
+FireSim Simulation Status @ 2026-11-12 22:22:04.147931
+--------------------------------------------------------------------------------
+This workload's output is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+This run's log is located in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+This status will update every 10s.
+--------------------------------------------------------------------------------
+Instances
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Terminated: [33mFalse[0m
+--------------------------------------------------------------------------------
+Simulated Switches
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Pipes
+--------------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+Simulated Nodes/Jobs
+--------------------------------------------------------------------------------
+Hostname/IP: localhost | Job: spike-timing-cal0 | Sim running: [32mFalse[0m
+--------------------------------------------------------------------------------
+Summary
+--------------------------------------------------------------------------------
+1/1 instances are still running.
+0/1 simulations are still running.
+--------------------------------------------------------------------------------
+FireSim Simulation Exited Successfully. See results in:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/results-workload/2026-11-12--22-15-55-spike-timing-cal-q4112/
+The full log of this run is:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-15-55-runworkload-A0I392RZ4FOT7V9X.log
+
+=== [firesim-queue] phase=TEARDOWN job_id=4112 ===
+hwdb verify phase=before_trailing_kill sha256=eec00651012250ec9fda816e9d8b9fa09f957100fad8f40c4390714330aae243 path=/tmp/firesim-queue-hwdb-d4122e42eebcbab3/job-4112.yaml
+
+=== [firesim-queue] phase=TEARDOWN job_id=4112 ===
+FireSim Manager. Docs: https://docs.fires.im
+Running: kill
+
+run_farm_hosts_dict defaultdict(<class 'list'>, {'localhost': [(<runtools.run_farm.Inst object at 0x7b1fec7b0040>, None)]})
+set_server_hardware_config 0 None
+xilinx_alveo_u250/
+xilinx_alveo_u250/metadata
+xilinx_alveo_u250/firesim.bit
+xilinx_alveo_u250/firesim.mcs
+[localhost] Killing FPGA simulation for slot: 0.
+Warning: run() received nonzero return code 1 while executing ' pkill -SIGKILL FireSim-xilinx_'!
+Confirming exit...
+Warning: run() received nonzero return code 1 while executing 'screen -ls'!
+screenoutput No Sockets found in /run/screen/S-jack.
+The full log of this run is:
+/scratch2/dima/chipyard-fsim/sims/firesim/deploy/logs/2026-11-12--22-22-09-kill-C8780MGZ05PF329Q.log
+hwdb verify phase=after_trailing_kill sha256=eec00651012250ec9fda816e9d8b9fa09f957100fad8f40c4390714330aae243 path=/tmp/firesim-queue-hwdb-d4122e42eebcbab3/job-4112.yaml

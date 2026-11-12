@@ -1,0 +1,1151 @@
+{
+  "name": "pc_max",
+  "version": 1,
+  "quant": "int8",
+  "input": {
+    "tensor": "x",
+    "tensors": [
+      "x"
+    ]
+  },
+  "output": {
+    "tensors": [
+      "head_hm",
+      "head_paf"
+    ],
+    "tensor": null
+  },
+  "tensors": {
+    "x": {
+      "shape": [
+        1,
+        1,
+        128,
+        160
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.007874015748031496,
+        "zero_point": 0
+      }
+    },
+    "e0_0": {
+      "shape": [
+        1,
+        12,
+        64,
+        80
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.08587880021943821,
+        "zero_point": 0
+      }
+    },
+    "e0_2": {
+      "shape": [
+        1,
+        12,
+        64,
+        80
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.08587880021943821,
+        "zero_point": 0
+      }
+    },
+    "e1_0_0": {
+      "shape": [
+        1,
+        24,
+        32,
+        40
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.08986149434968242,
+        "zero_point": 0
+      }
+    },
+    "e1_0_2": {
+      "shape": [
+        1,
+        24,
+        32,
+        40
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.08986149434968242,
+        "zero_point": 0
+      }
+    },
+    "e1_1_0": {
+      "shape": [
+        1,
+        24,
+        32,
+        40
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06737329077532911,
+        "zero_point": 0
+      }
+    },
+    "e1_1_2": {
+      "shape": [
+        1,
+        24,
+        32,
+        40
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06737329077532911,
+        "zero_point": 0
+      }
+    },
+    "e2_0_0": {
+      "shape": [
+        1,
+        48,
+        16,
+        20
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06619298739696113,
+        "zero_point": 0
+      }
+    },
+    "e2_0_2": {
+      "shape": [
+        1,
+        48,
+        16,
+        20
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06619298739696113,
+        "zero_point": 0
+      }
+    },
+    "e2_1_0": {
+      "shape": [
+        1,
+        48,
+        16,
+        20
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06582368264986774,
+        "zero_point": 0
+      }
+    },
+    "e2_1_2": {
+      "shape": [
+        1,
+        48,
+        16,
+        20
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06582368264986774,
+        "zero_point": 0
+      }
+    },
+    "e3_0_0": {
+      "shape": [
+        1,
+        96,
+        8,
+        10
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.047519559935321955,
+        "zero_point": 0
+      }
+    },
+    "e3_0_2": {
+      "shape": [
+        1,
+        96,
+        8,
+        10
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.047519559935321955,
+        "zero_point": 0
+      }
+    },
+    "e3_1_0": {
+      "shape": [
+        1,
+        96,
+        8,
+        10
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.0615531027786375,
+        "zero_point": 0
+      }
+    },
+    "e3_1_2": {
+      "shape": [
+        1,
+        96,
+        8,
+        10
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.0615531027786375,
+        "zero_point": 0
+      }
+    },
+    "e3_2_0": {
+      "shape": [
+        1,
+        96,
+        8,
+        10
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.04692805658175251,
+        "zero_point": 0
+      }
+    },
+    "e3_2_2": {
+      "shape": [
+        1,
+        96,
+        8,
+        10
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.04692805658175251,
+        "zero_point": 0
+      }
+    },
+    "up": {
+      "shape": [
+        1,
+        96,
+        16,
+        20
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.04692805658175251,
+        "zero_point": 0
+      }
+    },
+    "cat": {
+      "shape": [
+        1,
+        144,
+        16,
+        20
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06582368264986774,
+        "zero_point": 0
+      }
+    },
+    "d2_0": {
+      "shape": [
+        1,
+        48,
+        16,
+        20
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.05860300514641709,
+        "zero_point": 0
+      }
+    },
+    "d2_2": {
+      "shape": [
+        1,
+        48,
+        16,
+        20
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.05860300514641709,
+        "zero_point": 0
+      }
+    },
+    "up_1": {
+      "shape": [
+        1,
+        48,
+        32,
+        40
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.05860300514641709,
+        "zero_point": 0
+      }
+    },
+    "cat_1": {
+      "shape": [
+        1,
+        72,
+        32,
+        40
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06737329077532911,
+        "zero_point": 0
+      }
+    },
+    "d1_0": {
+      "shape": [
+        1,
+        24,
+        32,
+        40
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06847318514125554,
+        "zero_point": 0
+      }
+    },
+    "d1_2": {
+      "shape": [
+        1,
+        24,
+        32,
+        40
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06847318514125554,
+        "zero_point": 0
+      }
+    },
+    "up_2": {
+      "shape": [
+        1,
+        24,
+        64,
+        80
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06847318514125554,
+        "zero_point": 0
+      }
+    },
+    "cat_2": {
+      "shape": [
+        1,
+        36,
+        64,
+        80
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.08587880021943821,
+        "zero_point": 0
+      }
+    },
+    "d0_0": {
+      "shape": [
+        1,
+        12,
+        64,
+        80
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06616838710514579,
+        "zero_point": 0
+      }
+    },
+    "d0_2": {
+      "shape": [
+        1,
+        12,
+        64,
+        80
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.06616838710514579,
+        "zero_point": 0
+      }
+    },
+    "head_hm": {
+      "shape": [
+        1,
+        4,
+        64,
+        80
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.069358585387703,
+        "zero_point": 0
+      }
+    },
+    "head_paf": {
+      "shape": [
+        1,
+        8,
+        64,
+        80
+      ],
+      "dtype": "i8",
+      "quant": {
+        "scale": 0.011950482533672663,
+        "zero_point": 0
+      }
+    }
+  },
+  "ops": [
+    {
+      "name": "e0.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "x"
+      ],
+      "outputs": [
+        "e0_2"
+      ],
+      "weight": "e0.0.weight_q",
+      "bias": "e0.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 1,
+        "IH": 128,
+        "IW": 160,
+        "OC": 12,
+        "OH": 64,
+        "OW": 80,
+        "KH": 3,
+        "KW": 3,
+        "SH": 2,
+        "SW": 2,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "e0.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "e0.0.output_shift_per_oc"
+      },
+      "dispatch_id": 0,
+      "hardware_target": "any",
+      "depends_on": []
+    },
+    {
+      "name": "e1.0.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "e0_2"
+      ],
+      "outputs": [
+        "e1_0_2"
+      ],
+      "weight": "e1.0.0.weight_q",
+      "bias": "e1.0.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 12,
+        "IH": 64,
+        "IW": 80,
+        "OC": 24,
+        "OH": 32,
+        "OW": 40,
+        "KH": 3,
+        "KW": 3,
+        "SH": 2,
+        "SW": 2,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "e1.0.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "e1.0.0.output_shift_per_oc"
+      },
+      "dispatch_id": 1,
+      "hardware_target": "any",
+      "depends_on": [
+        0
+      ]
+    },
+    {
+      "name": "e1.1.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "e1_0_2"
+      ],
+      "outputs": [
+        "e1_1_2"
+      ],
+      "weight": "e1.1.0.weight_q",
+      "bias": "e1.1.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 24,
+        "IH": 32,
+        "IW": 40,
+        "OC": 24,
+        "OH": 32,
+        "OW": 40,
+        "KH": 3,
+        "KW": 3,
+        "SH": 1,
+        "SW": 1,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "e1.1.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "e1.1.0.output_shift_per_oc"
+      },
+      "dispatch_id": 2,
+      "hardware_target": "any",
+      "depends_on": [
+        1
+      ]
+    },
+    {
+      "name": "e2.0.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "e1_1_2"
+      ],
+      "outputs": [
+        "e2_0_2"
+      ],
+      "weight": "e2.0.0.weight_q",
+      "bias": "e2.0.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 24,
+        "IH": 32,
+        "IW": 40,
+        "OC": 48,
+        "OH": 16,
+        "OW": 20,
+        "KH": 3,
+        "KW": 3,
+        "SH": 2,
+        "SW": 2,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "e2.0.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "e2.0.0.output_shift_per_oc"
+      },
+      "dispatch_id": 3,
+      "hardware_target": "any",
+      "depends_on": [
+        2
+      ]
+    },
+    {
+      "name": "e2.1.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "e2_0_2"
+      ],
+      "outputs": [
+        "e2_1_2"
+      ],
+      "weight": "e2.1.0.weight_q",
+      "bias": "e2.1.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 48,
+        "IH": 16,
+        "IW": 20,
+        "OC": 48,
+        "OH": 16,
+        "OW": 20,
+        "KH": 3,
+        "KW": 3,
+        "SH": 1,
+        "SW": 1,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "e2.1.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "e2.1.0.output_shift_per_oc"
+      },
+      "dispatch_id": 4,
+      "hardware_target": "any",
+      "depends_on": [
+        3
+      ]
+    },
+    {
+      "name": "e3.0.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "e2_1_2"
+      ],
+      "outputs": [
+        "e3_0_2"
+      ],
+      "weight": "e3.0.0.weight_q",
+      "bias": "e3.0.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 48,
+        "IH": 16,
+        "IW": 20,
+        "OC": 96,
+        "OH": 8,
+        "OW": 10,
+        "KH": 3,
+        "KW": 3,
+        "SH": 2,
+        "SW": 2,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "e3.0.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "e3.0.0.output_shift_per_oc"
+      },
+      "dispatch_id": 5,
+      "hardware_target": "any",
+      "depends_on": [
+        4
+      ]
+    },
+    {
+      "name": "e3.1.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "e3_0_2"
+      ],
+      "outputs": [
+        "e3_1_2"
+      ],
+      "weight": "e3.1.0.weight_q",
+      "bias": "e3.1.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 96,
+        "IH": 8,
+        "IW": 10,
+        "OC": 96,
+        "OH": 8,
+        "OW": 10,
+        "KH": 3,
+        "KW": 3,
+        "SH": 1,
+        "SW": 1,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "e3.1.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "e3.1.0.output_shift_per_oc"
+      },
+      "dispatch_id": 6,
+      "hardware_target": "any",
+      "depends_on": [
+        5
+      ]
+    },
+    {
+      "name": "e3.2.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "e3_1_2"
+      ],
+      "outputs": [
+        "e3_2_2"
+      ],
+      "weight": "e3.2.0.weight_q",
+      "bias": "e3.2.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 96,
+        "IH": 8,
+        "IW": 10,
+        "OC": 96,
+        "OH": 8,
+        "OW": 10,
+        "KH": 3,
+        "KW": 3,
+        "SH": 1,
+        "SW": 1,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "e3.2.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "e3.2.0.output_shift_per_oc"
+      },
+      "dispatch_id": 7,
+      "hardware_target": "any",
+      "depends_on": [
+        6
+      ]
+    },
+    {
+      "name": "up",
+      "op": "upsample_nearest_s8",
+      "inputs": [
+        "e3_2_2"
+      ],
+      "outputs": [
+        "up"
+      ],
+      "shape": {
+        "N": 1,
+        "C": 96,
+        "IH": 8,
+        "IW": 10,
+        "scale": 2
+      },
+      "dispatch_id": 8,
+      "hardware_target": "any",
+      "depends_on": [
+        7
+      ]
+    },
+    {
+      "name": "cat",
+      "op": "cat2_c1_s8",
+      "inputs": [
+        "up",
+        "e2_1_2"
+      ],
+      "outputs": [
+        "cat"
+      ],
+      "shape": {
+        "N": 1,
+        "H": 16,
+        "W": 20,
+        "C_inputs": [
+          96,
+          48
+        ],
+        "C_total": 144
+      },
+      "quant": {
+        "scales_in": [
+          0.04692805658175251,
+          0.06582368264986774
+        ],
+        "scale_out": 0.06582368264986774,
+        "activation_min": -128,
+        "activation_max": 127
+      },
+      "dispatch_id": 9,
+      "hardware_target": "any",
+      "depends_on": [
+        4,
+        8
+      ]
+    },
+    {
+      "name": "d2.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "cat"
+      ],
+      "outputs": [
+        "d2_2"
+      ],
+      "weight": "d2.0.weight_q",
+      "bias": "d2.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 144,
+        "IH": 16,
+        "IW": 20,
+        "OC": 48,
+        "OH": 16,
+        "OW": 20,
+        "KH": 3,
+        "KW": 3,
+        "SH": 1,
+        "SW": 1,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "d2.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "d2.0.output_shift_per_oc"
+      },
+      "dispatch_id": 10,
+      "hardware_target": "any",
+      "depends_on": [
+        9
+      ]
+    },
+    {
+      "name": "up",
+      "op": "upsample_nearest_s8",
+      "inputs": [
+        "d2_2"
+      ],
+      "outputs": [
+        "up_1"
+      ],
+      "shape": {
+        "N": 1,
+        "C": 48,
+        "IH": 16,
+        "IW": 20,
+        "scale": 2
+      },
+      "dispatch_id": 11,
+      "hardware_target": "any",
+      "depends_on": [
+        10
+      ]
+    },
+    {
+      "name": "cat_1",
+      "op": "cat2_c1_s8",
+      "inputs": [
+        "up_1",
+        "e1_1_2"
+      ],
+      "outputs": [
+        "cat_1"
+      ],
+      "shape": {
+        "N": 1,
+        "H": 32,
+        "W": 40,
+        "C_inputs": [
+          48,
+          24
+        ],
+        "C_total": 72
+      },
+      "quant": {
+        "scales_in": [
+          0.05860300514641709,
+          0.06737329077532911
+        ],
+        "scale_out": 0.06737329077532911,
+        "activation_min": -128,
+        "activation_max": 127
+      },
+      "dispatch_id": 12,
+      "hardware_target": "any",
+      "depends_on": [
+        2,
+        11
+      ]
+    },
+    {
+      "name": "d1.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "cat_1"
+      ],
+      "outputs": [
+        "d1_2"
+      ],
+      "weight": "d1.0.weight_q",
+      "bias": "d1.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 72,
+        "IH": 32,
+        "IW": 40,
+        "OC": 24,
+        "OH": 32,
+        "OW": 40,
+        "KH": 3,
+        "KW": 3,
+        "SH": 1,
+        "SW": 1,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "d1.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "d1.0.output_shift_per_oc"
+      },
+      "dispatch_id": 13,
+      "hardware_target": "any",
+      "depends_on": [
+        12
+      ]
+    },
+    {
+      "name": "up",
+      "op": "upsample_nearest_s8",
+      "inputs": [
+        "d1_2"
+      ],
+      "outputs": [
+        "up_2"
+      ],
+      "shape": {
+        "N": 1,
+        "C": 24,
+        "IH": 32,
+        "IW": 40,
+        "scale": 2
+      },
+      "dispatch_id": 14,
+      "hardware_target": "any",
+      "depends_on": [
+        13
+      ]
+    },
+    {
+      "name": "cat_2",
+      "op": "cat2_c1_s8",
+      "inputs": [
+        "up_2",
+        "e0_2"
+      ],
+      "outputs": [
+        "cat_2"
+      ],
+      "shape": {
+        "N": 1,
+        "H": 64,
+        "W": 80,
+        "C_inputs": [
+          24,
+          12
+        ],
+        "C_total": 36
+      },
+      "quant": {
+        "scales_in": [
+          0.06847318514125554,
+          0.08587880021943821
+        ],
+        "scale_out": 0.08587880021943821,
+        "activation_min": -128,
+        "activation_max": 127
+      },
+      "dispatch_id": 15,
+      "hardware_target": "any",
+      "depends_on": [
+        0,
+        14
+      ]
+    },
+    {
+      "name": "d0.0",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "cat_2"
+      ],
+      "outputs": [
+        "d0_2"
+      ],
+      "weight": "d0.0.weight_q",
+      "bias": "d0.0.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 36,
+        "IH": 64,
+        "IW": 80,
+        "OC": 12,
+        "OH": 64,
+        "OW": 80,
+        "KH": 3,
+        "KW": 3,
+        "SH": 1,
+        "SW": 1,
+        "PH": 1,
+        "PW": 1
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": 0,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "d0.0.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "d0.0.output_shift_per_oc"
+      },
+      "dispatch_id": 16,
+      "hardware_target": "any",
+      "depends_on": [
+        15
+      ]
+    },
+    {
+      "name": "head_hm",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "d0_2"
+      ],
+      "outputs": [
+        "head_hm"
+      ],
+      "weight": "head_hm.weight_q",
+      "bias": "head_hm.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 12,
+        "IH": 64,
+        "IW": 80,
+        "OC": 4,
+        "OH": 64,
+        "OW": 80,
+        "KH": 1,
+        "KW": 1,
+        "SH": 1,
+        "SW": 1,
+        "PH": 0,
+        "PW": 0
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": -128,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "head_hm.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "head_hm.output_shift_per_oc"
+      },
+      "dispatch_id": 17,
+      "hardware_target": "any",
+      "depends_on": [
+        16
+      ]
+    },
+    {
+      "name": "head_paf",
+      "op": "conv2d_s8_pc",
+      "inputs": [
+        "d0_2"
+      ],
+      "outputs": [
+        "head_paf"
+      ],
+      "weight": "head_paf.weight_q",
+      "bias": "head_paf.bias_q",
+      "shape": {
+        "N": 1,
+        "IC": 12,
+        "IH": 64,
+        "IW": 80,
+        "OC": 8,
+        "OH": 64,
+        "OW": 80,
+        "KH": 1,
+        "KW": 1,
+        "SH": 1,
+        "SW": 1,
+        "PH": 0,
+        "PW": 0
+      },
+      "quant": {
+        "input_offset": 0,
+        "filter_offset": 0,
+        "output_offset": 0,
+        "activation_min": -128,
+        "activation_max": 127,
+        "output_multiplier_per_oc_key": "head_paf.output_multiplier_per_oc",
+        "output_shift_per_oc_key": "head_paf.output_shift_per_oc"
+      },
+      "dispatch_id": 18,
+      "hardware_target": "any",
+      "depends_on": [
+        16
+      ]
+    }
+  ],
+  "dispatches": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ]
+}
