@@ -1,0 +1,14 @@
+{
+  "job_id": 4122,
+  "user": "dima",
+  "priority": 5,
+  "project": "racing-int8",
+  "chipyard": "/scratch2/dima/chipyard-fsim",
+  "workload": "spike-timing-cal",
+  "bootbinary": "spike-timing-cal.elf",
+  "stage_from": "/scratch/dima/rose-infra/RoSE/experiments/racing_int8/fpga/elfs/fin_plan_img_pccs_rvv.elf",
+  "timeout": 5400,
+  "hw_config": "alveo_u250_firesim-dual-rocket-saturn-gemmini-fixed3-no-nic-l2-llc4mb-ddr3",
+  "hwdb_config_artifact": "/scratch/dima/modelblaster_rewrite/fpga/hwdb/alveo_u250_firesim-dual-rocket-saturn-gemmini-fixed3-no-nic-l2-llc4mb-ddr3",
+  "hwdb_config_artifact_sha256": "eec00651012250ec9fda816e9d8b9fa09f957100fad8f40c4390714330aae243"
+}

@@ -179,8 +179,8 @@ target, timer 1 MHz ASSUMED; `runworkload-full`, i.e. infrasetup before every ru
 | IR | host x86 | Spike scalar | Spike rvv | Spike gemmini | FireSim rvv | FireSim gemmini | FireSim scalar |
 |---|---|---|---|---|---|---|---|
 | detector c12_160_e50 pc_max | 0 | 0 | 0 | 0 | 0 (job 4114) | 0 (job 4115) | 0 (job 4116) |
-| **detector c12_160_e50 pc_max_cs (integer-only cat)** | 0 | 0 | 0 | 0 | CS_DET_RVV | CS_DET_GEM | |
-| **planner rl_img_s1 pc_cs (integer-only cat)** | 0 | 0 | 0 | 0 | CS_PL_RVV | CS_PL_GEM | |
+| **detector c12_160_e50 pc_max_cs (integer-only cat)** | 0 | 0 | 0 | 0 | 0 (job 4117) | 0 (job 4119) | |
+| **planner rl_img_s1 pc_cs (integer-only cat)** | 0 | 0 | 0 | 0 | **HANG** (jobs 4122, 4126: no output after the harness banner, killed at timeout) | 0 (job 4124) | |
 | detector c12_160_e50 pc_p9999 | 0 | | 0 | 0 | | | |
 | planner rl_img_s1 pc (tuple) | 0 | 0 | 0 | 0 | 0 (job 4111) | 0 (job 4112) | 0 (job 4113) |
 | planner rl_img_s1 pc_fp16out | 0 | 0 | 0 | 0 | | | |
@@ -197,8 +197,8 @@ FireSim cycles (one cold inference, batch 1):
 | network (MACs) | scalar | RVV | Gemmini | per-tensor (RESULTS_B, early weights): RVV / Gemmini |
 |---|---|---|---|---|
 | detector c12_160_e50 per-channel, float cat (97.5 M) | 2,480,547,100 | 123,799,119 | 35,061,837 | 62.1 M / 31.6 M (scalar 3.32 G) |
-| detector c12_160_e50 per-channel, integer cat (pc_max_cs) | | CSC_DET_RVV | CSC_DET_GEM | |
-| planner S image rl_img_s1 per-channel, integer cat (pc_cs) | | CSC_PL_RVV | CSC_PL_GEM | |
+| detector c12_160_e50 per-channel, integer cat (pc_max_cs) | | 125,568,534 | 35,309,608 | |
+| planner S image rl_img_s1 per-channel, integer cat (pc_cs) | | hang (see below) | 10,663,622 | |
 | planner S image, rl_img_s1 per-channel (29.8 M) | 734,999,315 | 35,536,302 | 10,735,208 | 16.7 M / 9.9 M (scalar 981 M) |
 
 Detector (pc_max) breakdown: RVV conv 98.8 %, upsample 0.8 %, cat 0.4 %; Gemmini conv 89.9 %, upsample 5.1 %, cat (LUT) 5.0 %.
@@ -208,3 +208,13 @@ Planner breakdown: RVV conv2d_s8_pc 98.2 %, linear 1.8 %; Gemmini conv 97.8 %, l
 (OC-vectorised, scalar multiplier). The per-channel conv only has `rvv_conv2d_s8_pc_direct`, which drains the int32 accumulators and
 requantises per OC in scalar code. A tiled per-channel variant (`vsmul_vv` / `vnclip_wv` with per-lane
 multiplier/shift vectors) would close most of the gap; not written here.
+
+**Open: FireSim RVV hang of the integer-cat image planner (`pc_cs`).** It hangs twice (jobs 4122 at 5400 s, 4126 at
+1200 s; normal runtime 6.5 min). The uartlog stops after `modelblaster harness: model=pc_cs ... PROFILE_ITER 0 WARMUP`, so
+no op finished timing and the hanging op is unknown. The same IR is 0 LSB on Spike rvv and passes on FireSim Gemmini
+(job 4124). The detector's integer-cat RVV build passes (job 4117), and the float-cat planner RVV build (`pc`, job 4111)
+passes. The two RVV builds differ only in the cat kernel (scalar byte-copy `catN_c1_s8_copy`, no vector instructions,
+checked in the disassembly, vs the float RVV cat) and in img_fc's requantise parameters (shifts 9-11 vs 7-10, same
+kernel branch). All three Saturn scanners are clean. Next step: an RVV build with per-op progress prints (or the
+scalar/rvv split of the planner ops) to find the stalling op. Until then the deployable planner on the RVV target
+has no FireSim cycle count. Expected ~35.5 M cycles, since the cat is 17 k cycles of 35.5 M in `pc`.

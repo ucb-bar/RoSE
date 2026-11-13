@@ -8,3 +8,5 @@
 [fpga_submit] 15:48:04 job 4122: QUEUED/PENDING
 [fpga_submit] 15:48:34 job 4122: RUNNING/INFRASETUP
 [fpga_submit] 15:50:34 job 4122: RUNNING/RUNNING
+[fpga_submit] 17:20:34 job 4122: TIMEOUT/TIMEOUT
+[fpga_submit] fin_plan_img_pccs_rvv: job 4122 TIMEOUT rc=-15; uartlog -> /scratch/dima/rose-infra/RoSE/experiments/racing_int8/fpga/runs/fin_plan_img_pccs_rvv/uartlog
