@@ -218,3 +218,43 @@ checked in the disassembly, vs the float RVV cat) and in img_fc's requantise par
 kernel branch). All three Saturn scanners are clean. Next step: an RVV build with per-op progress prints (or the
 scalar/rvv split of the planner ops) to find the stalling op. Until then the deployable planner on the RVV target
 has no FireSim cycle count. Expected ~35.5 M cycles, since the cat is 17 k cycles of 35.5 M in `pc`.
+
+## Detector v2 (gates_v2, real 87 deg barrel-distorted lens) in ModelBlaster numerics
+
+Model: `gatenet_c12_160_e50_v2` (Job B; trained on gates_v2 train incl. the rollout family; copy of best.pt in
+`/scratch2/dima/riskybird_int8_final/det/c12e50v2/`). Test = gates_v2 test (15,895 frames, 15,064 detectable gates;
+flight 6,647, general 5,477, rollout 2,940), threshold re-tuned per arm on gates_v2 val (11,717 frames), PnP with the
+lens distortion (`rec["dist"]`). Calibration: 32 random gates_v2 TRAIN frames. CIs: cluster bootstrap over test shards.
+
+| arm | thr (val) | recall | precision | F1 | ΔF1 vs fp32 [95 % CI] | flight ΔF1 | general ΔF1 | rollout ΔF1 | corner shift med / p90 (px) | PnP Δpos med (mm) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| fp32 | 0.375 | 0.660 | 0.874 | 0.752 | | (F1 0.808) | (0.588) | (0.886) | | |
+| pt_max | 0.375 | 0.656 | 0.835 | 0.735 | -0.017 [-0.021, -0.014] | -0.019 | -0.013 | -0.024 | 0.13 / 0.38 | 9.6 |
+| pc_max | 0.375 | 0.655 | 0.839 | 0.736 | -0.017 [-0.020, -0.014] | -0.018 | -0.012 | -0.025 | 0.11 / 0.28 | 7.8 |
+| **pc_max_cs** (deployable, integer-only) | 0.375 | 0.654 | 0.839 | 0.735 | **-0.018 [-0.021, -0.015]** | -0.018 [-0.021, -0.016] | -0.014 [-0.019, -0.010] | **-0.025 [-0.028, -0.021]** | 0.10 / 0.27 | 7.4 |
+
+pc_max - pt_max +0.001 [-0.002, +0.003]; pc_max_cs - pc_max -0.001 [-0.002, +0.001]. The int8 loss is precision
+(-0.035 overall, -0.045 on the rollout family) at unchanged recall: int8 lifts heatmap peaks above the threshold. The
+deployable IR `ir/det_final_c12e50v2/pc_max_cs` is 0 LSB on host / Spike rvv / Spike gemmini (same architecture as v1,
+so the v1 FireSim cycles apply). The rollout slice crosses the ~0.02 QAT trigger, so a per-channel QAT was run
+(below).
+
+### Per-channel QAT of the v2 detector (`scripts/qat_pc.py`)
+
+4 epochs (lr 2e-4 cosine, 23 s/epoch on the TITAN RTX) fine-tuning the v2 model in the deployed scheme: BN folded,
+per-channel STE weights, STE activations, the 3 U-Net cat groups sharing one scale, ranges frozen in the last epoch.
+The model then went back through ModelBlaster's extract (pc_max_cs, recalibrated, 32 v2 train frames;
+`ir/det_final_c12e50v2qat/pc_max_cs`, float module `/scratch2/dima/riskybird_int8_final/det/qat_pc_v2/qat_float.pt`).
+
+| | thr | F1 all | flight | general | rollout | ΔF1 vs original v2 fp32 [CI] | rollout ΔF1 |
+|---|---|---|---|---|---|---|---|
+| original v2 fp32 | 0.375 | 0.752 | 0.808 | 0.588 | 0.886 | | |
+| PTQ pc_max_cs | 0.375 | 0.735 | 0.789 | 0.574 | 0.861 | -0.018 [-0.021, -0.015] | -0.025 [-0.028, -0.021] |
+| QAT float | 0.35 | 0.758 | 0.816 | 0.596 | 0.887 | | |
+| **QAT + pc_max_cs int8** | 0.375 | **0.741** | 0.797 | 0.581 | 0.866 | **-0.012 [-0.017, -0.007]** | -0.021 [-0.027, -0.016] |
+
+QAT recovers ~0.006 F1 overall (half of it on flight frames). Against its own float model, the int8 gap stays
+-0.018 [-0.021, -0.015]. The gain comes from the fine-tuned weights tolerating int8, not from closing the precision
+shift. That shift (int8 lifts heatmap peaks above threshold: precision -0.035 to -0.045) persists. Next options:
+longer QAT, or a heatmap-head bias/threshold calibration on val for the int8 model. **Recommended detector to deploy:
+QAT + pc_max_cs** (integer-only, 0 LSB-checkable through the same IR path).

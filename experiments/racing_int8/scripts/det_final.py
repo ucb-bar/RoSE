@@ -64,7 +64,12 @@ def batch_x(cache, geo, i0, i1):
 
 def load_model(tag):
     from model import load_checkpoint
-    return load_checkpoint(cfg_of(tag).get("ckpt", CKPTS.get(tag)), "cpu")
+    import torch
+    m = cfg_of(tag)
+    model, geo, cfg = load_checkpoint(m.get("ckpt", CKPTS.get(tag)), "cpu")
+    if m.get("model_obj"):       # e.g. qat_pc.py's fine-tuned BN-folded float module (same tuple forward)
+        model = torch.load(m["model_obj"], map_location="cpu", weights_only=False)["model_obj"].eval()
+    return model, geo, cfg
 
 
 def calib(tag, geo, n):
@@ -311,15 +316,16 @@ def cmd_score(a):
               f"{time.time() - t0:.0f}s", flush=True)
         json.dump(res, open(rf, "w"), indent=1)
     # paired deltas vs fp32 at (a) each arm's own tuned threshold vs fp32's tuned, (b) both at 0.3
-    if "fp32" in frames_test:
-        tf = res["fp32"]["thr_val_best"]
+    R = a.ref
+    if R in frames_test:
+        tf = res[R]["thr_val_best"]
         for arm in arms:
-            if arm == "fp32":
+            if arm == R:
                 continue
             ta = res[arm]["thr_val_best"]
             pr = {}
-            for nm, (A, B) in {"tuned": (frames_test["fp32"][tf], frames_test[arm][ta]),
-                               "thr0.3": (frames_test["fp32"][0.3], frames_test[arm][0.3])}.items():
+            for nm, (A, B) in {"tuned": (frames_test[R][tf], frames_test[arm][ta]),
+                               "thr0.3": (frames_test[R][0.3], frames_test[arm][0.3])}.items():
                 CA, CB = counts(A), counts(B)
                 pr[nm] = dict(all=paired_ci(CA, CB, grp_test))
                 for f in sorted(set(fam_test)):
@@ -391,14 +397,17 @@ if __name__ == "__main__":
     ap.add_argument("--procs", type=int, default=24)
     ap.add_argument("--fixed-thr", default="")
     ap.add_argument("--suffix", default="")
+    ap.add_argument("--ref", default="fp32", help="paired reference arm for score")
     ap.add_argument("--ckpt", default="")
     ap.add_argument("--index", default="")
+    ap.add_argument("--model-obj", default="")
     ap.add_argument("--in-w", type=int, default=160)
     ap.add_argument("--in-h", type=int, default=128)
     a = ap.parse_args()
     if a.cmd == "meta":      # register a tag: checkpoint + index (e.g. the v2 model)
         os.makedirs(f"{OUT}/{a.tag}", exist_ok=True)
-        json.dump(dict(ckpt=a.ckpt, index=a.index, in_w=a.in_w, in_h=a.in_h), open(f"{OUT}/{a.tag}/meta.json", "w"), indent=1)
+        json.dump(dict(ckpt=a.ckpt, index=a.index, in_w=a.in_w, in_h=a.in_h, model_obj=a.model_obj),
+                  open(f"{OUT}/{a.tag}/meta.json", "w"), indent=1)
     else:
         os.makedirs(f"{OUT}/{a.tag}", exist_ok=True)
         dict(outputs=cmd_outputs, hostfq=cmd_hostfq, score=cmd_score, agree=cmd_agree)[a.cmd](a)

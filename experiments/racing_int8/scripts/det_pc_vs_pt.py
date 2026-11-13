@@ -8,7 +8,9 @@ tag = sys.argv[1] if len(sys.argv) > 1 else "c12e50"
 res = json.load(open(f"{D.EXP}/results/det_final_{tag}.json"))
 test = D.load_recs(tag, "test"); grp = np.array([r["job"] for r in test])
 out = {}
-for A, B in (("pt_max", "pc_max"), ("pt_p9999", "pc_p9999"), ("pc_max", "pc_p9999")):
+for A, B in (("pt_max", "pc_max"), ("pt_p9999", "pc_p9999"), ("pc_max", "pc_p9999"), ("pc_max", "pc_max_cs")):
+    if A not in res or B not in res:
+        continue
     ta, tb = res[A]["thr_val_best"], res[B]["thr_val_best"]
     FA = D.score_split(tag, A, "test", sorted({ta, 0.35}), procs=20)
     FB = D.score_split(tag, B, "test", sorted({tb, 0.35}), procs=20)
