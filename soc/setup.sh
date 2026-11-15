@@ -31,6 +31,11 @@ sources=(
     "${SCALA_DIR}/RoSEGeneratorConfig.scala"
     "${SCALA_DIR}/RoSEDMA.scala" 
     "${SCALA_DIR}/Dataflow.scala"
+    #CoSMo (2025 artifact) configs + stereoacc generator (ported to chipyard 1.14)
+    "${SCALA_DIR}/CoSMoConfigs.scala"
+    "${SCALA_DIR}/CoSMoFireSimConfigs.scala"
+    "${SCALA_DIR}/stereoacc/core"
+    "${SCALA_DIR}/stereoacc/rocc"
     #tacit trace bridge scala files (ported from riscv-tacit/chipyard@fix-issue-unit)
     "${SCALA_DIR}/TraceRawByte.scala"
     "${SCALA_DIR}/TacitBridge.scala"
@@ -79,6 +84,12 @@ destinations=(
     "${CHIPYARD_DIR}/generators/rose/src/main/scala/RoSEGeneratorConfig.scala" #****
     "${CHIPYARD_DIR}/generators/rose/src/main/scala/RoSEDMA.scala" #****
     "${CHIPYARD_DIR}/generators/rose/src/main/scala/Dataflow.scala" #****
+    #CoSMo destinations: dataflow core must be pure Chisel and visible to GoldenGate
+    #(bridgeinterfaces is copied into MIDAS); the RoCC wrapper needs rocket-chip (rose project)
+    "${CHIPYARD_DIR}/generators/chipyard/src/main/scala/config/CoSMoConfigs.scala"
+    "${CHIPYARD_DIR}/generators/firechip/chip/src/main/scala/CoSMoFireSimConfigs.scala"
+    "${CHIPYARD_DIR}/generators/firechip/bridgeinterfaces/src/main/scala/stereoacc"
+    "${CHIPYARD_DIR}/generators/rose/src/main/scala/stereoacc"
     #tacit trace bridge scala destinations
     "${CHIPYARD_DIR}/generators/firechip/bridgeinterfaces/src/main/scala/TraceRawByte.scala"
     "${CHIPYARD_DIR}/generators/firechip/bridgestubs/src/main/scala/tacit/TacitBridge.scala"
