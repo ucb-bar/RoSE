@@ -327,7 +327,19 @@ public:
 			/* mtime advances 1 per INSNS_PER_RTC_TICK cycles; convert the cycle
 			 * budget to a global mtime delta (multicore-safe). */
 			uint64_t dmt = budget ? (budget / INSNS_PER_RTC_TICK) : 1;
-			budget_target = mtime_now() + dmt;
+			/* Anchor each grant to the previous grant's end target, not to the current mtime:
+			 * step(INTERLEAVE) overshoots the target by up to a quantum, and with a timing model
+			 * (cycles per quantum vary) re-anchoring made SoC time run ahead of the world by the
+			 * mean overshoot every grant (+5 % at 50 k-cycle grants). Plain Spike is unaffected
+			 * (a quantum is a whole number of mtime ticks). */
+			/* Default on; ROSE_GRANT_ANCHORED=0 restores the old re-anchoring (for comparing with
+			 * earlier runs). */
+			static const bool anchored = !(getenv("ROSE_GRANT_ANCHORED") &&
+						       getenv("ROSE_GRANT_ANCHORED")[0] == '0');
+			if (anchored && budget_target != 0)
+				budget_target = budget_target + dmt;
+			else
+				budget_target = mtime_now() + dmt;
 			step_start_mt = mtime_now();
 			RDBG("step start: budget=%u mtime=%llu -> target=%llu\n",
 			     budget, (unsigned long long)step_start_mt,
