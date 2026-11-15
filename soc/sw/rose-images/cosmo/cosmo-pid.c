@@ -10,6 +10,7 @@
 #include <stdint.h>
 #include <riscv-pk/encoding.h>
 #include <stdlib.h>
+#include <string.h>
 #include "rose_port.h"
 #include "rose_packet.h"
 
@@ -39,8 +40,9 @@ static void read_obs(float *obs) {
   tx(CS_OBSERVATION); tx(0);
   uint32_t c = rx();                // cmd
   uint32_t n = rx();                // num_bytes
-  uint32_t *w = (uint32_t *)obs;
+  uint32_t w[4] = {0, 0, 0, 0};
   for (uint32_t i = 0; i < n / 4; i++) { uint32_t v = rx(); if (i < 4) w[i] = v; }
+  memcpy(obs, w, sizeof(w));   // not a uint32_t* store into float[]: -O2 strict aliasing dropped it
 #ifdef DEBUG_RAW
   static int dbg = 0;
   if (dbg++ < 3) printf("raw cmd=%x n=%u w=%x %x %x %x\n", c, n, w[0], w[1], w[2], w[3]);

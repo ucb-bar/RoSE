@@ -192,7 +192,7 @@ void * queue_func(void * arg){
             while(sim->tcp_txdata.size() == 0)
             {
                 usleep(i);
-                i = i * 2;
+                i = (i < 64) ? i * 2 : 64;  // capped backoff (was unbounded doubling: waits grew to seconds)
             }
             m.lock();
             num_bytes = sim->tcp_txdata.front();
@@ -203,7 +203,7 @@ void * queue_func(void * arg){
             while(sim->tcp_txdata.size() < num_bytes / 4)
             {
                 usleep(i);
-                i = i * 2;
+                i = (i < 64) ? i * 2 : 64;  // capped backoff (was unbounded doubling: waits grew to seconds)
             }
             for(int i = 0; i < num_bytes/4; i++){
                 buf[i] = sim->tcp_txdata.front();
@@ -335,7 +335,7 @@ void rosebridge_t::process_tcp_packet()
         while(this->tcp_sync_rxdata.size() == 0)
         {
             usleep(i);
-            i = i * 2;
+            i = (i < 64) ? i * 2 : 64;  // capped backoff (was unbounded doubling: waits grew to seconds)
         }
         m.lock();
         num_bytes = this->tcp_sync_rxdata.front();
@@ -347,7 +347,7 @@ void rosebridge_t::process_tcp_packet()
         while(this->tcp_sync_rxdata.size() < num_bytes/4)
         {
             usleep(i);
-            i = i * 2;
+            i = (i < 64) ? i * 2 : 64;  // capped backoff (was unbounded doubling: waits grew to seconds)
         }
         m.lock();
         for(int i = 0; i < num_bytes/4; i++){
