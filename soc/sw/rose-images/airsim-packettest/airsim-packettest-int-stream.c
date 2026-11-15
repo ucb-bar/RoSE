@@ -82,7 +82,9 @@ void external_interrupt_handler(void) {
       // Clear the interrupt (specific to your hardware)
       // Example: write to a register in your interrupt controller
       // *(volatile uint32_t *)YOUR_INTERRUPT_CONTROLLER_ADDRESS = 1 << 11;
-  reg_write32(0x2024, 1 << 1);
+  // clear whichever DMA pending bits are set (w1c). The artifact cleared only bit 1
+  // (DMA1) while streaming to channel 0 (DMA0), which left DMA0 pending and re-trapped.
+  reg_write32(0x2024, device_pending);
   PLIC_completeIRQ(hart_id, irq_id);
   HAL_CORE_clearIRQ(11);
 
@@ -259,9 +261,9 @@ int main(void) {
   // for (i = 0; i < NUM_ITERS; i++) {
   //   printf("cycle_start[%d], %" PRIu64 " cycles\n", i, cycles_measured_start[i]);
   // }
-  // for (i = 0; i < NUM_ITERS; i++) {
-  //   printf("cycle_end[%d], %" PRIu64 " cycles\n", i, cycles_measured_end[i]);
-  // }
+  for (i = 0; i < NUM_ITERS; i++) {
+    printf("cycle_end[%d], %" PRIu64 " cycles\n", i, cycles_measured_end[i]);
+  }
   exit(0);
 }
 
