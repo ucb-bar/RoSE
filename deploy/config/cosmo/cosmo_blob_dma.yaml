@@ -1,0 +1,56 @@
+# CoSMo 9408-byte image (56x168 rows) over DMA0 (paper 5.3 bandwidth sweep).
+# firesim_step=10000 cycles at 1 GHz (set via ROSE_FIRESIM_STEP/FREQ); gym_timestep = one firesim step.
+packets:
+- name: camera_stereo
+  id: 16
+  type: reqrsp
+  latency: 0
+  channel: 0
+  indices:
+  - camera_lr
+- name: camera_left
+  id: 17
+  type: reqrsp
+  latency: 0
+  channel: 0
+  indices:
+  - blob
+- name: camera_right
+  id: 18
+  type: reqrsp
+  latency: 0
+  channel: 0
+  indices:
+  - camera_r
+- name: camera_left_stream
+  id: 33
+  type: stream
+  latency: 0
+  channel: 0
+  indices:
+  - camera_l
+- name: dummy_stream
+  id: 49
+  type: stream
+  latency: 0
+  channel: 0
+  indices:
+  - dummy
+- name: lat_test
+  id: 65
+  type: stream
+  latency: 0
+  channel: 2
+  indices:
+  - lat_test
+- name: camera_loopback
+  id: 1
+  type: loopback
+channel_bandwidth:
+- - 0
+  - 0
+  - 0
+gym_timestep: 1.0e-05
+gym_kwargs: {}
+n_gym_agents: 1
+n_fsim_nodes: 1

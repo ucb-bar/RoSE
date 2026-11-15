@@ -61,6 +61,8 @@ def default_action_for_space(space):
 
 # useful for building the packet header
 class DummySynchronizer:
+    latency_sweep_cmd = None   # CoSMo latency sweep, off unless configured
+    latency_sweep_step = 0.05
     def __init__(self):
         pass
 
@@ -132,6 +134,18 @@ class DummySynchronizer:
             self.packet_bindings[hex_id] = packet  # bind the id to the packet configuration
         
         self.channel_bandwidth = gym_sim_config['channel_bandwidth']
+        # CoSMo latency-injection accuracy sweep (paper Sec. "Evaluating Latency Injection
+        # Accuracy"). The artifact hard-coded this for stream cmd 0x41 ("REVERT ME" commit
+        # 03d7e9d); later configs reuse 0x41 for ToF sensors, so it is now opt-in:
+        #   yaml:  latency_sweep: {cmd: 0x41, step: 0.05}
+        #   env:   ROSE_LAT_SWEEP_CMD=0x41 [ROSE_LAT_SWEEP_STEP=0.05]
+        # Each streaming tick of `cmd` adds `step` firesim-steps of injected latency.
+        sweep = gym_sim_config.get('latency_sweep') or {}
+        if os.environ.get('ROSE_LAT_SWEEP_CMD'):
+            sweep = {'cmd': int(os.environ['ROSE_LAT_SWEEP_CMD'], 0),
+                     'step': float(os.environ.get('ROSE_LAT_SWEEP_STEP', '0.05'))}
+        self.latency_sweep_cmd = sweep.get('cmd')
+        self.latency_sweep_step = float(sweep.get('step', 0.05))
         self.n_fsim_nodes = gym_sim_config['n_fsim_nodes']
     
     def genRoSECPacketHeader(self):
@@ -620,10 +634,10 @@ class Synchronizer(DummySynchronizer):
             if self.count % interval == 0:
                 packet_config = self.packet_bindings.get(cmd)
                 self.retrieve_obs_push_packet(cmd, target_thread, packet_config)
-            # TODO: REMOVE THIS for the latency sweeping test
-            if cmd == 0x41:
-                curr_latency = Packet.cmd_latency_dict.get(cmd, 0) 
-                new_latency = curr_latency + 0.05
+            # Opt-in latency sweep (see load_gym_sim_config / latency_sweep).
+            if self.latency_sweep_cmd is not None and cmd == self.latency_sweep_cmd:
+                curr_latency = Packet.cmd_latency_dict.get(cmd, 0)
+                new_latency = curr_latency + self.latency_sweep_step
                 Packet.cmd_latency_dict[cmd] = new_latency
                 print(f"Updated latency for cmd: {cmd} to {new_latency}")
 

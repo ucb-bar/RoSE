@@ -7,18 +7,31 @@ import numpy as np
 class MiddleBuryEnv(gym.Env):
     metadata = {"render_modes": ["rgb_array"]}
 
-    def __init__(self, *args, **kwargs):
-        self.image_dim = 256
+    def __init__(self, *args, image_dim=256, blob_shape=(56, 168), **kwargs):
+        # image_dim: side of the square grey camera images (artifact: 256; the cache-warmup
+        # study also uses 128). blob_shape: an extra fixed payload ("blob"), default
+        # 56x168 = 9408 bytes, the image size used in the paper's interface bandwidth sweep.
+        self.image_dim = int(image_dim)
+        self.blob_shape = tuple(int(x) for x in blob_shape)
+        self._cached_obs = None
         self.observation_space = spaces.Dict({
             "camera_lr": spaces.Box(low=0, high=255, shape=(self.image_dim, self.image_dim*2), dtype=np.uint8),
             "camera_l": spaces.Box(low=0, high=255, shape=(self.image_dim, self.image_dim), dtype=np.uint8),
             "camera_r": spaces.Box(low=0, high=255, shape=(self.image_dim, self.image_dim), dtype=np.uint8),
             "dummy": spaces.Box(low=0, high=255, shape=(4,), dtype=np.uint8),
-            "lat_test": spaces.Box(low=0, high=255, shape=(1,), dtype=np.uint8)
+            "lat_test": spaces.Box(low=0, high=255, shape=(1,), dtype=np.uint8),
+            "blob": spaces.Box(low=0, high=255, shape=self.blob_shape, dtype=np.uint8),
         })
         self.action_space = spaces.Discrete(1)
 
     def calc_observation(self):
+        # The observation is static (fixed stereo pair); build it once instead of
+        # re-reading and resizing both PNGs on every env step.
+        if self._cached_obs is None:
+            self._cached_obs = self._build_observation()
+        return self._cached_obs
+
+    def _build_observation(self):
         # read image
         left_png = cv2.imread("envs/middlebury/left.png")
         right_png = cv2.imread("envs/middlebury/right.png")
@@ -48,7 +61,8 @@ class MiddleBuryEnv(gym.Env):
             "camera_lr": camera_lr_observation,
             "camera_r": camera_right_observation,
             "dummy": dummy,
-            "lat_test": lat_test
+            "lat_test": lat_test,
+            "blob": (np.arange(int(np.prod(self.blob_shape))) % 251).astype(np.uint8).reshape(self.blob_shape),
         }
 
         return observation

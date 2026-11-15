@@ -21,7 +21,9 @@ uint8_t origin_left_buf[ORIGIN_IMG_SIZE];
 void configure_counter() {
   printf("Configuring counter...\n");
   reg_write32(ROSE_DMA_CONFIG_COUNTER_ADDR_0, ORIGIN_IMG_SIZE);
+  #ifdef ROSE_DMA_CONFIG_COUNTER_ADDR_1
   reg_write32(ROSE_DMA_CONFIG_COUNTER_ADDR_1, ORIGIN_IMG_SIZE);
+  #endif
 }
 
 void send_img_req_left() {
