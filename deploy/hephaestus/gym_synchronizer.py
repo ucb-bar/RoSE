@@ -285,6 +285,9 @@ class Synchronizer(DummySynchronizer):
         # dumps every thread's Python stack (which pins the exact stuck line). Diagnostic
         # only: it never touches control flow, so normal runs are unaffected.
         self._start_stall_watchdog()
+        p_log = os.environ.get('ROSE_STATE_LOG')
+        self._state_log = open(p_log, 'w', buffering=1) if p_log else None
+        self._env_steps = 0
 
         # Initialize the logger
         log_dir = f'{os.path.dirname(os.path.abspath(__file__))}/logs'
@@ -326,8 +329,16 @@ class Synchronizer(DummySynchronizer):
             for _ in range(self.gym_step_per_firesim_step):
                 # Ensure that if the action is not latched, only use it once
                 # before resetting to the default action
+                applied = self.action
                 self.obs, self.rew, self.done, _, _ =  self.env.step(self.action)
                 self.action = self.default_action
+                # ROSE_STATE_LOG=<path>: light per-env-step CSV (time, obs..., applied action...),
+                # since the GymLogger CSV/video logging is disabled on this branch.
+                if self._state_log is not None:
+                    o = np.asarray(self.obs if not isinstance(self.obs, dict) else [], dtype=float).ravel()
+                    a_ = np.asarray(applied, dtype=float).ravel()
+                    self._env_steps += 1
+                    self._state_log.write(f"{self._env_steps * self.gym_timestep:.6f}," + ",".join(f"{x:.6g}" for x in o) + "," + ",".join(f"{x:.6g}" for x in a_) + "\n")
 
             # Log observation and action at this timestep
             # self.logger.log_data(self.obs, self.action)
