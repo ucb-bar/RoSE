@@ -450,10 +450,14 @@ class Synchronizer(DummySynchronizer):
                 self._bridge_disconnected_shutdown(target_thread)
 
     def retrieve_obs_push_packet(self, cmd, target_thread, packet_config):
+        obs_data = self.obs
+        if isinstance(obs_data, tuple):   # env.reset() result (obs, info) before the first step
+            obs_data = obs_data[0]
         if packet_config['indices'] is not None:
-            obs_data = self.obs
             for idx in packet_config['indices']:
                 obs_data = obs_data[idx]
+        # (indices: null => serve the whole flat observation, e.g. the MuJoCo cart-pole;
+        #  the artifact left obs_data unbound here and crashed.)
         # CHUNKED camera (0x11 over reqrsp): a single 1350-word reqrsp read stalls the guest on
         # FPGA (large-read/HW-timing), but small per-row reads (like the 64-word ToF) work. Serve
         # the flat 5400-int8 cam_front as 2-D rows so it goes out as many small packets that the

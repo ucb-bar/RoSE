@@ -1,0 +1,21 @@
+# CoSMo PID cart-pole (paper 7.1): observation 0x16 on reqrsp0 (channel 1), force 0x20 latched.
+# Set the injected link latency (seconds) on the observation packet via mk_pid_yaml / latency.
+packets:
+- name: observation
+  id: 0x16
+  type: reqrsp
+  latency: 0
+  channel: 1
+  indices: null
+- name: action
+  id: 0x20
+  type: action_latch
+  indices: null
+defaults:
+  action: [0]
+channel_bandwidth: [[0, 0, 0]]
+gym_timestep: 0.001
+gym_kwargs:
+  mujoco_timestep: 0.0005
+n_gym_agents: 1
+n_fsim_nodes: 1
