@@ -1,0 +1,13 @@
+{
+ "tag": "tr14_gemmini",
+ "backend": "u250",
+ "job_id": 4232,
+ "state": "DONE",
+ "exit_code": 0,
+ "elf": "/scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_gemmini.elf",
+ "elf_md5": "3600c572f91d69e42558edcc25d1e5df",
+ "hw_config": "alveo_u250_firesim-dual-rocket-saturn-gemmini-fixed3-no-nic-l2-llc4mb-ddr3",
+ "submitted": "2026-11-15T01:39:26",
+ "wall_s": 270,
+ "uartlog_src": "/scratch/firesim_queue/jobs/4232/simulation/sim_slot_0/uartlog"
+}

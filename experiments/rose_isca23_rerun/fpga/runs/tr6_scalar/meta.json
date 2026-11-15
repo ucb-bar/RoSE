@@ -1,0 +1,13 @@
+{
+ "tag": "tr6_scalar",
+ "backend": "u250",
+ "job_id": 4249,
+ "state": "DONE",
+ "exit_code": 0,
+ "elf": "/scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_scalar.elf",
+ "elf_md5": "70cd83dc11dc7c9515c6f27829d7aaf2",
+ "hw_config": "alveo_u250_firesim-dual-rocket-saturn-gemmini-fixed3-no-nic-l2-llc4mb-ddr3",
+ "submitted": "2026-11-15T04:02:36",
+ "wall_s": 300,
+ "uartlog_src": "/scratch/firesim_queue/jobs/4249/simulation/sim_slot_0/uartlog"
+}

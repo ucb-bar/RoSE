@@ -1,0 +1,42 @@
+=== 2026-11-15T01:39:25-08:00 /scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_gemmini.elf sha256=e33e8a3032ee280b
+--- scan_shift.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_gemmini.elf: e64_imm_ge16=0 unknown_sew=0 fns=[]
+--- scan_mask.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_gemmini.elf: vec_insns=0 A=0 B=0 C=0 v0_safe=0 unknown_sew=0 top_fn=[]
+--- scan_elf.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_gemmini.elf: iterative_vmem=0 nonidempotent_followers=0 idempotent_followers=0
+=== 2026-11-15T02:03:28-08:00 /scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_rvv.elf sha256=af64f2cc36b6bc52
+--- scan_shift.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_rvv.elf: e64_imm_ge16=0 unknown_sew=0 fns=[]
+--- scan_mask.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_rvv.elf: vec_insns=444 A=0 B=0 C=0 v0_safe=1 unknown_sew=0 top_fn=[]
+--- scan_elf.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_rvv.elf: iterative_vmem=16 nonidempotent_followers=0 idempotent_followers=0
+=== 2026-11-15T02:22:31-08:00 /scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_scalar.elf sha256=280d378af7d9764c
+--- scan_shift.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_scalar.elf: e64_imm_ge16=0 unknown_sew=0 fns=[]
+--- scan_mask.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_scalar.elf: vec_insns=0 A=0 B=0 C=0 v0_safe=0 unknown_sew=0 top_fn=[]
+--- scan_elf.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr14_scalar.elf: iterative_vmem=0 nonidempotent_followers=0 idempotent_followers=0
+=== 2026-11-15T02:47:33-08:00 /scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_gemmini.elf sha256=f6bbf4f0bb70df3e
+--- scan_shift.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_gemmini.elf: e64_imm_ge16=0 unknown_sew=0 fns=[]
+--- scan_mask.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_gemmini.elf: vec_insns=0 A=0 B=0 C=0 v0_safe=0 unknown_sew=0 top_fn=[]
+--- scan_elf.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_gemmini.elf: iterative_vmem=0 nonidempotent_followers=0 idempotent_followers=0
+=== 2026-11-15T03:24:36-08:00 /scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_rvv.elf sha256=2d00e63f19edec64
+--- scan_shift.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_rvv.elf: e64_imm_ge16=0 unknown_sew=0 fns=[]
+--- scan_mask.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_rvv.elf: vec_insns=444 A=0 B=0 C=0 v0_safe=1 unknown_sew=0 top_fn=[]
+--- scan_elf.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_rvv.elf: iterative_vmem=16 nonidempotent_followers=0 idempotent_followers=0
+=== 2026-11-15T04:02:36-08:00 /scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_scalar.elf sha256=edec766c858e751d
+--- scan_shift.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_scalar.elf: e64_imm_ge16=0 unknown_sew=0 fns=[]
+--- scan_mask.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_scalar.elf: vec_insns=0 A=0 B=0 C=0 v0_safe=0 unknown_sew=0 top_fn=[]
+--- scan_elf.py
+/scratch2/dima/rose_eval_rerun/fpga/elfs/tr6_scalar.elf: iterative_vmem=0 nonidempotent_followers=0 idempotent_followers=0

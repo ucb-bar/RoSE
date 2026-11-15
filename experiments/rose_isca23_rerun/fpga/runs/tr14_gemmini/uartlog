@@ -1,0 +1,83 @@
+Script started on 2026-11-15 01:41:50-08:00 [COMMAND="stty intr ^] &&  ./FireSim-xilinx_alveo_u250 +permissive   +macaddr0=00:12:6D:00:00:02 +niclog0=niclog0  +trace-select=1 +trace-start=0 +trace-end=-1 +trace-output-format=0 +dwarf-file-name=spike-timing-cal0-spike-timing-cal.elf-dwarf +autocounter-readrate=0 +autocounter-filename-base=AUTOCOUNTERFILE  +print-start=0 +print-end=-1 +linklatency0=6405 +netbw0=200 +shmemportname0=default  +domain=0x0000 +bus=0x42 +device=0x00 +function=0x0 +bar=0x0 +pci-vendor=0x10ee +pci-device=0x903f +permissive-off +prog0=spike-timing-cal0-spike-timing-cal.elf   && stty intr ^c" TERM="screen" TTY="/dev/pts/9" COLUMNS="80" LINES="24"]
++domain found: 0x0000
++bus found: 0x42
++device found: 0x00
++function found: 0x0
++bar found: 0x0
+Using: 0000:42:00.0, BAR ID: 0, PCI Vendor ID: 0x10ee, PCI Device ID: 0x903f
+Opening /sys/bus/pci/devices/0000:42:00.0/vendor
+Opening /sys/bus/pci/devices/0000:42:00.0/device
+examining xdma/.
+examining xdma/..
+examining xdma/xdma0_h2c_0
+Using xdma write queue: /dev/xdma0_h2c_0
+Using xdma read queue: /dev/xdma0_c2h_0
+widget_registry_t::add_widget(StreamEngine)
+cpu2fpga: 0, fpga2cpu: 2
+UART0 is here (stdin/stdout).
+TraceRV 0: Tracing disabled, since +tracefile was not provided.
+TraceRV 1: Tracing disabled, since +tracefile was not provided.
+command line for program 0. argc=24:
++permissive +macaddr0=00:12:6D:00:00:02 +niclog0=niclog0 +trace-select=1 +trace-start=0 +trace-end=-1 +trace-output-format=0 +dwarf-file-name=spike-timing-cal0-spike-timing-cal.elf-dwarf +autocounter-readrate=0 +autocounter-filename-base=AUTOCOUNTERFILE +print-start=0 +print-end=-1 +linklatency0=6405 +netbw0=200 +shmemportname0=default +domain=0x0000 +bus=0x42 +device=0x00 +function=0x0 +bar=0x0 +pci-vendor=0x10ee +pci-device=0x903f +permissive-off spike-timing-cal0-spike-timing-cal.elf 
+FireSim fingerprint: 0x46697265
+TracerV: Trigger enabled from 0 to 18446744073709551615 cycles
+TracerV: Trigger enabled from 0 to 18446744073709551615 cycles
+Commencing simulation.
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+tsibridge_t::tick skipping tick
+*** Booting Zephyr OS build db3545c197cc ***
+modelblaster harness: model=trail14 in=9408 out=6
+=== MODELBLASTER_PROFILE_ITER === 0 WARMUP
+=== MODELBLASTER_VERIFY === max_abs_err=0 max_rel_err=0 n=6
+=== MODELBLASTER_OUTPUT_BEGIN ===
+73
+-103
+16
+77
+-110
+50
+=== MODELBLASTER_OUTPUT_END ===
+=== MODELBLASTER_PROFILE_BEGIN ===
+dispatch_id,name,op,shape,cycles
+0,conv1,conv2d_s8,N=1;IC=3;IH=56;IW=56;OC=64;OH=28;OW=28;KH=7;KW=7;SH=2;SW=2;PH=3;PW=3,2131014
+1,maxpool,maxpool2d_s8,N=1;C=64;IH=28;IW=28;OH=14;OW=14;KH=3;KW=3;SH=2;SW=2;PH=1;PW=1;DH=1;DW=1,2662858
+2,blocks.0.conv1,conv2d_s8,N=1;IC=64;IH=14;IW=14;OC=64;OH=14;OW=14;KH=3;KW=3;SH=1;SW=1;PH=1;PW=1,660509
+3,blocks.0.conv2,conv2d_s8,N=1;IC=64;IH=14;IW=14;OC=64;OH=14;OW=14;KH=3;KW=3;SH=1;SW=1;PH=1;PW=1,635757
+4,add,add_s8,n=12544,1031941
+5,blocks.1.down,conv2d_s8,N=1;IC=64;IH=14;IW=14;OC=128;OH=7;OW=7;KH=1;KW=1;SH=2;SW=2;PH=0;PW=0,322324
+6,blocks.1.conv1,conv2d_s8,N=1;IC=64;IH=14;IW=14;OC=128;OH=7;OW=7;KH=3;KW=3;SH=2;SW=2;PH=1;PW=1,423223
+7,blocks.1.conv2,conv2d_s8,N=1;IC=128;IH=7;IW=7;OC=128;OH=7;OW=7;KH=3;KW=3;SH=1;SW=1;PH=1;PW=1,431999
+8,add_1,add_s8,n=6272,517723
+9,blocks.2.down,conv2d_s8,N=1;IC=128;IH=7;IW=7;OC=256;OH=4;OW=4;KH=1;KW=1;SH=2;SW=2;PH=0;PW=0,213824
+10,blocks.2.conv1,conv2d_s8,N=1;IC=128;IH=7;IW=7;OC=256;OH=4;OW=4;KH=3;KW=3;SH=2;SW=2;PH=1;PW=1,394946
+11,blocks.2.conv2,conv2d_s8,N=1;IC=256;IH=4;IW=4;OC=256;OH=4;OW=4;KH=3;KW=3;SH=1;SW=1;PH=1;PW=1,554197
+12,add_2,add_s8,n=4096,341808
+13,blocks.3.down,conv2d_s8,N=1;IC=256;IH=4;IW=4;OC=512;OH=2;OW=2;KH=1;KW=1;SH=2;SW=2;PH=0;PW=0,159822
+14,blocks.3.conv1,conv2d_s8,N=1;IC=256;IH=4;IW=4;OC=512;OH=2;OW=2;KH=3;KW=3;SH=2;SW=2;PH=1;PW=1,614398
+15,blocks.3.conv2,conv2d_s8,N=1;IC=512;IH=2;IW=2;OC=512;OH=2;OW=2;KH=3;KW=3;SH=1;SW=1;PH=1;PW=1,1231170
+16,add_3,add_s8,n=2048,171683
+17,avgpool,avgpool2d_s8,N=1;C=512;IH=2;IW=2;OH=1;OW=1;KH=2;KW=2;SH=2;SW=2;PH=0;PW=0;count_include_pad=1,93254
+18,fc_left,linear_s8,M=1;K=512;N=3,3302
+19,fc_right,linear_s8,M=1;K=512;N=3,2235
+=== MODELBLASTER_PROFILE_END ===
+=== MODELBLASTER_WALL_CYCLES === 12604
+
+Simulation complete.
+*** PASSED *** after 1275030542 cycles
+
+Emulation Performance Summary
+------------------------------
+Wallclock Time Elapsed: 65.0 s
+Host Frequency: 20.000 MHz
+Target Cycles Emulated: 1275030542
+Effective Target Frequency: 19.603 MHz
+FMR: 1.02
+Note: The latter three figures are based on the fastest target clock.
+
+Script done on 2026-11-15 01:42:55-08:00 [COMMAND_EXIT_CODE="0"]

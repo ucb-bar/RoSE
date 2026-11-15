@@ -1,0 +1,290 @@
+{
+ "trail_resnet6_complex.onnx": {
+  "inputs": [
+   [
+    "input",
+    [
+     1,
+     3,
+     56,
+     56
+    ]
+   ]
+  ],
+  "outputs": [
+   [
+    "output",
+    [
+     1,
+     6
+    ]
+   ]
+  ],
+  "params": 313862,
+  "macs": 33066752,
+  "ops": {
+   "Conv": 6,
+   "Relu": 5,
+   "MaxPool": 1,
+   "Add": 2,
+   "GlobalAveragePool": 1,
+   "Flatten": 1,
+   "Gemm": 2,
+   "Softmax": 2,
+   "Concat": 1
+  },
+  "host_ms_1thread": 1.83,
+  "out_example": [
+   [
+    [
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     0.9750000238418579,
+     0.02500000037252903
+    ]
+   ]
+  ]
+ },
+ "trail_resnet11_complex.onnx": {
+  "inputs": [
+   [
+    "input",
+    [
+     1,
+     3,
+     56,
+     56
+    ]
+   ]
+  ],
+  "outputs": [
+   [
+    "output",
+    [
+     1,
+     6
+    ]
+   ]
+  ],
+  "params": 1232902,
+  "macs": 47747584,
+  "ops": {
+   "Conv": 9,
+   "Relu": 7,
+   "MaxPool": 1,
+   "Add": 3,
+   "GlobalAveragePool": 1,
+   "Flatten": 1,
+   "Gemm": 2,
+   "Softmax": 2,
+   "Concat": 1
+  },
+  "host_ms_1thread": 1.26,
+  "out_example": [
+   [
+    [
+     0.0,
+     0.14000000059604645,
+     0.8600000143051147,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "trail_resnet14_complex.onnx": {
+  "inputs": [
+   [
+    "input",
+    [
+     1,
+     3,
+     56,
+     56
+    ]
+   ]
+  ],
+  "outputs": [
+   [
+    "output",
+    [
+     1,
+     6
+    ]
+   ]
+  ],
+  "params": 4905990,
+  "macs": 62429184,
+  "ops": {
+   "Conv": 12,
+   "Relu": 9,
+   "MaxPool": 1,
+   "Add": 4,
+   "GlobalAveragePool": 1,
+   "Flatten": 1,
+   "Gemm": 2,
+   "Softmax": 2,
+   "Concat": 1
+  },
+  "host_ms_1thread": 2.12,
+  "out_example": [
+   [
+    [
+     0.0,
+     0.0010000000474974513,
+     0.9990000128746033,
+     0.9990000128746033,
+     0.0,
+     0.0010000000474974513
+    ]
+   ]
+  ]
+ },
+ "trail_resnet18_complex.onnx": {
+  "inputs": [
+   [
+    "input",
+    [
+     1,
+     3,
+     56,
+     56
+    ]
+   ]
+  ],
+  "outputs": [
+   [
+    "output",
+    [
+     1,
+     6
+    ]
+   ]
+  ],
+  "params": 11174790,
+  "macs": 129079296,
+  "ops": {
+   "Conv": 20,
+   "Relu": 17,
+   "MaxPool": 1,
+   "Add": 8,
+   "GlobalAveragePool": 1,
+   "Flatten": 1,
+   "Gemm": 2,
+   "Softmax": 2,
+   "Concat": 1
+  },
+  "host_ms_1thread": 7.22,
+  "out_example": [
+   [
+    [
+     0.0,
+     0.0,
+     1.0,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "trail_resnet34_complex.onnx": {
+  "inputs": [
+   [
+    "input",
+    [
+     1,
+     3,
+     56,
+     56
+    ]
+   ]
+  ],
+  "outputs": [
+   [
+    "output",
+    [
+     1,
+     6
+    ]
+   ]
+  ],
+  "params": 21279238,
+  "macs": 266803200,
+  "ops": {
+   "Conv": 36,
+   "Relu": 33,
+   "MaxPool": 1,
+   "Add": 16,
+   "GlobalAveragePool": 1,
+   "Flatten": 1,
+   "Gemm": 2,
+   "Softmax": 2,
+   "Concat": 1
+  },
+  "host_ms_1thread": 17.3,
+  "out_example": [
+   [
+    [
+     0.0,
+     0.1889999955892563,
+     0.8109999895095825,
+     0.0,
+     0.0,
+     1.0
+    ]
+   ]
+  ]
+ },
+ "trail_resnet50_complex.onnx": {
+  "inputs": [
+   [
+    "input",
+    [
+     1,
+     3,
+     56,
+     56
+    ]
+   ]
+  ],
+  "outputs": [
+   [
+    "output",
+    [
+     1,
+     6
+    ]
+   ]
+  ],
+  "params": 23493766,
+  "macs": 296991744,
+  "ops": {
+   "Conv": 53,
+   "Relu": 49,
+   "MaxPool": 1,
+   "Add": 16,
+   "GlobalAveragePool": 1,
+   "Flatten": 1,
+   "Gemm": 2,
+   "Softmax": 2,
+   "Concat": 1
+  },
+  "host_ms_1thread": 10.85,
+  "out_example": [
+   [
+    [
+     0.003000000026077032,
+     0.0,
+     0.996999979019165,
+     0.9990000128746033,
+     0.0010000000474974513,
+     0.0
+    ]
+   ]
+  ]
+ }
+}
