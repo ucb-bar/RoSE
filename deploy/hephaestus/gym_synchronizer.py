@@ -378,7 +378,11 @@ class Synchronizer(DummySynchronizer):
         #     exit(0)
 
     def check_task_termination(self):
-        if (self.cycle_limit is not None and self.count * self.firesim_step >= self.cycle_limit) or self.done:
+        # ROSE_IGNORE_DONE=1 keeps the co-sim running after the env reports done (e.g. the
+        # cart-pole tipping past its 0.2 rad limit), so a guest that exits on its own clock can
+        # finish a fixed-length episode and the failure shows up in the logged state instead.
+        ignore_done = os.environ.get('ROSE_IGNORE_DONE') == '1'
+        if (self.cycle_limit is not None and self.count * self.firesim_step >= self.cycle_limit) or (self.done and not ignore_done):
             # Log end time
             end_time = time.time()
             elapsed_time = end_time - self.start_time

@@ -71,3 +71,9 @@ class RoseTLBOOMGemminiMMIOOnlyConfig extends Config(
   new WithDefaultMMIOOnlyFireSimBridges ++
   new WithFireSimConfigTweaks ++
   new chipyard.config.RoseTLBOOMGemminiConfig)
+
+class RoseTLRocketPool2DDMAMMIOOnlyConfig extends Config(
+  new WithRoseBridge ++
+  new WithDefaultMMIOOnlyFireSimBridges ++
+  new WithFireSimConfigTweaks ++
+  new chipyard.config.RoseTLRocketPool2DDMAConfig)

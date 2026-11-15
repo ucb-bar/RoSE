@@ -15,7 +15,7 @@ package chipyard.config
 
 import org.chipsalliance.cde.config.{Config}
 import firechip.bridgeinterfaces.{DstParams_Container, DstParams, CompleteDataflowConfig}
-import stereoacc.{StereoAccParams, EdgeDetAccParams, WithDefaultStereoAccConfig}
+import stereoacc.{StereoAccParams, EdgeDetAccParams, Pool2DParams, WithDefaultStereoAccConfig}
 
 // Near-sensor dataflow StereoAcc on a reqrsp channel (paper: "dataflow" in Fig. dfvsrocc).
 class RoseTLRocketStereoAccConfig extends Config(
@@ -102,4 +102,17 @@ class RoseTLBOOMGemminiConfig extends Config(
   ))) ++
   new gemmini.GemminiFP32DefaultConfig ++
   new boom.v3.common.WithNLargeBooms(1) ++
+  new chipyard.config.AbstractRoseConfig)
+
+// Sensor-selection study (not in the artifact): near-sensor 2x2 average pooling (binning) of a
+// 256x256 camera frame on DMA1, next to a raw DMA0, so the same frame can be received binned
+// (16 KB) or raw (64 KB) over the same throttled camera bus.
+class RoseTLRocketPool2DDMAConfig extends Config(
+  new rose.WithRoseAdapter(dst_ports = DstParams_Container(Seq(
+    DstParams(port_type="DMA", DMA_address = 0x88000000L, name="DMA0"),
+    DstParams(port_type="DMA", DMA_address = 0x89000000L, name="DMA1",
+      df_params = Seq(CompleteDataflowConfig(Pool2DParams(blockSize = 2, imgWidth = 256, imgHeight = 256, reduction = "avg")))),
+    DstParams(port_type="reqrsp", name="reqrsp1"),
+  ))) ++
+  new freechips.rocketchip.rocket.WithNBigCores(1) ++
   new chipyard.config.AbstractRoseConfig)

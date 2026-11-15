@@ -120,3 +120,9 @@ register(
     id='WarehouseThrustEnv-v0',
     entry_point='envs.warehouse_fused_nav.warehouse_thrust_env:WarehouseThrustEnv',
 )
+
+# Fixed-size sensor payloads for CoSMo sensor-selection runs (IMU/flow/ToF/camera part table)
+register(
+    id='SensorPartsEnv-v0',
+    entry_point='envs.sensor_parts.sensor_parts_env:SensorPartsEnv',
+)

@@ -9,9 +9,24 @@
 #include <inttypes.h>
 #include <stdint.h>
 #include <riscv-pk/encoding.h>
+#include <stdlib.h>
 #include "rose_port.h"
 #include "rose_packet.h"
 
+// Sensor-selection knobs (all optional):
+//   -DSOC_HZ=1000000000   target clock used to convert the knobs below to cycles
+//   -DPERIOD_US=N         sample the sensor every N us (zero-order hold on the force in between);
+//                         0 = as fast as the loop runs (the artifact's behaviour)
+//   -DRUN_MS=N            exit after N ms of target time (so a run ends even if the pole falls)
+#ifndef SOC_HZ
+#define SOC_HZ 1000000000ULL
+#endif
+#ifndef PERIOD_US
+#define PERIOD_US 0
+#endif
+#ifndef RUN_MS
+#define RUN_MS 0
+#endif
 #define KP_ANGLE 41.20f
 #define KD_ANGLE 2.16f
 #define KP_POS 5.26f
@@ -42,8 +57,14 @@ static void send_action(float a) {
 int main(void) {
   float obs[4];
   uint32_t cnt = 0;
-  printf("COSMO pid KP=%f KD=%f KP_POS=%f KD_POS=%f\n", KP_ANGLE, KD_ANGLE, KP_POS, KD_POS);
+  printf("COSMO pid period_us=%d run_ms=%d\n", (int)PERIOD_US, (int)RUN_MS);
+  const uint64_t period = (uint64_t)PERIOD_US * (SOC_HZ / 1000000ULL);
+  const uint64_t t0 = rdcycle();
+  const uint64_t t_end = RUN_MS ? t0 + (uint64_t)RUN_MS * (SOC_HZ / 1000ULL) : 0;
+  uint64_t next = t0;
   while (1) {
+    if (t_end && rdcycle() >= t_end) { printf("COSMO pid done iters=%u\n", cnt); exit(0); }
+    if (period) { while (rdcycle() < next) ; next += period; }
     read_obs(obs);
     float a = KP_ANGLE * obs[1] + KD_ANGLE * obs[3] + KP_POS * obs[0] + KD_POS * obs[2];
 #ifdef VERBOSE
