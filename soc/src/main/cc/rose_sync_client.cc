@@ -1,3 +1,4 @@
+#include <cstdlib>
 /*
  * Copyright (c) 2026 UC Berkeley
  * SPDX-License-Identifier: Apache-2.0
@@ -18,7 +19,12 @@
 #include <errno.h>
 
 rose_sync_client_t::rose_sync_client_t(const char *host, int port)
-	: hostname(host), portno(port), sockfd(-1), connected(false) {}
+	: hostname(host), portno(port), sockfd(-1), connected(false)
+{
+	/* rose_closedloop: ROSE_SYNC_PORT overrides the default port (the passive Spike plugin has no port argument) */
+	const char *e = getenv("ROSE_SYNC_PORT");
+	if (e && *e && port == 10001) portno = atoi(e);
+}
 
 bool rose_sync_client_t::open_socket()
 {
