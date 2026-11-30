@@ -15,7 +15,7 @@
  *
  *   rose_spike_sim [--isa=..] [-p N] [--rose-host H] [--rose-port P]
  *                  [--rose-base 0x2000] [--rose-irq 3] [--rose-dma-base 0x88000000]
- *                  [--rose-nreqrsp 2] [--rose-ndma 1] <elf>
+ *                  [--rose-nreqrsp 2] [--rose-ndma 1] [--extlib=lib.so]... [--extension=name]... <elf>
  */
 
 #include <cstdio>
@@ -36,6 +36,8 @@
 #include <riscv/simif.h>
 #include <riscv/abstract_interrupt_controller.h>
 #include <riscv/platform.h>
+#include <riscv/extension.h>
+#include <dlfcn.h>
 
 #include "../rose_sync_client.h"
 
@@ -409,6 +411,7 @@ int main(int argc, char **argv) {
 	int nreqrsp = 2, ndma = 1, rport = 10001;
 	const char *rhost = "localhost";
 	std::vector<std::string> htif_args;
+	std::vector<std::function<extension_t*()>> extensions;   /* RoCC extensions (e.g. gemmini from libgemmini.so) */
 
 	for (int i = 1; i < argc; i++) {
 		std::string a = argv[i];
@@ -428,6 +431,10 @@ int main(int argc, char **argv) {
 		else if ((v = val("--rose-dma-base="))) rdma = strtoull(v, nullptr, 0);
 		else if ((v = val("--rose-nreqrsp="))) nreqrsp = (int)strtol(v, nullptr, 0);
 		else if ((v = val("--rose-ndma="))) ndma = (int)strtol(v, nullptr, 0);
+		else if ((v = val("--extlib="))) {
+			if (!dlopen(v, RTLD_NOW | RTLD_GLOBAL)) { fprintf(stderr, "Unable to load extlib '%s': %s\n", v, dlerror()); return 1; }
+		}
+		else if ((v = val("--extension="))) extensions.push_back(find_extension(v));
 		else htif_args.push_back(a);   /* elf + guest args */
 	}
 	if (htif_args.empty()) {
@@ -467,6 +474,8 @@ int main(int argc, char **argv) {
 		     commitlog_path, clog_start, clog_end);
 	/* ROSE_SPIKE_MAX_STEPS: clean-stop the co-sim after N physics steps (0 = unbounded).
 	 * Useful to bound a TACIT/commit-log capture so it flushes and stays small. */
+	for (size_t i = 0; i < nprocs; i++)
+		for (auto &e : extensions) s.get_core(i)->register_extension(e());
 	if (const char *v = getenv("ROSE_SPIKE_MAX_STEPS")) s.max_steps = strtoull(v, nullptr, 0);
 
 	RDBG("rose_spike_sim: nprocs=%zu rose@0x%lx irq=%u dma=0x%lx sync=%s:%d commitlog=%s[%llu:%llu]\n",
